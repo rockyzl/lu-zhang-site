@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "astro dev",
     "clean": "rm -rf .astro dist",
-    "build": "npm run clean && npm run landing:check && npm run scientific-workflow:check && astro build && npm run landing:check:generated && npm run registry:check",
+    "build": "npm run clean && npm run landing:check && npm run scientific-workflow:check && astro build && npm run landing:check:generated && npm run registry:check && npm run seo:check",
+    "seo:check": "node scripts/validate_seo.mjs",
     "scientific-workflow:check": "node --check public/demos/electrochemistry-workflow/app.mjs && node scripts/check_scientific_workflow.mjs",
     "preview": "astro preview",
     "data": "python3 scripts/parse_md.py && python3 scripts/fetch_openalex.py",
@@ -24,6 +25,8 @@
     "astro": "^5.0.0"
   },
   "devDependencies": {
-    "@astrojs/sitemap": "^3.7.2"
+    "@astrojs/sitemap": "^3.7.2",
+    "parse5": "^7.3.0",
+    "sitemap": "^9.0.1"
   }
 }

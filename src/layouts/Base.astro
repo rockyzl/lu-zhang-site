@@ -3,21 +3,25 @@ import "../styles/global.css";
 import { u } from "../lib/url";
 import { detectLocale, t, altLocalePath, type Locale } from "../lib/i18n";
 import ChatWidget from "../components/ChatWidget.astro";
+import LanguageAlternates from "../components/LanguageAlternates.astro";
 
 const {
   title = "SciencesLoop — AI engineering for science and operations",
   description = "AI engineer building grounded, testable agents for science and operations, with a scientific foundation in electrochemical energy research.",
   ogImage,
-  alternatePath,
+  // Omit for a mirrored route. Explicit null means there is no translation.
+  alternatePath = altLocalePath(Astro.url.pathname, import.meta.env.BASE_URL),
+  languageFallback,
+  noindex = false,
 } = Astro.props;
 
 const pathname = Astro.url.pathname;
 const locale: Locale = detectLocale(pathname);
 const langPrefix = locale === "zh" ? "/zh" : "";
-const altPath = alternatePath ?? altLocalePath(pathname, import.meta.env.BASE_URL);
+const switchPath = alternatePath ?? languageFallback?.href;
+const switchLabel = locale === "zh" ? "Switch to English" : "切换到中文";
 
 const siteUrl = Astro.site?.href ?? "https://sciencesloop.com/";
-const baseUrl = (import.meta.env.BASE_URL ?? "/").replace(/\/+$/, "");
 const canonicalUrl = new URL(pathname, siteUrl).href;
 // Pages render under the base path (/lu-zhang-site/) but Astro.site is just the
 // origin; ensure canonical points to the actual deployment.
@@ -49,6 +53,7 @@ const isActive = (href) => {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex" />}
     <meta name="author" content="Lu Zhang" />
     <link rel="canonical" href={canonical} />
     <link rel="alternate" type="application/rss+xml" title="SciencesLoop Field Notes RSS" href={new URL(u("/rss.xml"), siteUrl).href} />
@@ -60,7 +65,7 @@ const isActive = (href) => {
     <meta property="og:url" content={canonical} />
     <meta property="og:site_name" content="SciencesLoop" />
     <meta property="og:locale" content={locale === "zh" ? "zh_CN" : "en_US"} />
-    <meta property="og:locale:alternate" content={locale === "zh" ? "en_US" : "zh_CN"} />
+    {alternatePath && <meta property="og:locale:alternate" content={locale === "zh" ? "en_US" : "zh_CN"} />}
     <meta property="og:image" content={ogImageUrl} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -74,10 +79,7 @@ const isActive = (href) => {
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImageUrl} />
 
-    <!-- Hreflang for bilingual -->
-    <link rel="alternate" hreflang="en" href={locale === "en" ? canonical : new URL(altPath, siteUrl).href} />
-    <link rel="alternate" hreflang="zh-CN" href={locale === "zh" ? canonical : new URL(altPath, siteUrl).href} />
-    <link rel="alternate" hreflang="x-default" href={locale === "en" ? canonical : new URL(altPath, siteUrl).href} />
+    {alternatePath && <LanguageAlternates alternatePath={alternatePath} />}
 
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230d7361'/%3E%3Ctext x='32' y='45' font-family='ui-monospace, Menlo, monospace' font-size='38' font-weight='700' fill='white' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E" />
     <!-- The redesign uses only system + monospace font stacks — no webfont/CDN requests. -->
@@ -136,7 +138,11 @@ const isActive = (href) => {
           ))}
         </nav>
         <span class="avail"><span class="dot" aria-hidden="true"></span>{t("nav.availability", locale)}</span>
-        <a class="lang-toggle" href={altPath} aria-label={locale === "zh" ? "Switch to English" : "切换到中文"}>{locale === "zh" ? "EN" : "中文"}</a>
+        {switchPath && (
+          <a class="lang-toggle" href={switchPath} aria-label={alternatePath ? switchLabel : undefined}>
+            {alternatePath ? (locale === "zh" ? "EN" : "中文") : languageFallback.label}
+          </a>
+        )}
         <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label={locale === "zh" ? "展开或收起导航" : "Toggle navigation"}>
           <span aria-hidden="true"></span>
         </button>

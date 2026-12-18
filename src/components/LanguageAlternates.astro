@@ -1,0 +1,12 @@
+---
+import { detectLocale } from "../lib/i18n";
+
+const { alternatePath } = Astro.props;
+const current = new URL(Astro.url.pathname, Astro.site).href;
+const other = new URL(alternatePath, Astro.site).href;
+const isZh = detectLocale(Astro.url.pathname) === "zh";
+const en = isZh ? other : current;
+---
+<link rel="alternate" hreflang="en" href={en} />
+<link rel="alternate" hreflang="zh-CN" href={isZh ? current : other} />
+<link rel="alternate" hreflang="x-default" href={en} />

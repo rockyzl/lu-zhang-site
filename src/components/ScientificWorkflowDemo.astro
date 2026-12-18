@@ -1,16 +1,17 @@
 ---
 import Base from "../layouts/Base.astro";
 import { u } from "../lib/url";
+import { demoArticlePath } from "../lib/demoArticle";
 
 const { locale = "en" } = Astro.props;
 const zh = locale === "zh";
 const t = (en: string, cn: string) => zh ? cn : en;
 ---
 <Base
-  title={t("Live Electrochemistry Research Workflow | SciencesLoop", "真实电化学科研工作流 | SciencesLoop")}
+  title={t("Electrochemistry Workflow for Battery EIS Analysis | SciencesLoop", "电化学工作流 · 电池阻抗谱（EIS）分析与容量预测 | SciencesLoop")}
   description={t(
-    "Run a real, traceable research workflow on public battery EIS data: inspect measurements, compare circuit hypotheses, evaluate an ML baseline or run a bounded pulse simulation.",
-    "用公开电池 EIS 实测数据运行可追溯的科研工作流：检查测量、比较电路假设、评估机器学习基线，或运行有明确边界的脉冲仿真。"
+    "Compare circuit fits to measured battery impedance spectra, test capacity forecasts on held-out cells and run a separate pulse simulation in your browser.",
+    "用公开的电池电化学阻抗谱（EIS）实测数据比较等效电路拟合结果，在留出的电芯上检验容量预测，还可以单独运行脉冲放电仿真。"
   )}
   alternatePath={u(zh ? "/workflow/electrochemistry/" : "/zh/workflow/electrochemistry/")}
 >
@@ -22,7 +23,7 @@ const t = (en: string, cn: string) => zh ? cn : en;
     <p class="wf-disclaimer">{t("Public, measured LCO/graphite battery data · numerical tools run locally in your browser · no instrument is controlled · orchestration is rule-based, not a live LLM agent.", "公开的 LCO/石墨电池实测数据 · 数值工具在浏览器本地执行 · 不控制真实仪器 · 当前为规则驱动编排，不是在线 LLM 自主智能体。")}</p>
     <div class="wf-links">
       <a href="https://zenodo.org/records/3633835" target="_blank" rel="noopener noreferrer">{t("Inspect original measured dataset", "查看公开实测数据源")} ↗</a>
-      <a href={u(zh ? "/zh/agent/battery-research/" : "/agent/battery-research/")}>{t("Open full battery workbench", "进入完整电池工作台")} ↗</a>
+      <a href={u(zh ? "/zh/agent/battery-research/" : "/agent/battery-research/")}>{t("Inspect spectra in the Battery Research Workbench", "在电池研究工作台查看阻抗谱")} ↗</a>
     </div>
   </section>
   <div class="wf-layout">
@@ -77,11 +78,28 @@ const t = (en: string, cn: string) => zh ? cn : en;
     <div class="wf-decision"><h3>{t("Researcher review", "研究者复核")}</h3><p id="wf-decision"></p><p id="wf-limits" class="wf-note"></p></div>
     <p class="wf-note">{t("Reports contain actual tool outputs and source identifiers. Exporting or reviewing never executes a laboratory instrument.", "报告保存实际计算结果和来源信息。下载或审核不会触发任何真实仪器操作。")}</p>
   </section>
+  <section class="wf-reading" aria-labelledby="wf-reading-title">
+    <h2 id="wf-reading-title">{t("What does a better fit tell you?", "拟合误差变小，说明了什么？")}</h2>
+    <p>{t(
+      "In the electrochemical impedance spectroscopy (EIS) example, first adjust only the series resistance (R0). Then refit all parameters to the same spectrum. How much does the error drop? A closer fit alone cannot tell you why the cell aged.",
+      "在电化学阻抗谱（EIS）示例中，先只调整串联电阻（R0），再对同一条阻抗谱重新拟合全部参数。误差减小了多少？即使第二次拟合得更好，也不能单凭这一点确定电芯的老化机理。"
+    )}</p>
+    <p>
+      {t("Does the spectrum help predict future capacity loss?", "阻抗谱还能帮助预测后续的容量衰减吗？")}
+      <a href={u(demoArticlePath("kit-battery-early-warning", locale))}>{t("A separate battery early-warning study", "电池衰减预警案例")}</a>{t(
+        " uses KIT data to compare forecasts with and without EIS features. The result depends on the model and how the cells aged.",
+        "用另一组来自 KIT 的数据，比较了加入 EIS 特征前后的预测误差。结果随模型和老化方式而变。"
+      )}
+    </p>
+  </section>
   <section class="wf-end">
     <div>
       <p class="eyebrow">{t("FROM AN OPEN DEMO TO YOUR RESEARCH STACK", "从公开演示，到你的真实科研体系")}</p>
       <h2>{t("Bring one workflow that takes your team too many handoffs.", "从团队最耗时的一条研究流程开始。")}</h2>
-      <p>{t("A first pilot can connect approved datasets and a small number of verified tools, then test traceability, analyst effort and scientific review against your current process.", "首次试点可以从团队有权使用的数据和少量已验证工具开始，与现有流程比较证据可追溯性、人工操作步骤和结果复核效率。")}</p>
+      <p>
+        {t("When two cells give different results, start by checking the sample IDs and test conditions. See how to build those checks into a ", "两颗电芯的结果不一致时，先核对样品编号和测试条件。看看如何把这些检查纳入")}
+        <a href={u(zh ? "/zh/battery-ai/" : "/battery-ai/")}>{t("battery data analysis workflow", "电池数据分析流程")}</a>{t(".", "。")}
+      </p>
     </div>
     <a class="wf-primary" href="mailto:luzhang@sciencesloop.com?subject=SciencesLoop%20scientific%20workflow%20pilot">{t("Discuss a focused research pilot", "讨论一个具体科研试点")} ↗</a>
   </section>
@@ -131,6 +149,8 @@ const t = (en: string, cn: string) => zh ? cn : en;
 #wf-plot{width:100%;height:auto;display:block;max-height:310px}
 .wf-visual .wf-note{margin-top:.4rem}
 .wf-decision{border-left:3px solid var(--c-accent);margin:1.3rem 0;padding:1rem 1.1rem;background:var(--c-bg,#f6f4ed)}
+.wf-reading{max-width:76ch;margin-top:2rem}
+.wf-reading a,.wf-end p a{color:var(--c-accent);text-decoration:underline;text-underline-offset:3px}
 .wf-end{margin-top:2rem;padding:2rem;border-radius:12px;border:1px solid var(--c-border);display:flex;justify-content:space-between;align-items:center;gap:2rem}
 .wf-end>div{max-width:720px}
 .wf-end h2{font-size:clamp(1.4rem,2.4vw,2rem)}

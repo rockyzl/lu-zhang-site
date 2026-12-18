@@ -14,9 +14,12 @@ const talkUrl = (t) =>
 const confUrl = (c) =>
   c.url ?? `https://scholar.google.com/scholar?q=${encodeURIComponent(`${c.title} ${c.venue} Lu Zhang Argonne`)}`;
 ---
-<Base title={(locale === "zh" ? "报告 — " : "Talks — ") + "张鲁 Lu Zhang"}>
+<Base
+  title={(locale === "zh" ? "报告 — " : "Talks — ") + "张鲁 Lu Zhang"}
+  description="按年份查阅张鲁的受邀报告和会议摘要，了解锂离子电池、液流电池和储能材料研究的报告题目及会议出处。"
+>
   <div class="container" style="padding-top: 3rem;">
-    <span class="eyebrow">{invited.length} invited · {conferences.length} abstracts</span>
+    <span class="eyebrow">{invited.length} 场受邀报告 · {conferences.length} 篇会议摘要</span>
     <h1>{t("page.talks.title", locale)}</h1>
     <p class="lead">{t("page.talks.lead", locale)}</p>
 

@@ -139,6 +139,13 @@ const links = [['/workflow/electrochemistry/',t('Run a scientific workflow','运
     ]
   }
 })} />
+{!zh && <script type="application/ld+json" set:html={JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "SciencesLoop",
+  url: canonical,
+  publisher: { "@id": new URL('/#organization', origin).href }
+})} />}
 </head>
 <body>
 <noscript><style>.need-list,.replay-button,.mobile-menu-button{display:none!important}.service-panel[data-state=inactive]{display:grid!important}.service-panel{padding-bottom:35px} @media(max-width:760px){.service-panel[data-state=inactive]{display:flex!important}}</style></noscript>
