@@ -1,11 +1,16 @@
 ---
 import { u } from '../lib/url';
+import { sciencesLoopYouTube } from '../data/brand';
 import ChatWidget from './ChatWidget.astro';
 import '../styles/landing.css';
 const { locale = 'en' } = Astro.props;
 const zh = locale === 'zh';
 const t = (en: string, cn: string) => zh ? cn : en;
 const lp = zh ? '/zh' : '';
+const intro = t(
+  'SciencesLoop is a project by Lu Zhang to build AI workflows for scientific R&D, starting with batteries and electrochemistry. Researchers approve the key decisions.',
+  'SciencesLoop 是张鲁（Lu Zhang）创建的科研 AI 工作流项目，从电池与电化学入手。关键决策由研究者确认。'
+);
 const services = [
  { id:'knowledge', scene:t('Tracing one result','追溯一个结果'), need:t('Where did this result come from?','一个结果背后的数据和记录在哪里？'), short:t('Trace the evidence','追溯研究证据'), title:t('Find the evidence behind a result','找到结果背后的研究证据'), description:t("A plot alone rarely tells the full story. Link a result to its sample, measurement conditions, lab notes, and source files so a researcher can check how it was produced.",'单看一张曲线，很难知道结果是怎么来的。把结果与样品、测试条件、实验笔记和原始文件关联起来，让研究者能回头核对。'), outcome:t('A searchable set of selected results, with links to the original records and the context available for each one.','一组可检索的研究结果，附有原始记录链接和目前可获得的实验背景。'), tags:[t('Literature & reports','文献与报告'),t('Experimental records','实验记录'),t('Source-linked records','来源关联记录')] },
  { id:'analysis', scene:t('Comparing two runs','对照两次实验'), need:t('Why did these two experiments differ?','两次实验结果不同，原因可能在哪？'), short:t('Compare experiments','对照两次实验'), title:t('Compare conditions before explaining a difference','先核对实验条件，再解释结果差异'), description:t('Put two runs side by side. Check sample identity, formulation, settings, and missing records before deciding which difference deserves another test.','把两次实验放在一起，对照样品、配方和测试设置，标出缺失的记录，再判断哪处差异值得进一步测试。'), outcome:t('A conditions comparison, missing-information checklist, and proposed next steps for researcher review.','一份实验条件对照、待补信息清单，以及供研究者审阅的后续调查建议。'), tags:[t('Data comparison','数据对比'),t('Scientific context','科学背景'),t('Follow-up planning','后续验证')] },
@@ -120,13 +125,17 @@ const links = [['/workflow/electrochemistry/',t('Run a scientific workflow','运
 ---
 <!doctype html>
 <html lang={zh ? 'zh-CN' : 'en'}>
-<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>{title}</title><meta name="description" content={description}/><link rel="canonical" href={canonical}/><link rel="alternate" hreflang="en" href={new URL(u('/'),origin).href}/><link rel="alternate" hreflang="zh-CN" href={new URL(u('/zh/'),origin).href}/><link rel="alternate" hreflang="x-default" href={new URL(u('/'),origin).href}/><meta property="og:type" content="website"/><meta property="og:title" content={title}/><meta property="og:description" content={description}/><meta property="og:url" content={canonical}/><meta property="og:site_name" content="SciencesLoop"/><meta property="og:image" content={new URL(u('/og-default.png'),origin).href}/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content={title}/><meta name="twitter:description" content={description}/><meta name="twitter:image" content={new URL(u('/og-default.png'),origin).href}/><link rel="icon" href={u('/images/landing-mark.svg')}/><link rel="alternate" type="application/rss+xml" title="SciencesLoop Field Notes" href={u('/rss.xml')}/><script type="application/ld+json" set:html={JSON.stringify({
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>{t('SciencesLoop | AI Workflows for Scientific R&D','SciencesLoop | 科研 AI 工作流')}</title>
+  <meta name="description" content={description}/><link rel="canonical" href={canonical}/><link rel="alternate" hreflang="en" href={new URL(u('/'),origin).href}/><link rel="alternate" hreflang="zh-CN" href={new URL(u('/zh/'),origin).href}/><link rel="alternate" hreflang="x-default" href={new URL(u('/'),origin).href}/><meta property="og:type" content="website"/><meta property="og:title" content={title}/><meta property="og:description" content={description}/><meta property="og:url" content={canonical}/><meta property="og:site_name" content="SciencesLoop"/><meta property="og:image" content={new URL(u('/og-default.png'),origin).href}/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content={title}/><meta name="twitter:description" content={description}/><meta name="twitter:image" content={new URL(u('/og-default.png'),origin).href}/><link rel="icon" href={u('/images/landing-mark.svg')}/><link rel="alternate" type="application/rss+xml" title="SciencesLoop Field Notes" href={u('/rss.xml')}/><script type="application/ld+json" set:html={JSON.stringify({
   "@context": "https://schema.org",
   "@type": "Organization",
   "@id": new URL('/#organization', origin).href,
   name: "SciencesLoop",
   url: new URL('/', origin).href,
-  description: "Researcher-led adaptive scientific AI workflows linking experimental evidence, simulation, machine learning and model-assisted tool orchestration, starting with battery and electrochemistry R&D.",
+  description: intro,
+  logo: new URL(u('/images/scientificloop-logo-512.png'), origin).href,
+  sameAs: [sciencesLoopYouTube],
   founder: {
     "@type": "Person",
     "@id": new URL('/about/#person', origin).href,
@@ -159,7 +168,7 @@ const links = [['/workflow/electrochemistry/',t('Run a scientific workflow','运
 <div class="sf-layout">
 <div class="sf-main">
 <h1 id="hero-title"><span>{t('Complex science.','复杂科研，')}</span><span>{t('One workspace.','一站式工作流。')}</span></h1>
-<p class="sf-lede">{t('Connect your experimental data, simulations, ML models and lab software in one traceable research loop. Researchers approve the key decisions.','把实验数据、仿真、机器学习模型和现有科研软件接进同一个可追溯的科研闭环，关键决策由研究者确认。')}</p>
+<p class="sf-lede">{intro}</p>
 <div class="sf-actions">
 <a class="sf-button" href={u(`${lp}/workflow/electrochemistry/`)}>{t('Run the live research workflow','运行真实科研工作流')}</a>
 <a class="sf-link" href="#start">{t('Talk through your workflow','聊聊你的研发流程')}</a>
