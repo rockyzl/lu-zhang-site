@@ -30,9 +30,12 @@ const ISSUED = issued.length;
 const APPS = extra.published_applications.length + extra.internal_applications.length;
 const TOTAL = ISSUED + APPS;
 ---
-<Base title={(locale === "zh" ? "专利 — " : "Patents — ") + "张鲁 Lu Zhang"}>
+<Base
+  title={(locale === "zh" ? "专利 — " : "Patents — ") + "张鲁 Lu Zhang"}
+  description="按技术方向查阅张鲁参与发明的液流电池、锂离子电池电解液和硅负极黏结剂专利，区分已授权专利与公开申请。"
+>
   <div class="container" style="padding-top: 3rem;">
-    <span class="eyebrow">{TOTAL} total · {ISSUED} issued · {APPS} pending</span>
+    <span class="eyebrow">共 {TOTAL} 项 · 已授权 {ISSUED} 项 · 申请 {APPS} 项</span>
     <h1>{t("page.patents.title", locale)}</h1>
     <p class="lead">{t("page.patents.lead", locale)}</p>
 
