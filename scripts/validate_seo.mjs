@@ -9,6 +9,8 @@ const site = new URL(process.env.ASTRO_SITE ?? "https://sciencesloop.com");
 const base = (process.env.ASTRO_BASE ?? "/").replace(/\/+$/, "");
 const absolute = route => new URL(base + route, site).href;
 const isFile = file => statSync(file, { throwIfNoEntry: false })?.isFile();
+const channel = "https://www.youtube.com/@SciencesLoop";
+const textOf = node => node?.nodeName === "#text" ? node.value : (node?.childNodes ?? []).map(textOf).join("");
 const errors = [];
 function check(condition, message) {
   if (!condition) errors.push(message);
@@ -64,22 +66,44 @@ for (const file of readdirSync(dir, { recursive: true })) {
     const tags = meta.filter(m => (m.property ?? m.name) === key);
     if (!standalone || tags.length) check(tags.length === 1 && tags[0].content === text, route + " inconsistent " + key);
   }
-  if (route === "/") {
+  const home = route === "/" || route === "/zh/";
+  const about = route === "/about/" || route === "/zh/about/";
+  if (home || about) {
     const entities = head.childNodes.filter(n => n.tagName === "script" && attributes(n).type === "application/ld+json")
       .map(n => JSON.parse(n.childNodes[0].value));
     const sites = entities.filter(e => e["@type"] === "WebSite");
-    const org = entities.find(e => e["@type"] === "Organization");
-    check(sites.length === 1 && sites[0].name === "SciencesLoop" && sites[0].url === url &&
-      org?.["@id"] && sites[0].publisher?.["@id"] === org["@id"], "Check WebSite and Organization on /");
+    const orgs = entities.filter(e => e["@type"] === "Organization");
+    const [org] = orgs;
+    check(sites.length === (route === "/" ? 1 : 0), route + " expected one WebSite at the domain root only");
+    if (route === "/") {
+      check(sites[0]?.name === "SciencesLoop" && sites[0].url === url && org?.["@id"] &&
+        sites[0].publisher?.["@id"] === org["@id"], "Check WebSite and publisher on /");
+    }
+    check(orgs.length === (home ? 1 : 0), route + " unexpected Organization count");
+    if (home) {
+      check(/^SciencesLoop\b/.test(textOf(titles[0])) &&
+        meta.some(m => m.property === "og:site_name" && m.content === "SciencesLoop"), route + " inconsistent brand title or site name");
+      check(org?.name === "SciencesLoop" && org.url === absolute("/") && org.sameAs?.length === 1 && org.sameAs[0] === channel,
+        route + " expected the official channel on Organization");
+      const logo = "/images/scientificloop-logo-512.png";
+      check(org?.logo === absolute(logo) && isFile(join(dir, logo)), route + " missing organization logo");
+      check(org?.founder?.["@type"] === "Person" && org.founder.name === "Lu Zhang" &&
+        org.founder.sameAs?.length && !org.founder.sameAs.includes(channel), route + " check the founder's identity and profiles");
+    }
+    check(!entities.some(e => e["@type"] === "Person" && e.sameAs?.includes(channel)),
+      route + " organization channel listed as a personal profile");
   }
 
   const anchors = [], ids = new Set(), bodyLinks = new Set();
+  let intro = "", hasChannel = false;
   function visit(node, inMain = false) {
     if (!node.tagName) return;
     const attr = attributes(node);
     if (attr.id) ids.add(attr.id);
+    if (inMain && (home || about) && attr.class?.split(/\s+/).includes(home ? "sf-lede" : "ab-intro")) intro = textOf(node);
     if (node.tagName === "a" && attr.href != null) {
       const target = new URL(attr.href, new URL(baseHref ?? url, url));
+      if (inMain && target.href === channel && textOf(node).includes("SciencesLoop")) hasChannel = true;
       if (target.origin === site.origin) {
         anchors.push({ target, launcher: "data-loopi-launch" in attr });
         if (inMain && !attr.rel?.includes("nofollow")) bodyLinks.add(target.href);
@@ -88,6 +112,12 @@ for (const file of readdirSync(dir, { recursive: true })) {
     for (const child of node.childNodes) visit(child, inMain || node.tagName === "main");
   }
   visit(html);
+  if (home || about) {
+    const terms = zh ? ["电池", "电化学", "工作流"] : ["batteries", "electrochemistry", "workflows"];
+    if (home) terms.push("Lu Zhang", zh ? "研究者确认" : "Researchers approve");
+    check(intro.includes("SciencesLoop") && terms.every(t => intro.includes(t)), route + " missing project introduction");
+    if (about) check(hasChannel, route + " missing SciencesLoop YouTube link");
+  }
   pages.set(url, { route, lang, alternates, anchors, ids, bodyLinks });
 }
 check(pages.size > 0, "No generated pages");
