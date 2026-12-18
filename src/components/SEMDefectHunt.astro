@@ -1,0 +1,160 @@
+---
+import { u } from "../lib/url";
+import profile from "../data/semPillar.json";
+import { demos } from "../data/demos";
+import "../styles/sem-defect-hunt.css";
+
+interface Props { locale: "en" | "zh" }
+const { locale } = Astro.props;
+const zh = locale === "zh";
+const t = (en: string, cn: string) => zh ? cn : en;
+const entry = demos.find(demo => demo.id === "sem-defect-hunt")!;
+const repo = entry.repoUrl!;
+const article = zh ? "/zh/blog/2026-12-17-sem-defect-hunt-zh/" : entry.articlePath!;
+const guide = entry.sources![0].url;
+const leaderboard = "https://virtual-sem-hackathon.bracara-photonics.com/leaderboard?competition=sem-defect-hunt";
+const film = "https://youtu.be/1-H7cERumm8";
+const cover = u("/demos/sem-defect-hunt/cover.jpg");
+const chapters = [
+  [0, "0:00", t("A blurry particle", "模糊的颗粒")],
+  [32, "0:32", t("The digital twin", "数字孪生")],
+  [61, "1:01", t("An array of pillars", "纳米柱阵列")],
+  [85, "1:25", t("The blind check", "揭晓真值")],
+] as const;
+// Local replay from the film. Each sample is the centre of a 1 nm radial bin.
+// The plotted error is descriptive only, independent of the competition scorer.
+const plot = (data: number[]) => data.map((value,i) =>
+  ((i + .5)*2).toFixed(1) + "," + (210 - (value - 40)*1.5).toFixed(2)).join(" ");
+const refs = [...profile.alternatives, {angle: profile.fitAngle, profile: profile.fit}];
+const rmse = (signal: number[]) => Math.sqrt(signal.reduce((sum,v,i) =>
+  sum + (v-profile.mean[i])**2,0)/signal.length).toFixed(2);
+const [cx,cy] = profile.center;
+const start = 2;
+---
+<article class="sem-story" lang={zh ? "zh-CN" : "en"} data-sem>
+  <div class="sem-intro">
+    <div class="sem-copy">
+      <p class="sem-label"><span></span> MicHack 3 &nbsp; / &nbsp; {t("Challenge", "赛题")} 3.2</p>
+      <h1>SEM <em>Defect Hunt</em></h1>
+        <p class="sem-lead">{t("We found the particle. Our first answer failed because the image was too blurry to show its edges.", "颗粒找对了，第一次回答却没通过。图像太模糊，连颗粒的边缘都看不清。")}</p>
+      <p>{t("Watch how SciencesLoop handled nine tasks on a virtual scanning electron microscope, from finding a broken wire to measuring a nanopillar.", "看 SciencesLoop 怎样用虚拟扫描电镜完成九项任务，从找出断线，到测量纳米柱的侧壁倾角。")}</p>
+      <div class="sem-actions">
+        <a class="sem-primary" href="#pillar">{t("Try the measurement", "试着测一次")} <span aria-hidden="true">↓</span></a>
+        <a class="sem-link" href={repo}>GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <div class="sem-film">
+      <div class="sem-player" id="film" data-player>
+        <a href={film} data-start="0" class="sem-poster" aria-label={t("Play SEM Defect Hunt, 1 minute 56 seconds", "播放 SEM Defect Hunt，时长 1 分 56 秒")}>
+          <img width="1280" height="720" src={cover} alt="" fetchpriority="high" />
+          <span class="sem-play"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path fill="currentColor" d="M6 3 23 13 6 23Z"/></svg></span>
+        </a>
+      </div>
+      <template data-media>
+        <video controls playsinline preload="none" poster={cover} aria-label={t("SEM Defect Hunt film","SEM Defect Hunt 项目短片")} width="1280" height="720">
+          <source src={u("/demos/sem-defect-hunt/film.mp4")} type="video/mp4" />
+          <track src={u("/demos/sem-defect-hunt/en.vtt")} kind="captions" srclang="en" label="English" />
+          <track src={u("/demos/sem-defect-hunt/zh.vtt")} kind="subtitles" srclang="zh" label="中文" default={zh} />
+        </video>
+      </template>
+      <div class="sem-film-caption">
+        <span>{t("Project film · 1:56 · EN / 中文", "项目短片 · 1:56 · 英文旁白，中文字幕")}</span>
+        <a class="sem-link" href={film}>{t("Open on YouTube", "在 YouTube 打开")} ↗</a>
+      </div>
+      <p data-play-error hidden role="status">{t("This browser couldn't play the film. Use the YouTube link above.", "浏览器无法播放短片，请使用上方的 YouTube 链接。")}</p>
+      <nav class="sem-chapters" aria-label={t("Film chapters","视频章节")}>
+        {chapters.map(([seconds, time, label]) =>
+          <a href={film + "?t=" + seconds} data-start={seconds}>
+            <span>{time}</span>{label}
+          </a>)}
+      </nav>
+    </div>
+  </div>
+  <section id="pillar" class="sem-lab" aria-labelledby="sem-question">
+    <div class="sem-preamble">
+      <div>
+        <p class="sem-label"><span></span> Q9 &nbsp; / &nbsp; {t("Local simulation", "本地模拟回放")}</p>
+        <h2 id="sem-question">{t("How steep is the pillar wall?", "柱子的侧壁倾斜了几度？")}</h2>
+      </div>
+      <p>{t("From above, each sloping wall looks like a bright ring. Blur can widen it too. Pick a reference angle and see how closely its profile follows the average across the array.", "俯视纳米柱，倾斜的侧壁像一圈亮环。失焦也会让环变宽。换几个参考角度，看看哪一条曲线最贴近整片阵列的平均亮度。")}</p>
+    </div>
+    <div class="sem-console">
+      <figure class="sem-image">
+        <svg viewBox="300 283 452 323" role="img" aria-label={t("Detail of a simulated pillar array. The circle marks the selected radius on one pillar.", "模拟纳米柱阵列局部，圆圈标出所选半径。")}>
+          <image href={u("/demos/sem-defect-hunt/pillars.png")} width="1024" height="768" />
+          <circle cx={cx} cy={cy} r="2.6" fill="#79ebcc"/>
+          <circle data-ring cx={cx} cy={cy} r={133/profile.pixelNm} stroke="#79ebcc" stroke-width="1.6" fill="none"/>
+          <line data-ray x1={cx} y1={cy} x2={cx+133/profile.pixelNm} y2={cy} stroke="#79ebcc" stroke-width="1.6"/>
+          <g transform="translate(324 580)" fill="white" stroke="#08282c" stroke-width="3" paint-order="stroke">
+            <text x="0" y="-9" font-size="12" font-family="monospace">200 nm</text>
+            <rect x="0" y="0" width={200/profile.pixelNm} height="3" />
+          </g>
+        </svg>
+        <figcaption>{t("Simulated array · 31,000× · detail", "模拟阵列局部 · 31,000 倍")}</figcaption>
+      </figure>
+      <div class="sem-chart">
+        <div class="sem-key">
+          <span>{t("Array mean", "阵列均值")}</span>
+          <span>{t("Reference", "参考曲线")} <b data-angle>{refs[start].angle}°</b></span>
+        </div>
+        <p class="sem-unit">{t("Brightness · 8-bit scale", "亮度 · 8 位灰度")}</p>
+        <svg class="sem-plot" viewBox="-50 -12 680 260" role="img" aria-label={t("Mean and reference brightness plotted against distance from the pillar centre, from zero to 300 nanometres.", "亮度随距柱心半径的变化，范围从 0 到 300 纳米。")}>
+          {[60,100,140,180].map(v=><g transform={"translate(0,"+(210-(v-40)*1.5)+")"}>
+            <path d="M0 0H600"/><text x="-10" y="6" text-anchor="end">{v}</text>
+          </g>)}
+          {[0,50,100,150,200,250,300].map(v=><g transform={"translate("+v*2+",0)"}>
+            <path d="M0 0V210"/><text y="238" text-anchor="middle">{v}</text>
+          </g>)}
+          <polyline points={plot(profile.mean)} stroke="#79ebcc"/>
+          {refs.map((ref,i)=>
+            <polyline data-ref={i} data-degrees={ref.angle} data-error={rmse(ref.profile)}
+              visibility={i===start ? "visible" : "hidden"} points={plot(ref.profile)} stroke="#ffbf82" stroke-dasharray="6 5" />)}
+          <line data-mark x1="265" y1="0" x2="265" y2="210" stroke="white" stroke-width="1.5" opacity=".85" />
+        </svg>
+        <label class="sem-radius" for="sem-distance">
+          {t("Radius from centre", "距柱心半径")} <output for="sem-distance" data-radius>133 nm</output>
+        </label>
+        <input type="range" min="0" max="300" value="133" id="sem-distance" data-pixel={profile.pixelNm} />
+      </div>
+      <div class="sem-controls">
+        <fieldset>
+          <legend>{t("Angle from vertical", "偏离竖直方向的角度")}</legend>
+          {profile.alternatives.map((entry,i)=><button type="button" data-select={i} aria-pressed={i===start?"true":"false"}>{entry.angle}°</button>)}
+        </fieldset>
+        <div class="sem-error">
+          <span>{t("Profile error · lower is closer", "曲线误差 · 越小越接近")}</span>
+          <strong data-error-value aria-live="polite">{rmse(refs[start].profile)}</strong>
+        </div>
+        <button class="sem-reveal" type="button" data-reveal aria-expanded="false" aria-controls="sem-result"
+          data-show={t("Reveal our fit", "揭晓拟合结果")} data-hide={t("Try again", "重新比较")}>{t("Reveal our fit", "揭晓拟合结果")}</button>
+      </div>
+      <p id="sem-result" class="sem-result" hidden aria-live="polite">
+        <strong>{t("Saved estimate", "已锁定估计")} {profile.fitAngle}° &nbsp; · &nbsp; {t("Simulated angle", "模拟真值")} {profile.simulatedAngle}°</strong>
+        {t("We saved the estimate before revealing the geometry. The fitted curve comes from a wider calibration library than the four choices above.", "我们先保存估计值，再查看样品的几何参数。拟合用的标定库包含更多角度，上面四条只供手动比较。")}
+      </p>
+    </div>
+    <noscript><p>{t("The recorded fit was 12.6° and the simulated angle was 12.7°. Enable JavaScript to compare the curves.", "记录中的拟合值为 12.6°，模拟真值为 12.7°。启用 JavaScript 即可比较曲线。")}</p></noscript>
+    <p class="sem-caption">{t("Drag the radius to follow one ring. The error is the root mean square difference in brightness over 300 radial bins. This replay uses one simulated specimen with fixed reference radius and blur. It runs entirely in your browser.", "拖动半径，观察柱子上的圆圈。曲线误差是 300 个径向区间内亮度差的均方根。回放只用一个模拟样品，切换参考角度时半径和模糊程度保持固定。所有操作都在浏览器内完成。")}</p>
+  </section>
+  <section class="sem-record" aria-labelledby="sem-evidence">
+    <div>
+      <p class="sem-label"><span></span> MicHack 3 &nbsp; / &nbsp; {t("Team record", "团队记录")}</p>
+      <h2 id="sem-evidence">{t("Nine tasks, one virtual SEM", "一台虚拟电镜，九项任务")}</h2>
+      <p>{t("On December 17, 2026, the SEM Defect Hunt team leaderboard showed SciencesLoop in third place with 8,843.95 points. That snapshot combines the best team score for each task.", "2026 年 12 月 17 日，SEM Defect Hunt 团队榜上，SciencesLoop 以 8,843.95 分位列第三。榜单逐题取队内最高分后相加。")}</p>
+      <p>{t("The Python demo uses a synthetic disk to show when the agent asks for another scan. The film also covers guided practice and separate local experiments. All imaging here used a virtual instrument.", "公开的 Python 示例用合成圆盘展示何时需要重拍。短片还记录了人工参与的练习和单独的本地实验。所有成像均来自虚拟仪器。")}</p>
+    </div>
+    <nav aria-label={t("Project links", "项目链接")}>
+      <a href={u(article)}>{t("Read the project note", "阅读项目笔记")} <span>→</span></a>
+      <a href={repo + "/blob/main/docs/sem-defect-hunt.pdf"}>{t("Two-page summary · PDF","两页项目摘要 · PDF")} <span>↗</span></a>
+      <a href={repo + "/tree/submission#run-the-final-measurements"}>{t("Run Q3 and Q9 in Python", "运行 Q3 和 Q9 示例")} <span>↗</span></a>
+      <a href={repo + "#quick-start"}>{t("Try the disk example", "运行圆盘示例")} <span>↗</span></a>
+      <a href={leaderboard}>{t("Team leaderboard", "团队排行榜")} <span>↗</span></a>
+      <a href={guide}>{t("Challenge guide", "官方赛题指南")} <span>↗</span></a>
+    </nav>
+  </section>
+  <p class="sem-credit">{t("Virtual SEM by Diogo Aguiam and Joana Santos, INL. Film, local simulation and analysis by SciencesLoop.", "虚拟电镜由 INL 的 Diogo Aguiam 和 Joana Santos 开发。短片、本地模拟与分析由 SciencesLoop 制作。")}</p>
+</article>
+<script>
+  import { initSemReplay } from "../lib/semReplay";
+  document.querySelectorAll<HTMLElement>("[data-sem]").forEach(initSemReplay);
+</script>

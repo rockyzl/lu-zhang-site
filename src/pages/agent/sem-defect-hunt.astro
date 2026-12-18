@@ -1,0 +1,12 @@
+---
+import Base from "../../layouts/Base.astro";
+import SEMDefectHunt from "../../components/SEMDefectHunt.astro";
+import { u } from "../../lib/url";
+---
+<Base
+  title="SEM Defect Hunt · SciencesLoop · MicHack 3"
+  description="Watch a virtual scanning electron microscope look for defects. Compare the signal from an array of nanopillars with reference profiles and reveal the angle our team measured."
+  ogImage={new URL(u("/demos/sem-defect-hunt/cover.jpg"), Astro.site).href}
+>
+  <SEMDefectHunt locale="en" />
+</Base>

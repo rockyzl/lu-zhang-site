@@ -33,6 +33,28 @@ export const DEMO_REGISTRY_SCHEMA_VERSION = "sciencesloop.demo-registry.v1" as c
 // Agent-index pages separately.
 export const demos: readonly Demo[] = [
   {
+    id: "sem-defect-hunt",
+    path: "/agent/sem-defect-hunt/",
+    articlePath: "/blog/2026-12-17-sem-defect-hunt/",
+    repoUrl: "https://github.com/rockyzl/sem-defect-hunt",
+    featured: true,
+    title: { en: "SEM Defect Hunt", zh: "SEM Defect Hunt · 虚拟电镜找缺陷" },
+    tagline: {
+      en: "When is a virtual microscope image sharp enough to measure?",
+      zh: "图像要清晰到什么程度，才值得报出测量值？",
+    },
+    summary: {
+      en: "Watch the MicHack 3 film and compare a simulated nanopillar array with four reference profiles. Reveal the saved angle estimate and check it against the geometry of the simulated specimen.",
+      zh: "看 MicHack 3 项目短片，试着给一组模拟纳米柱匹配参考曲线。再揭晓当时保存的角度估计，与生成样品时设定的角度对照。",
+    },
+    tags: ["virtual SEM", "microscopy", "metrology", "MicHack 3"],
+    sources: [{
+      kind: "documentation",
+      label: { en: "SEM Defect Hunt challenge guide", zh: "SEM Defect Hunt 官方说明" },
+      url: "https://virtual-sem-hackathon.bracara-photonics.com/guide?competition=sem-defect-hunt",
+    }],
+  },
+  {
     id: "electrochemistry-research-workflow",
     path: "/workflow/electrochemistry/",
     featured: true,
