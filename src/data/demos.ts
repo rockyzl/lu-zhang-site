@@ -44,8 +44,8 @@ export const demos: readonly Demo[] = [
       zh: "图像要清晰到什么程度，才值得报出测量值？",
     },
     summary: {
-      en: "SciencesLoop placed third in SEM Defect Hunt with 8,843.95 points. Watch the MicHack 3 film, then compare four reference profiles to estimate the angle of a simulated nanopillar’s sidewall.",
-      zh: "SciencesLoop 团队以 8,843.95 分在 SEM Defect Hunt 中获得第三名。看完 MicHack 3 项目短片，试着比对四条参考曲线，估算模拟纳米柱的侧壁倾角。",
+      en: "On Dec 17, 2026, SciencesLoop ranked third on the SEM Defect Hunt team leaderboard with 8,843.95 points. Watch the MicHack 3 film, then compare four reference profiles to estimate the angle of a simulated nanopillar’s sidewall.",
+      zh: "2026 年 12 月 17 日，SciencesLoop 在 SEM Defect Hunt 团队榜上以 8,843.95 分位列第三。看完 MicHack 3 项目短片，试着比对四条参考曲线，估算模拟纳米柱的侧壁倾角。",
     },
     tags: ["virtual SEM", "microscopy", "metrology", "MicHack 3"],
     sources: [{

@@ -132,10 +132,14 @@ const groups = [
         status_zh: "在线 Demo",
         tags: demo.tags,
         href: u(`${lp}${demo.path}`),
-        code: demo.id === "sem-defect-hunt" && demo.repoUrl ? { id: demo.id, url: demo.repoUrl } : null,
         external: false,
-        cta_en: "Try the live demo",
-        cta_zh: "试用 Demo",
+        ...(demo.id === "sem-defect-hunt"
+          ? {
+              code: demo.repoUrl ? { id: demo.id, url: demo.repoUrl } : null,
+              cta_en: "Try the replay",
+              cta_zh: "体验回放",
+            }
+          : { cta_en: "Try the live demo", cta_zh: "试用 Demo" }),
       })),
       {
         name: "Scientific Discovery Flight Simulator",
