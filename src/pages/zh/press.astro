@@ -9,7 +9,10 @@ const profiles = press.items.filter((p) => p.date === "—");
 dated.sort((a, b) => (b.date > a.date ? 1 : -1));
 const videos = press.videos ?? [];
 ---
-<Base title={(locale === "zh" ? "媒体 — " : "Press — ") + "张鲁 Lu Zhang"}>
+<Base
+  title={(locale === "zh" ? "媒体 — " : "Press — ") + "张鲁 Lu Zhang"}
+  description="阅读有关张鲁团队筛选液流电池材料、研究电解液配方的报道，观看张鲁在 JCESR 视频中介绍聚合物在液流电池中的应用。"
+>
   <div class="container" style="padding-top: 3rem;">
     <span class="eyebrow">{t("page.press.eyebrow", locale)}</span>
     <h1>{t("page.press.title", locale)}</h1>

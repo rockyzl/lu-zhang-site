@@ -1,5 +1,6 @@
 ---
 import Base from "../../layouts/Base.astro";
+import { sciencesLoopYouTube } from "../../data/brand";
 import { u } from "../../lib/url";
 import { detectLocale } from "../../lib/i18n";
 
@@ -58,10 +59,13 @@ const education = isZh
       </div>
       <p class="ab-intro">
         {isZh ? (
-          <>我构建<span class="accent">有据可查、可测试的 AI 智能体</span>，用于科学与运营 —— 把高上下文的知识工作流变成可靠的软件。SciencesLoop 是我把这些工作放在公开处的地方：研究笔记、小工具，以及关于"怎样让 agent 可靠"的 AI-for-Science 实验。</>
+          <>我创建了 <span class="accent">SciencesLoop</span>，探索怎样用 AI 改进科研工作流，先从电池与电化学研究做起。比如，两块电池的容量衰减速度不同，我想先核对各自的测试条件，再决定下一步做什么实验。</>
         ) : (
-          <>I build <span class="accent">grounded, testable AI agents</span> for science and operations — turning high-context knowledge workflows into reliable software. SciencesLoop is where I keep the work in the open: field notes, small tools, and AI-for-Science experiments focused on what makes agents reliable.</>
+          <>I founded <span class="accent">SciencesLoop</span> to build AI workflows for scientific R&amp;D, starting with batteries and electrochemistry. If two cells lose capacity at different rates, I’d compare their test conditions before planning the next experiment.</>
         )}
+      </p>
+      <p class="ab-links">
+        <a href={sciencesLoopYouTube} target="_blank" rel="noopener">{isZh ? "SciencesLoop 官方 YouTube 频道 ↗" : "Official SciencesLoop YouTube channel ↗"}</a>
       </p>
       <div class="ab-meta">
         <span>{isZh ? "常驻芝加哥" : "Based in Chicago"}</span>
@@ -110,6 +114,7 @@ const education = isZh
       <p class="ab-links">
         <a href={u(isZh ? "/zh/awards/" : "/awards/")}>{isZh ? "完整荣誉与认可 →" : "Full awards & recognition →"}</a>
         <a href={u(isZh ? "/zh/research-archive/" : "/research-archive/")}>{isZh ? "研究档案 →" : "Research archive →"}</a>
+        <a href={u(isZh ? "/zh/cv/" : "/cv/")}>{isZh ? "学术简历 →" : "Academic CV →"}</a>
       </p>
     </section>
 

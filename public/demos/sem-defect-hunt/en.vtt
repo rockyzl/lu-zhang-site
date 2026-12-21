@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00.292 --> 00:03.292 line:7%
+We found the particle.
+So why did our answer fail?
+
+00:03.375 --> 00:06.292 line:7%
+We had the right spot.
+The image was too blurry.
+
+00:06.875 --> 00:11.792 line:7%
+We're SciencesLoop. Our agent
+operates a virtual scanning electron microscope.
+
+00:11.917 --> 00:15.667 line:7%
+In competition, each operator
+gets one answer per task.
+
+00:16.250 --> 00:20.083 line:7%
+At first, we guided the search
+and reviewed tricky scans by hand.
+
+00:20.208 --> 00:24.375 line:7%
+Take this nanopillar. From above,
+its sloping wall looks like a ring.
+
+00:24.958 --> 00:27.917 line:7%
+The width of that ring tells us
+how steep the wall is.
+
+00:28.000 --> 00:31.542 line:7%
+But blur changes the width, too.
+Some of our angles were wrong.
+
+00:32.125 --> 00:34.333 line:7%
+We needed a way to test what went wrong.
+
+00:34.417 --> 00:38.417 line:7%
+So we built an offline digital twin
+around the public simulator.
+
+00:39.000 --> 00:41.417 line:7%
+We made reference pillars with known angles.
+
+00:41.542 --> 00:45.125 line:7%
+Then we varied focus and alignment
+on separate test samples.
+
+00:45.708 --> 00:48.708 line:7%
+Watch what happens
+when the agent aligns the beam.
+
+00:48.833 --> 00:52.167 line:7%
+Same magnification.
+Now you can see the missing square.
+
+00:52.750 --> 00:57.000 line:7%
+Back to the particle.
+The agent scans a wide area, then zooms in.
+
+00:57.125 --> 01:00.792 line:7%
+It now checks for sharp edges
+and clear gaps on both sides.
+
+01:01.375 --> 01:04.375 line:7%
+For the pillars, we tried the opposite.
+We zoomed out.
+
+01:04.500 --> 01:09.333 line:7%
+The agent lines up the repeating pattern
+and averages the signal across pillars.
+
+01:09.917 --> 01:14.333 line:7%
+It compares that brightness profile
+with our references, accounting for blur.
+
+01:14.417 --> 01:16.917 line:7%
+That gives us an estimate of the wall angle.
+
+01:17.500 --> 01:21.833 line:7%
+If the fit is uncertain, the agent
+can adjust the optics and scan again.
+
+01:21.958 --> 01:24.458 line:7%
+Once the evidence is strong enough, it stops.
+
+01:25.042 --> 01:28.625 line:7%
+On a fresh local sample,
+we locked in our estimate first.
+
+01:28.708 --> 01:31.542 line:7%
+Only then did we reveal the simulated angle.
+
+01:32.125 --> 01:35.625 line:7%
+We replayed old failures
+and tried fresh practice samples.
+
+01:35.750 --> 01:39.167 line:7%
+In two full practice runs,
+every first answer passed.
+
+01:39.750 --> 01:43.417 line:7%
+Now we're testing the spacing between wires
+as a built-in ruler.
+
+01:43.542 --> 01:46.833 line:7%
+We're adding more examples
+at each angle and level of blur.
+
+01:47.417 --> 01:49.583 line:7%
+We started by guiding the microscope.
+
+01:49.708 --> 01:52.917 line:7%
+Now the agent decides
+when it's seen enough to answer.

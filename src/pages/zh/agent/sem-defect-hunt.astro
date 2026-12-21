@@ -1,0 +1,12 @@
+---
+import Base from "../../../layouts/Base.astro";
+import SEMDefectHunt from "../../../components/SEMDefectHunt.astro";
+import { u } from "../../../lib/url";
+---
+<Base
+  title="SEM Defect Hunt · 虚拟电镜找缺陷 · SciencesLoop · 张鲁 Lu Zhang"
+  description="看一台虚拟扫描电镜怎样找到缺陷。亲手比对纳米柱阵列的亮度曲线，再揭晓我们的侧壁倾角估计与模拟真值。"
+  ogImage={new URL(u("/demos/sem-defect-hunt/cover.jpg"), Astro.site).href}
+>
+  <SEMDefectHunt locale="zh" />
+</Base>

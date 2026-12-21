@@ -8,7 +8,10 @@ const isZh = locale === "zh";
 const sorted = [...techReports].sort((a, b) => b.year - a.year);
 const hasReportUrl = (r) => typeof r.url === "string" && r.url.length > 0;
 ---
-<Base title={(isZh ? "技术报告 — " : "Technical Reports — ") + "张鲁 Lu Zhang"}>
+<Base
+  title={(isZh ? "技术报告 — " : "Technical Reports — ") + "张鲁 Lu Zhang"}
+  description="张鲁参与撰写的储能技术报告，包括美国能源部的液流电池技术战略评估，以及液流电池隔膜和硅复合电极黏结剂研究。"
+>
   <div class="container" style="padding-top: 3rem;">
     <span class="eyebrow">{t("page.reports.eyebrow", locale)}</span>
     <h1>{t("page.reports.title", locale)}</h1>

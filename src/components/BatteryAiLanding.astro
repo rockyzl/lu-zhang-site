@@ -1,6 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import { u } from "../lib/url";
+import { demoArticlePath } from "../lib/demoArticle";
 
 const { locale = "en" } = Astro.props;
 const zh = locale === "zh";
@@ -51,8 +52,8 @@ const stages = [
 <Base
   title={t("Battery & Electrochemistry AI Workflows | SciencesLoop", "电池与电化学研发 AI 工作流程 | SciencesLoop")}
   description={t(
-    "One-stop, adaptive AI workflows for battery and electrochemistry R&D: integrate experiments, simulation, machine learning and existing scientific tools in a unified workspace.",
-    "面向电池与电化学研发的一站式自适应 AI 工作流：在统一入口整合实验数据、仿真、机器学习和已有科研工具。"
+    "Trace battery measurements to test conditions, compare impedance fits and check capacity forecasts against a baseline using public data.",
+    "从样品编号和测试条件入手，用公开电池数据比较阻抗谱拟合结果，检验容量预测能否优于简单基线，并了解如何在实验室试用这套流程。"
   )}
   alternatePath={u(zh ? "/battery-ai/" : "/zh/battery-ai/")}
 >
@@ -91,12 +92,21 @@ const stages = [
     <section aria-labelledby="evidence" class="evidence">
       <p class="eyebrow">{t("SHOW THE EVIDENCE", "展示现有证据")}</p>
       <h2 id="evidence">{t("What you can inspect today", "目前可以检查的内容")}</h2>
-      <p>{t(
-        "The Battery Research Workbench demonstrates analysis on a public measured-data case, with source-linked inputs and bounded numerical tools. It is a research demo—not proof of production accuracy on your instruments or autonomous lab operation.",
-        "Battery Research Workbench 展示基于公开实测数据的分析流程，包含可追溯输入与有边界的数值工具。这是科研演示，不代表已验证客户仪器上的生产准确率或实现无人值守实验室。"
-      )}</p>
+      <p>
+        <a href={u(zh ? "/zh/workflow/electrochemistry/" : "/workflow/electrochemistry/")}>{t("Run the electrochemistry workflow", "运行电化学分析示例")}</a>{t(
+          " to compare circuit fits to measured electrochemical impedance spectroscopy (EIS) data.",
+          "，用实测的电化学阻抗谱（EIS）比较不同的电路拟合方案。"
+        )}
+        <a href={u(zh ? "/zh/agent/battery-research/" : "/agent/battery-research/")}>{t("Open the Battery Research Workbench", "打开电池研究工作台")}</a>{t(
+          " to inspect individual spectra or try a CSV file from your lab. These examples use public data. Check the method on your own instruments before relying on it.",
+          "，逐条查看阻抗谱，或导入实验室的 CSV 文件。示例使用的是公开数据，实际应用前还需用自己的仪器和数据验证。"
+        )}
+      </p>
+      <p>
+        <a href={u(demoArticlePath("kit-battery-early-warning", locale))}>{t("Can EIS improve battery early warning?", "加入 EIS，能让电池衰减预警更准吗？")}</a>
+        {t("This case study compares forecasts for the same KIT cells with and without impedance features.", "文中用同一批 KIT 电芯记录，比较模型加入阻抗特征前后的表现。")}
+      </p>
       <div class="evidence-links">
-        <a href={u(zh ? "/zh/agent/battery-research/" : "/agent/battery-research/")}>{t("Battery Research Workbench (public-data demo)", "电池研发工作台（公开数据演示）")}</a>
         <a href={u(zh ? "/zh/energy-materials-ai/" : "/energy-materials-ai/")}>{t("Energy materials research prototype", "能源材料研发原型")}</a>
         <a href={u(zh ? "/zh/about/" : "/about/")}>{t("About founder Lu Zhang", "了解创始人张鲁 Lu Zhang")}</a>
       </div>
@@ -142,7 +152,7 @@ const stages = [
   .battery-ai-page .question p, .battery-ai-page .step p { font-size: .95rem; color: var(--c-muted); }
   .battery-ai-page .step span { display: block; font-size: .8rem; font-weight: 800; color: var(--c-accent); padding-bottom: .75rem; }
   .battery-ai-page .evidence-links { display: flex; flex-direction: column; align-items: flex-start; gap: .75rem; padding: 1rem 0; }
-  .battery-ai-page .evidence-links a { color: var(--c-accent); font-weight: 650; text-underline-offset: 3px; }
+  .battery-ai-page .evidence a { color: var(--c-accent); font-weight: 650; text-decoration: underline; text-underline-offset: 3px; }
   .battery-ai-page .closing { margin-top: 2.5rem; padding: 2rem 1.5rem !important; border: 1px solid var(--c-border); border-radius: 1rem; background: var(--c-card); }
   @media (max-width: 800px) {
     .battery-ai-page { padding-top: 1.5rem; }
