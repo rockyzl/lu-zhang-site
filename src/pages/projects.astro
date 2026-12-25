@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import ProjectDemoLinks from "../components/ProjectDemoLinks.astro";
 import { u } from "../lib/url";
 import { detectLocale } from "../lib/i18n";
 import { liveDemos } from "../data/demos";
@@ -132,8 +133,13 @@ const groups = [
         tags: demo.tags,
         href: u(`${lp}${demo.path}`),
         external: false,
-        cta_en: "Try the live demo",
-        cta_zh: "试用 Demo",
+        ...(demo.id === "sem-defect-hunt"
+          ? {
+              code: demo.repoUrl ? { id: demo.id, url: demo.repoUrl } : null,
+              cta_en: "Try the replay",
+              cta_zh: "体验回放",
+            }
+          : { cta_en: "Try the live demo", cta_zh: "试用 Demo" }),
       })),
       {
         name: "Scientific Discovery Flight Simulator",
@@ -270,13 +276,15 @@ const groups = [
         <p style="color: var(--c-muted); font-size: 0.95rem; margin-top: -0.5rem;">{isZh ? g.sub_zh : g.sub_en}</p>
         <div class="featured-grid">
           {g.items.map((p) => {
-            const Outer = p.href ? "a" : "div";
+            const code = "code" in p ? p.code : null;
+            const singleLink = p.href && !code;
+            const Outer = singleLink ? "a" : "div";
             const loopiLauncher = p.href?.endsWith("#loopi");
-            const outerProps = p.href
+            const outerProps = singleLink
               ? (p.external
                   ? { href: p.href, target: "_blank", rel: "noopener", class: "project-card" }
                   : { href: p.href, class: "project-card", ...(loopiLauncher ? { "data-loopi-launch": "" } : {}) })
-              : { class: "project-card" };
+              : { class: "project-card", id: code?.id };
             const status = isZh ? p.status_zh : p.status_en;
             const cta = isZh ? p.cta_zh : p.cta_en;
             return (
@@ -285,7 +293,9 @@ const groups = [
                 <div class="name">{p.name}</div>
                 <div class="tagline">{isZh ? p.tagline_zh : p.tagline_en}</div>
                 <div class="description">{isZh ? p.desc_zh : p.desc_en}</div>
-                {cta && <div class="links">{cta} ↗</div>}
+                {code ? (
+                  <ProjectDemoLinks name={p.name} demoUrl={p.href} repoUrl={code.url} cta={cta} locale={locale} />
+                ) : cta && <div class="links">{cta} ↗</div>}
                 <div class="tags">
                   {p.tags.map((tg) => <span class="tag">{tg}</span>)}
                 </div>
