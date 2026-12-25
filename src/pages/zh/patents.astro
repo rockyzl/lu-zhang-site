@@ -1,4 +1,5 @@
 ---
+import { patentUrl } from "../../lib/researchLinks";
 import Base from "../../layouts/Base.astro";
 import { u } from "../../lib/url";
 import { detectLocale, t } from "../../lib/i18n";
@@ -17,7 +18,7 @@ const issued = [
     title_en: p.title_en,
     title_cn: p.title_cn,
     inventors: p.inventors,
-    note: p.note,
+    note: p.note, url: p.url,
   })),
 ];
 
@@ -27,7 +28,7 @@ const byTopic = issued.reduce((acc, p) => {
 }, {});
 
 const ISSUED = issued.length;
-const APPS = extra.published_applications.length + extra.internal_applications.length;
+const APPS = extra.published_applications.length;
 const TOTAL = ISSUED + APPS;
 ---
 <Base
@@ -35,7 +36,7 @@ const TOTAL = ISSUED + APPS;
   description="按技术方向查阅张鲁参与发明的液流电池、锂离子电池电解液和硅负极黏结剂专利，区分已授权专利与公开申请。"
 >
   <div class="container" style="padding-top: 3rem;">
-    <span class="eyebrow">共 {TOTAL} 项 · 已授权 {ISSUED} 项 · 申请 {APPS} 项</span>
+    <span class="eyebrow">共 {TOTAL} 项 · 已授权 {ISSUED} 项 · 已公开申请 {APPS} 项</span>
     <h1>{t("page.patents.title", locale)}</h1>
     <p class="lead">{t("page.patents.lead", locale)}</p>
 
@@ -46,12 +47,12 @@ const TOTAL = ISSUED + APPS;
         {items.sort((a, b) => b.year - a.year).map((p) => (
           <div class="entry">
             <div class="title">
-              <a href={`https://patents.google.com/patent/${p.patent_no.replace(/\s|,/g, "")}`}>{p.patent_no}</a>
+              <a href={patentUrl(p)}>{p.patent_no}</a>
               <span style="color: var(--c-muted); font-weight: 400;"> ({p.year})</span>
               {p.note && <span class="badge" style="background: #dcefe8; color: #0a5849;">continuation</span>}
             </div>
             <div class="meta">{p.title_en}</div>
-            <div class="meta" style="font-style: italic;">Inventors: {p.inventors}</div>
+            <div class="meta" style="font-style: italic;">发明人　{p.inventors}</div>
           </div>
         ))}
       </section>
@@ -63,26 +64,11 @@ const TOTAL = ISSUED + APPS;
         <div class="title">
           <a href={a.link}>{a.app_no}</a>
           <span style="color: var(--c-muted); font-weight: 400;"> ({a.year})</span>
-          <span class="badge" style={`background: ${a.status === 'Pending' ? '#ddeede' : '#f0eee5'}; color: ${a.status === 'Pending' ? '#215d3a' : '#6a736a'};`}>{a.status.toLowerCase()}</span>
+          <span class="badge">{a.publication_date}</span>
         </div>
-        <div class="meta">{a.title_en}</div>
-        <div class="meta" style="font-style: italic;">Inventors: {a.inventors}</div>
-        <div class="meta">Filing no.: {a.filing_no} · Topic: {a.topic}</div>
-      </div>
-    ))}
-
-    <h2 style="margin-top: 3rem;">{t("page.patents.draft", locale)} ({extra.internal_applications.length})</h2>
-    {extra.internal_applications.map((a) => (
-      <div class="entry">
-        <div class="title">
-          {a.name}
-          <span style="color: var(--c-muted); font-weight: 400;"> ({a.year})</span>
-          <span class="badge" style="background: #f0eee5; color: #6a736a;">non-provisional</span>
-        </div>
-        <div class="meta">{a.title_en}</div>
-        <div class="meta">Provisional: {a.provisional_no}. {a.status}.</div>
-        <div class="meta" style="font-style: italic;">Inventors: {a.inventors}</div>
-        <div class="meta">{a.note}</div>
+        <div class="meta">{a.title_cn} · {a.title_en}</div>
+        <div class="meta" style="font-style: italic;">发明人　{a.inventors}</div>
+        <div class="meta">申请号　{a.filing_no} · {a.topic}</div>
       </div>
     ))}
 

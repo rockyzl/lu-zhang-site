@@ -1,152 +1,193 @@
 [
   {
+    "title": "From machine learning to chemical insight: Darwinian chance and the stability of charge carriers in flow batteries",
+    "topic": "ML for electrolyte stability / DMB redoxmer",
+    "authors": "Jingjing Zhang, Lily A. Robertson, Ilya A. Shkrob, Rajeev S. Assary, Lu Zhang",
+    "journal": "Journal of Materials Chemistry A",
+    "year": 2026,
+    "doi": "https://doi.org/10.1039/d6ta00771f",
+    "sourceUrl": "https://doi.org/10.1039/d6ta00771f",
+    "details": "14, 27834-27842",
+    "role": "co",
+    "verified": true,
+    "kind": "journal",
+    "review": false
+  },
+  {
     "title": "A comparative computational and scanning electrochemical microscopy study of factors influencing electron transfer at the hydrogenated and pristine graphite – propylene carbonate electrochemical interface",
     "topic": "Electrochemical Analysis and Applications",
-    "authors": "Jason D. Howard, Dipobrato Sarbapalli, Abhiroop Mishra, Nannan Shan, Garvit Agarwal, Jingjing Zhang, et al.",
+    "authors": "Jason Howard, Dipobrato Sarbapalli, Abhiroop Mishra, Nannan Shan, Garvit Agarwal, Jingjing Zhang, Michael J. Counihan, Lu Zhang, Rajeev S. Assary, Larry A. Curtiss, Joaquín Rodríguez-López",
     "journal": "Journal of Materials Chemistry A",
     "year": 2025,
-    "citations": 2,
     "doi": "https://doi.org/10.1039/d4ta07050j",
+    "sourceUrl": "https://doi.org/10.1039/d4ta07050j",
+    "details": "13, 10097-10110",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 2
   },
   {
     "title": "Automation-Accelerated Electrolyte Design Mitigates Solubility Competition between Redox-Active Molecules and Supporting Salts",
     "topic": "Advanced battery technologies research",
-    "authors": "Juran Noh, Heather Job, Hieu A. Doan, Kee Sung Han, Lily A. Robertson, Lu Zhang, et al.",
+    "authors": "Juran Noh, Heather Marie Job, Hieu A. Doan, Kee Sung Han, Lily A. Robertson, Lu Zhang, Rajeev Surendran Assary, Karl T. Mueller, Vijayakumar Murugesan, Yangang Liang",
     "journal": "ACS Applied Energy Materials",
     "year": 2025,
-    "citations": 0,
     "doi": "https://doi.org/10.1021/acsaem.5c02546",
+    "sourceUrl": "https://doi.org/10.1021/acsaem.5c02546",
+    "details": "8, 13978-13985",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false
+  },
+  {
+    "title": "Designer Fluorescent Redoxmer Self-Reports Side Reactions in Nonaqueous Redox Flow Batteries",
+    "topic": "Flow batteries",
+    "authors": "Lily A. Robertson, Ilya A. Shkrob, Zhiguang Li, Garvit Agarwal, Zhou Yu, Rajeev S. Assary, Lei Cheng, Lu Zhang, Zhengcheng Zhang",
+    "journal": "Batteries & Supercaps",
+    "year": 2025,
+    "doi": "https://doi.org/10.1002/batt.202400597",
+    "sourceUrl": "https://doi.org/10.1002/batt.202400597",
+    "details": "8, e202400597",
+    "role": "co",
+    "verified": true,
+    "kind": "journal",
+    "review": false
   },
   {
     "title": "An integrated high-throughput robotic platform and active learning approach for accelerated discovery of optimal electrolyte formulations",
     "topic": "Advanced battery technologies research",
-    "authors": "Juran Noh, Hieu A. Doan, Heather Job, Lily A. Robertson, Lu Zhang, Rajeev S. Assary, et al.",
+    "authors": "Juran Noh, Hieu A. Doan, Heather Job, Lily A. Robertson, Lu Zhang, Rajeev S. Assary, Karl Mueller, Vijayakumar Murugesan, Yangang Liang",
     "journal": "Nature Communications",
     "year": 2024,
-    "citations": 62,
     "doi": "https://doi.org/10.1038/s41467-024-47070-5",
+    "sourceUrl": "https://doi.org/10.1038/s41467-024-47070-5",
+    "details": "15, 2757",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 62
   },
   {
-    "title": "Simulation guided molecular design of hydrofluoroether solvent for high energy batteries",
-    "topic": "Advanced Battery Materials and Technologies",
-    "authors": "Yu Zhou, Zhangxing Shi, Sambasiva R. Bheemireddy, Ethan P. Kamphaus, Xingyi Lyu, Mohammad Afsar Uddin, et al.",
-    "journal": "Journal of Materials Chemistry A",
+    "title": "Kinetic Control over Disproportionation Stabilizes Wurster’s Blue Catholyte for Nonaqueous Redox Flow Batteries",
+    "topic": "Flow batteries",
+    "authors": "Xiaoting Fang, Zhiguang Li, Lifan Zeng, Heonjae Jeong, Diqing Yue, Lily A. Robertson, Yuyue Zhao, Lei Cheng, Ilya A. Shkrob, Xiaoliang Wei, Lu Zhang",
+    "journal": "ACS Energy Letters",
     "year": 2024,
-    "citations": 5,
-    "doi": "https://doi.org/10.1039/d3ta07670a",
+    "doi": "https://doi.org/10.1021/acsenergylett.4c02449",
+    "sourceUrl": "https://doi.org/10.1021/acsenergylett.4c02449",
+    "details": "9, 5737-5743",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false
   },
   {
     "title": "Multifaceted effects of ring fusion on the stability of charged dialkoxyarene redoxmers",
     "topic": "Advanced battery technologies research",
-    "authors": "Zhiguang Li, Heonjae Jeong, Xiaoting Fang, Yuyue Zhao, Lily A. Robertson, Jingjing Zhang, et al.",
+    "authors": "Zhiguang Li, Heonjae Jeong, Xiaoting Fang, Yuyue Zhao, Lily A. Robertson, Jingjing Zhang, Ilya A. Shkrob, Lei Cheng, Xiaoliang Wei, Lu Zhang",
     "journal": "Journal of Power Sources",
     "year": 2024,
-    "citations": 3,
     "doi": "https://doi.org/10.1016/j.jpowsour.2024.234689",
+    "sourceUrl": "https://doi.org/10.1016/j.jpowsour.2024.234689",
+    "details": "608, 234689",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 3
   },
   {
-    "title": "Publisher Correction: An integrated high-throughput robotic platform and active learning approach for accelerated discovery of optimal electrolyte formulations",
-    "topic": "Innovative Microfluidic and Catalytic Techniques Innovation",
-    "authors": "Juran Noh, Hieu A. Doan, Heather Job, Lily A. Robertson, Lu Zhang, Rajeev S. Assary, et al.",
-    "journal": "Nature Communications",
+    "title": "Simulation guided molecular design of hydrofluoroether solvent for high energy batteries",
+    "topic": "Advanced Battery Materials and Technologies",
+    "authors": "Zhou Yu, Zhangxing Shi, Sambasiva R. Bheemireddy, Ethan Kamphaus, Xingyi Lyu, Mohammad Afsar Uddin, Zhiguang Li, Zhenzhen Yang, Tao Li, Jeffrey S. Moore, Lu Zhang, Lei Cheng",
+    "journal": "Journal of Materials Chemistry A",
     "year": 2024,
-    "citations": 0,
-    "doi": "https://doi.org/10.1038/s41467-024-47608-7",
+    "doi": "https://doi.org/10.1039/d3ta07670a",
+    "sourceUrl": "https://doi.org/10.1039/d3ta07670a",
+    "details": "12, 6294-6301",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "other"
+    "kind": "journal",
+    "review": false,
+    "citations": 5
   },
   {
-    "title": "Repurposing Plastics into Membranes for Redox Flow Batteries",
-    "topic": "Advanced battery technologies research",
-    "authors": "Andrea Diaz, Zhongbo Zhang, Lu Zhang, Shrayesh N. Patel",
-    "journal": "ECS Meeting Abstracts",
+    "title": "Stable, Impermeable Hexacyanoferrate Anolyte for Nonaqueous Redox Flow Batteries",
+    "topic": "Flow battery — Wurster's Blue (TMPD) catholyte",
+    "authors": "Yuyue Zhao, Sambasiva R. Bheemireddy, Diqing Yue, Zhou Yu, Mohammad Afsar Uddin, Haoyu Liu, Zhiguang Li, Xiaoting Fang, Xingyi Lyu, Garvit Agarwal, Zhangxing Shi, Lily A. Robertson, Lei Cheng, Tao Li, Rajeev S. Assary, Venkat Srinivasan, Susan J. Babinec, Zhengcheng Zhang, Jeffrey S. Moore, Ilya A. Shkrob, Xiaoliang Wei, Lu Zhang",
+    "journal": "ACS Energy Letters",
     "year": 2024,
-    "citations": 0,
-    "doi": "https://doi.org/10.1149/ma2024-0218mtgabs",
-    "role": "co",
-    "affiliations": [],
+    "doi": "https://doi.org/10.1021/acsenergylett.4c01351",
+    "sourceUrl": "https://doi.org/10.1021/acsenergylett.4c01351",
+    "details": "9, 4273-4279",
+    "role": "corresponding",
     "verified": true,
-    "kind": "conference"
-  },
-  {
-    "title": "Concentration‐dependent Cycling of Phenothiazine‐based Electrolytes in Nonaqueous Redox Flow Cells",
-    "topic": "Advanced battery technologies research",
-    "authors": "Aman Preet Kaur, Bertrand J. Neyhouse, Ilya A. Shkrob, Yilin Wang, N. Harsha Attanayake, Rahul Kant Jha, et al.",
-    "journal": "Chemistry - An Asian Journal",
-    "year": 2023,
-    "citations": 12,
-    "doi": "https://doi.org/10.1002/asia.202201171",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "Colocalized Raman spectroscopy – scanning electrochemical microscopy investigation of redox flow battery dialkoxybenzene redoxmer degradation pathways",
-    "topic": "Electrochemical Analysis and Applications",
-    "authors": "Andrew S. Danis, Michael J. Counihan, Kendrich O. Hatfield, Jingjing Zhang, Garvit Agarwal, Lu Zhang, et al.",
-    "journal": "Electrochimica Acta",
-    "year": 2023,
-    "citations": 10,
-    "doi": "https://doi.org/10.1016/j.electacta.2023.142123",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false
   },
   {
     "title": "A cooperative degradation pathway for organic phenoxazine catholytes in aqueous redox flow batteries",
     "topic": "Advanced battery technologies research",
-    "authors": "Xiaoting Fang, Li‐Fan Zeng, Zhiguang Li, Lily A. Robertson, Ilya A. Shkrob, Lu Zhang, et al.",
+    "authors": "Xiaoting Fang, Lifan Zeng, Zhiguang Li, Lily A. Robertson, Ilya A. Shkrob, Lu Zhang, Xiaoliang Wei",
     "journal": "Next Energy",
     "year": 2023,
-    "citations": 9,
     "doi": "https://doi.org/10.1016/j.nxener.2023.100008",
+    "sourceUrl": "https://doi.org/10.1016/j.nxener.2023.100008",
+    "details": "1, 100008",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory",
-      "Energy Storage Systems (United States)"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 9
+  },
+  {
+    "title": "Colocalized Raman spectroscopy – scanning electrochemical microscopy investigation of redox flow battery dialkoxybenzene redoxmer degradation pathways",
+    "topic": "Electrochemical Analysis and Applications",
+    "authors": "Andrew S. Danis, Michael J. Counihan, Kendrich O. Hatfield, Jingjing Zhang, Garvit Agarwal, Lu Zhang, Rajeev S. Assary, Joaquín Rodríguez-López",
+    "journal": "Electrochimica Acta",
+    "year": 2023,
+    "doi": "https://doi.org/10.1016/j.electacta.2023.142123",
+    "sourceUrl": "https://doi.org/10.1016/j.electacta.2023.142123",
+    "details": "447, 142123",
+    "role": "co",
+    "verified": true,
+    "kind": "journal",
+    "review": false,
+    "citations": 10
+  },
+  {
+    "title": "Concentration-dependent Cycling of Phenothiazine-based Electrolytes in Nonaqueous Redox Flow Cells",
+    "topic": "Advanced battery technologies research",
+    "authors": "Aman Preet Kaur, Bertrand J. Neyhouse, Ilya A. Shkrob, Yilin Wang, N. Harsha Attanayake, Rahul Kant Jha, Qianwen Wu, Lu Zhang, Randy H. Ewoldt, Fikile R. Brushett, Susan A. Odom",
+    "journal": "Chemistry – An Asian Journal",
+    "year": 2023,
+    "doi": "https://doi.org/10.1002/asia.202201171",
+    "sourceUrl": "https://doi.org/10.1002/asia.202201171",
+    "details": "18, e202201171",
+    "role": "co",
+    "verified": true,
+    "kind": "journal",
+    "review": false,
+    "citations": 12
+  },
+  {
+    "title": "In silico discovery of a new class of anolyte redoxmers for non-aqueous redox flow batteries",
+    "topic": "Advanced battery technologies research",
+    "authors": "Akash Jain, Ilya A. Shkrob, Hieu A. Doan, Lily A. Robertson, Lu Zhang, Rajeev S. Assary",
+    "journal": "Digital Discovery",
+    "year": 2023,
+    "doi": "https://doi.org/10.1039/d3dd00050h",
+    "sourceUrl": "https://doi.org/10.1039/d3dd00050h",
+    "details": "2, 1197-1208",
+    "role": "co",
+    "verified": true,
+    "kind": "journal",
+    "review": false,
+    "citations": 3
   },
   {
     "title": "Liquid Redoxmers for Nonaqueous Redox Flow Batteries",
@@ -154,89 +195,59 @@
     "authors": "Lily A. Robertson, Mohammad Afsar Uddin, Ilya A. Shkrob, Jeffrey S. Moore, Lu Zhang",
     "journal": "ChemSusChem",
     "year": 2023,
-    "citations": 5,
     "doi": "https://doi.org/10.1002/cssc.202300043",
+    "sourceUrl": "https://doi.org/10.1002/cssc.202300043",
+    "details": "16, e202300043",
     "role": "corresponding",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": true,
+    "citations": 5
   },
   {
     "title": "Softening by charging: how collective modes of ionic association in concentrated redoxmer/electrolyte solutions define the structural and dynamic properties in different states of charge",
     "topic": "Spectroscopy and Quantum Chemical Studies",
-    "authors": "Hossam Farag, Aman Preet Kaur, Lily A. Robertson, Erik Sarnello, Xinyi Liu, Yilin Wang, et al.",
+    "authors": "Hossam Farag, Aman Preet Kaur, Lily A. Robertson, Erik Sarnello, Xinyi Liu, Yilin Wang, Lei Cheng, Ilya A. Shkrob, Lu Zhang, Randy H. Ewoldt, Tao Li, Susan A. Odom, Y Z",
     "journal": "Physical Chemistry Chemical Physics",
     "year": 2023,
-    "citations": 5,
     "doi": "https://doi.org/10.1039/d2cp04220g",
+    "sourceUrl": "https://doi.org/10.1039/d2cp04220g",
+    "details": "25, 4243-4254",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory",
-      "Energy Storage Systems (United States)"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 5
   },
   {
-    "title": "<i>In silico</i>discovery of a new class of anolyte redoxmers for non-aqueous redox flow batteries",
+    "title": "A chemical switch enabled autonomous two-stage crosslinking polymeric binder for high performance silicon anodes",
+    "topic": "Advancements in Battery Materials",
+    "authors": "Zhangxing Shi, Qian Liu, Zhenzhen Yang, Lily A. Robertson, Sambasiva R. Bheemireddy, Yuyue Zhao, Zhengcheng Zhang, Lu Zhang",
+    "journal": "Journal of Materials Chemistry A",
+    "year": 2022,
+    "doi": "https://doi.org/10.1039/d1ta07112b",
+    "sourceUrl": "https://doi.org/10.1039/d1ta07112b",
+    "details": "10, 1380-1389",
+    "role": "co",
+    "verified": true,
+    "kind": "journal",
+    "review": false,
+    "citations": 35
+  },
+  {
+    "title": "Fluorination Enables Simultaneous Improvements of a Dialkoxybenzene-Based Redoxmer for Nonaqueous Redox Flow Batteries",
     "topic": "Advanced battery technologies research",
-    "authors": "Akash Jain, Ilya A. Shkrob, Hieu A. Doan, Lily A. Robertson, Lu Zhang, Rajeev S. Assary",
-    "journal": "Digital Discovery",
-    "year": 2023,
-    "citations": 3,
-    "doi": "https://doi.org/10.1039/d3dd00050h",
+    "authors": "Sambasiva R. Bheemireddy, Zhiguang Li, Jingjing Zhang, Garvit Agarwal, Lily A. Robertson, Ilya A. Shkrob, Rajeev S. Assary, Zhengcheng Zhang, Xiaoliang Wei, Lei Cheng, Lu Zhang",
+    "journal": "ACS Applied Materials & Interfaces",
+    "year": 2022,
+    "doi": "https://doi.org/10.1021/acsami.2c04926",
+    "sourceUrl": "https://doi.org/10.1021/acsami.2c04926",
+    "details": "14, 28834-28841",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "Multifaceted Effects of Ring Fusion in Charged Dialkoxyarene Redoxmers",
-    "topic": "Advanced battery technologies research",
-    "authors": "Zhiguang Li, Heonjae Jeong, Xiaoting Fang, Yuyue Zhao, Jingjing Zhang, Ilya A. Shkrob, et al.",
-    "journal": "ECS Meeting Abstracts",
-    "year": 2023,
-    "citations": 0,
-    "doi": "https://doi.org/10.1149/ma2023-0172846mtgabs",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "conference"
-  },
-  {
-    "title": "Simulation Guided Molecular Design of Hydrofluoroether Solvent for High Energy Batteries",
-    "topic": "Advanced Battery Materials and Technologies",
-    "authors": "Yu Zhou, Zhangxing Shi, Sambasiva R. Bheemireddy, Ethan Kamphause, Xingyi Lyu, Mohammad Afsar Uddin, et al.",
-    "journal": "arXiv (Cornell University)",
-    "year": 2023,
-    "citations": 0,
-    "doi": "https://doi.org/10.48550/arxiv.2310.02188",
-    "role": "co",
-    "affiliations": [],
-    "verified": true,
-    "kind": "preprint"
-  },
-  {
-    "title": "Multifaceted Effects of Ring Fusion on the Stability of Charged Dialkoxyarene Redoxmers",
-    "topic": "Porphyrin and Phthalocyanine Chemistry",
-    "authors": "Zhiguang Li, Heonjae Jeong, Xiaoting Fang, Yuyue Zhao, Lily A. Robertson, Jingjing Zhang, et al.",
-    "journal": "SSRN Electronic Journal",
-    "year": 2023,
-    "citations": 0,
-    "doi": "https://doi.org/10.2139/ssrn.4642743",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory",
-      "Government of the United States of America"
-    ],
-    "verified": true,
-    "kind": "preprint"
+    "kind": "journal",
+    "review": false,
+    "citations": 5
   },
   {
     "title": "Multielectron Organic Redoxmers for Energy-Dense Redox Flow Batteries",
@@ -244,14 +255,43 @@
     "authors": "Xiaoting Fang, Zhiguang Li, Yuyue Zhao, Diqing Yue, Lu Zhang, Xiaoliang Wei",
     "journal": "ACS Materials Letters",
     "year": 2022,
-    "citations": 52,
     "doi": "https://doi.org/10.1021/acsmaterialslett.1c00668",
+    "sourceUrl": "https://doi.org/10.1021/acsmaterialslett.1c00668",
+    "details": "4, 277-306",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 52
+  },
+  {
+    "title": "Multiple charging and chemical stability of tripodal catholyte redoxmers",
+    "topic": "Flow batteries",
+    "authors": "Jingjing Zhang, Ilya A. Shkrob, Lily A. Robertson, Lu Zhang",
+    "journal": "Chemical Physics Letters",
+    "year": 2022,
+    "doi": "https://doi.org/10.1016/j.cplett.2021.139212",
+    "sourceUrl": "https://doi.org/10.1016/j.cplett.2021.139212",
+    "details": "787, 139212",
+    "role": "co",
+    "verified": true,
+    "kind": "journal",
+    "review": false
+  },
+  {
+    "title": "Six-electron organic redoxmers for aqueous redox flow batteries",
+    "topic": "Advanced battery technologies research",
+    "authors": "Xiaoting Fang, Andres T. Cavazos, Zhiguang Li, Chenzhao Li, Jian Xie, Stephen R. Wassall, Lu Zhang, Xiaoliang Wei",
+    "journal": "Chemical Communications",
+    "year": 2022,
+    "doi": "https://doi.org/10.1039/d2cc04648b",
+    "sourceUrl": "https://doi.org/10.1039/d2cc04648b",
+    "details": "58, 13226-13229",
+    "role": "co",
+    "verified": true,
+    "kind": "journal",
+    "review": false,
+    "citations": 14
   },
   {
     "title": "Techno-economic analysis of non-aqueous hybrid redox flow batteries",
@@ -259,44 +299,44 @@
     "authors": "Zhiguang Li, Xiaoting Fang, Lei Cheng, Xiaoliang Wei, Lu Zhang",
     "journal": "Journal of Power Sources",
     "year": 2022,
-    "citations": 16,
     "doi": "https://doi.org/10.1016/j.jpowsour.2022.231493",
+    "sourceUrl": "https://doi.org/10.1016/j.jpowsour.2022.231493",
+    "details": "536, 231493",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 16
   },
   {
-    "title": "Six-electron organic redoxmers for aqueous redox flow batteries",
+    "title": "Cross-Platform Classifier of Chemical Stability for Charged Redoxmers",
     "topic": "Advanced battery technologies research",
-    "authors": "Xiaoting Fang, Andres T. Cavazos, Zhiguang Li, Chenzhao Li, Jian Xie, Stephen R. Wassall, et al.",
-    "journal": "Chemical Communications",
-    "year": 2022,
-    "citations": 14,
-    "doi": "https://doi.org/10.1039/d2cc04648b",
+    "authors": "Benjamin Silcox, Jingjing Zhang, Siu On Tung, Ilya A. Shkrob, Lu Zhang, Levi T. Thompson",
+    "journal": "ACS Materials Letters",
+    "year": 2021,
+    "doi": "https://doi.org/10.1021/acsmaterialslett.1c00424",
+    "sourceUrl": "https://doi.org/10.1021/acsmaterialslett.1c00424",
+    "details": "3, 1605-1609",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 2
   },
   {
-    "title": "Fluorination Enables Simultaneous Improvements of a Dialkoxybenzene-Based Redoxmer for Nonaqueous Redox Flow Batteries",
+    "title": "Crowded electrolytes containing redoxmers in different states of charge: Solution structure, properties, and fundamental limits on energy density",
     "topic": "Advanced battery technologies research",
-    "authors": "Sambasiva R. Bheemireddy, Zhiguang Li, Jingjing Zhang, Garvit Agarwal, Lily A. Robertson, Ilya A. Shkrob, et al.",
-    "journal": "ACS Applied Materials & Interfaces",
-    "year": 2022,
-    "citations": 5,
-    "doi": "https://doi.org/10.1021/acsami.2c04926",
+    "authors": "Ilya A. Shkrob, Lily A. Robertson, Zhou Yu, Rajeev S. Assary, Lei Cheng, Lu Zhang, Erik Sarnello, Xinyi Liu, Tao Li, Aman Preet Kaur, T. Malsha Suduwella, Susan A. Odom, Yilin Wang, Randy H. Ewoldt, Hossam M. Farag, Y Z",
+    "journal": "Journal of Molecular Liquids",
+    "year": 2021,
+    "doi": "https://doi.org/10.1016/j.molliq.2021.116533",
+    "sourceUrl": "https://doi.org/10.1016/j.molliq.2021.116533",
+    "details": "334, 116533",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 32
   },
   {
     "title": "Discovery of Energy Storage Molecular Materials Using Quantum Chemistry-Guided Multiobjective Bayesian Optimization",
@@ -304,631 +344,344 @@
     "authors": "Garvit Agarwal, Hieu A. Doan, Lily A. Robertson, Lu Zhang, Rajeev S. Assary",
     "journal": "Chemistry of Materials",
     "year": 2021,
-    "citations": 73,
     "doi": "https://doi.org/10.1021/acs.chemmater.1c02040",
+    "sourceUrl": "https://doi.org/10.1021/acs.chemmater.1c02040",
+    "details": "33, 8133-8144",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory",
-      "Energy Storage Systems (United States)"
-    ],
     "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "Experimental Protocols for Studying Organic Non-aqueous Redox Flow Batteries",
-    "topic": "Advanced battery technologies research",
-    "authors": "Min Li, Susan A. Odom, Adam R. Pancoast, Lily A. Robertson, Thomas P. Vaid, Garvit Agarwal, et al.",
-    "journal": "ACS Energy Letters",
-    "year": 2021,
-    "citations": 65,
-    "doi": "https://doi.org/10.1021/acsenergylett.1c01675",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "A chemical switch enabled autonomous two-stage crosslinking polymeric binder for high performance silicon anodes",
-    "topic": "Advancements in Battery Materials",
-    "authors": "Zhangxing Shi, Qian Liu, Zhenzhen Yang, Lily A. Robertson, Sambasiva R. Bheemireddy, Yuyue Zhao, et al.",
-    "journal": "Journal of Materials Chemistry A",
-    "year": 2021,
-    "citations": 35,
-    "doi": "https://doi.org/10.1039/d1ta07112b",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory",
-      "Energy Storage Systems (United States)"
-    ],
-    "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "Crowded electrolytes containing redoxmers in different states of charge: Solution structure, properties, and fundamental limits on energy density",
-    "topic": "Advanced battery technologies research",
-    "authors": "Ilya A. Shkrob, Lily A. Robertson, Yu Zhou, Rajeev S. Assary, Lei Cheng, Lu Zhang, et al.",
-    "journal": "Journal of Molecular Liquids",
-    "year": 2021,
-    "citations": 32,
-    "doi": "https://doi.org/10.1016/j.molliq.2021.116533",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "TEMPO allegro: liquid catholyte redoxmers for nonaqueous redox flow batteries",
-    "topic": "Advanced battery technologies research",
-    "authors": "Yuyue Zhao, Jingjing Zhang, Garvit Agarwal, Yu Zhou, R. E. Corman, Yilin Wang, et al.",
-    "journal": "Journal of Materials Chemistry A",
-    "year": 2021,
-    "citations": 29,
-    "doi": "https://doi.org/10.1039/d1ta04297a",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory",
-      "Energy Storage Systems (United States)"
-    ],
-    "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 73
   },
   {
     "title": "Engineering the Si Anode Interface via Particle Surface Modification: Embedded Organic Carbonates Lead to Enhanced Performance",
     "topic": "Advancements in Battery Materials",
-    "authors": "Sisi Jiang, Zhenzhen Yang, Yuzi Liu, Noah M. Johnson, Ira Bloom, Lu Zhang, et al.",
+    "authors": "Sisi Jiang, Zhenzhen Yang, Yuzi Liu, Noah Johnson, Ira Bloom, Lu Zhang, Zhengcheng Zhang",
     "journal": "ACS Applied Energy Materials",
     "year": 2021,
-    "citations": 17,
     "doi": "https://doi.org/10.1021/acsaem.1c00374",
+    "sourceUrl": "https://doi.org/10.1021/acsaem.1c00374",
+    "details": "4, 8193-8200",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 17
   },
   {
-    "title": "Cross-Platform Classifier of Chemical Stability for Charged Redoxmers",
+    "title": "Experimental Protocols for Studying Organic Non-aqueous Redox Flow Batteries",
     "topic": "Advanced battery technologies research",
-    "authors": "Benjamin Silcox, Jingjing Zhang, Siu on Tung, Ilya A. Shkrob, Lu Zhang, Levi T. Thompson",
-    "journal": "ACS Materials Letters",
+    "authors": "Min Li, Susan A. Odom, Adam R. Pancoast, Lily A. Robertson, Thomas P. Vaid, Garvit Agarwal, Hieu A. Doan, Yilin Wang, T. Malsha Suduwella, Sambasiva R. Bheemireddy, Randy H. Ewoldt, Rajeev S. Assary, Lu Zhang, Matthew S. Sigman, Shelley D. Minteer",
+    "journal": "ACS Energy Letters",
     "year": 2021,
-    "citations": 2,
-    "doi": "https://doi.org/10.1021/acsmaterialslett.1c00424",
+    "doi": "https://doi.org/10.1021/acsenergylett.1c01675",
+    "sourceUrl": "https://doi.org/10.1021/acsenergylett.1c01675",
+    "details": "6, 3932-3943",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 65
   },
   {
-    "title": "Dynamic diversity of soft medium-range homo-radical self-assembly and rigid metal-organic network in non-aqueous redox flow batteries",
+    "title": "TEMPO allegro: liquid catholyte redoxmers for nonaqueous redox flow batteries",
     "topic": "Advanced battery technologies research",
-    "authors": "Hossam Farag, Aman Preet Kaur, Lily A. Robertson, Ilya A. Shkrob, Lu Zhang, Susan A. Odom, et al.",
-    "journal": "Bulletin of the American Physical Society",
-    "year": 2021,
-    "citations": 0,
-    "doi": "",
-    "role": "co",
-    "affiliations": [],
-    "verified": true,
-    "kind": "conference"
-  },
-  {
-    "title": "Self-Reporting Redoxmers: State of Health Metrics for Redox Flow Batteries",
-    "topic": "Advanced battery technologies research",
-    "authors": "Lily A. Robertson, Ilya A. Shkrob, Garvit Agarwal, Yu Zhou, Yuyue Zhao, Rajeev S. Assary, et al.",
-    "journal": "ECS Meeting Abstracts",
-    "year": 2021,
-    "citations": 0,
-    "doi": "https://doi.org/10.1149/ma2021-01133mtgabs",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory",
-      "Energy Storage Systems (United States)"
-    ],
-    "verified": true,
-    "kind": "conference"
-  },
-  {
-    "title": "Stable and Highly Soluble Anolyte for Non-Aqueous Redox Flow Batteries",
-    "topic": "Advanced battery technologies research",
-    "authors": "Sambasiva R. Bheemireddy, Yuyue Zhao, Zhiguang Li, Lu Zhang",
-    "journal": "ECS Meeting Abstracts",
-    "year": 2021,
-    "citations": 0,
-    "doi": "https://doi.org/10.1149/ma2021-013227mtgabs",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "conference"
-  },
-  {
-    "title": "Natural Product Based Small Molecule Redoxmer for Redox Flow Batteries",
-    "topic": "Advanced battery technologies research",
-    "authors": "Sambasiva R. Bheemireddy, Zhiguang Li, Yuyue Zhao, Zhengcheng Zhang, Lu Zhang",
-    "journal": "ECS Meeting Abstracts",
-    "year": 2021,
-    "citations": 0,
-    "doi": "https://doi.org/10.1149/ma2021-02185mtgabs",
-    "role": "co",
-    "affiliations": [],
-    "verified": true,
-    "kind": "conference"
-  },
-  {
-    "title": "Multiple charging and chemical stability of tripodal catholyte redoxmers",
-    "topic": "",
-    "authors": "Jingjing Zhang, I. Shkrob, Lily A. Robertson, Lu Zhang",
-    "journal": "Chemical Physics Letters",
-    "year": 2021,
-    "citations": 0,
-    "doi": "https://doi.org/10.1016/j.cplett.2021.139212",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "Restorable Neutralization of Poly(acrylic acid) Binders toward Balanced Processing Properties and Cycling Performance for Silicon Anodes in Lithium-Ion Batteries",
-    "topic": "Advancements in Battery Materials",
-    "authors": "Zhangxing Shi, Sisi Jiang, Lily A. Robertson, Yuyue Zhao, Erik Sarnello, Tao Li, et al.",
-    "journal": "ACS Applied Materials & Interfaces",
-    "year": 2020,
-    "citations": 41,
-    "doi": "https://doi.org/10.1021/acsami.0c18559",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory",
-      "Energy Storage Systems (United States)"
-    ],
-    "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "Unexpected electrochemical behavior of an anolyte redoxmer in flow battery electrolytes: solvating cations help to fight against the thermodynamic–kinetic dilemma",
-    "topic": "Advanced battery technologies research",
-    "authors": "Yuyue Zhao, Yu Zhou, Lily A. Robertson, Jingjing Zhang, Zhangxing Shi, Sambasiva R. Bheemireddy, et al.",
+    "authors": "Yuyue Zhao, Jingjing Zhang, Garvit Agarwal, Zhou Yu, Rebecca E. Corman, Yilin Wang, Lily A. Robertson, Zhangxing Shi, Hieu A. Doan, Randy H. Ewoldt, Ilya A. Shkrob, Rajeev S. Assary, Lei Cheng, Venkat Srinivasan, Susan J. Babinec, Lu Zhang",
     "journal": "Journal of Materials Chemistry A",
-    "year": 2020,
-    "citations": 26,
-    "doi": "https://doi.org/10.1039/d0ta02214d",
+    "year": 2021,
+    "doi": "https://doi.org/10.1039/d1ta04297a",
+    "sourceUrl": "https://doi.org/10.1039/d1ta04297a",
+    "details": "9, 16769-16775",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory",
-      "Energy Storage Systems (United States)",
-      "Alex's Lemonade Stand Foundation"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 29
   },
   {
     "title": "A combined SECM and electrochemical AFM approach to probe interfacial processes affecting molecular reactivity at redox flow battery electrodes",
     "topic": "Advanced battery technologies research",
-    "authors": "Tylan Watkins, Dipobrato Sarbapalli, Michael J. Counihan, Andrew S. Danis, Jingjing Zhang, Lu Zhang, et al.",
+    "authors": "Tylan S. Watkins, Dipobrato Sarbapalli, Michael J. Counihan, Andrew S. Danis, Jingjing Zhang, Lu Zhang, Kevin R. Zavadil, Joaquín Rodríguez-López",
     "journal": "Journal of Materials Chemistry A",
     "year": 2020,
-    "citations": 25,
     "doi": "https://doi.org/10.1039/d0ta00836b",
+    "sourceUrl": "https://doi.org/10.1039/d0ta00836b",
+    "details": "8, 15734-15745",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory",
-      "Energy Storage Systems (United States)"
-    ],
     "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "Self-Assembled Solute Networks in Crowded Electrolyte Solutions and Nanoconfinement of Charged Redoxmer Molecules",
-    "topic": "Advanced battery technologies research",
-    "authors": "Ilya A. Shkrob, Tao Li, Erik Sarnello, Lily A. Robertson, Yuyue Zhao, Hossam Farag, et al.",
-    "journal": "The Journal of Physical Chemistry B",
-    "year": 2020,
-    "citations": 21,
-    "doi": "https://doi.org/10.1021/acs.jpcb.0c07760",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "Realistic Ion Dynamics through Charge Renormalization in Nonaqueous Electrolytes",
-    "topic": "Spectroscopy and Quantum Chemical Studies",
-    "authors": "Zhixia Li, Lily A. Robertson, Ilya A. Shkrob, Kyle C. Smith, Lei Cheng, Lu Zhang, et al.",
-    "journal": "The Journal of Physical Chemistry B",
-    "year": 2020,
-    "citations": 21,
-    "doi": "https://doi.org/10.1021/acs.jpcb.0c01197",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "Fluorescence-Enabled Self-Reporting for Redox Flow Batteries",
-    "topic": "Advanced battery technologies research",
-    "authors": "Lily A. Robertson, Ilya A. Shkrob, Garvit Agarwal, Yuyue Zhao, Yu Zhou, Rajeev S. Assary, et al.",
-    "journal": "ACS Energy Letters",
-    "year": 2020,
-    "citations": 18,
-    "doi": "https://doi.org/10.1021/acsenergylett.0c01447",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "Effect of Aluminum Oxide on the Performance of Ionic Liquid-Based Aluminum–Air Battery",
-    "topic": "Advanced Battery Materials and Technologies",
-    "authors": "Christopher J. Welch, Abdul Kaleem Mohammad, Narayan S. Hosmane, Lu Zhang, Kyu Taek Cho",
-    "journal": "Energies",
-    "year": 2020,
-    "citations": 15,
-    "doi": "https://doi.org/10.3390/en13082014",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "Competitive Pi-Stacking and H-Bond Piling Increase Solubility of Heterocyclic Redoxmers",
-    "topic": "Advanced battery technologies research",
-    "authors": "Yuyue Zhao, Erik Sarnello, Lily A. Robertson, Jingjing Zhang, Zhangxing Shi, Yu Zhou, et al.",
-    "journal": "The Journal of Physical Chemistry B",
-    "year": 2020,
-    "citations": 15,
-    "doi": "https://doi.org/10.1021/acs.jpcb.0c07647",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "Poly(Acrylic Acid) Binders: Re‐Engineering Poly(Acrylic Acid) Binder toward Optimized Electrochemical Performance for Silicon Lithium‐Ion Batteries: Branching Architecture Leads to Balanced Properties of Polymeric Binders (Adv. Funct. Mater. 10/2020)",
-    "topic": "Extraction and Separation Processes",
-    "authors": "Sisi Jiang, Bin Hu, Zhangxing Shi, Wei Chen, Zhengcheng Zhang, Lu Zhang",
-    "journal": "Advanced Functional Materials",
-    "year": 2020,
-    "citations": 5,
-    "doi": "https://doi.org/10.1002/adfm.202070065",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "Modeling and Understanding Variations in Redoxmer Cyclability",
-    "topic": "Advanced battery technologies research",
-    "authors": "Benjamin Silcox, Jingjing Zhang, Lu Zhang, Levi T. Thompson",
-    "journal": "ECS Meeting Abstracts",
-    "year": 2020,
-    "citations": 0,
-    "doi": "https://doi.org/10.1149/ma2020-022221mtgabs",
-    "role": "co",
-    "affiliations": [
-      "Energy Storage Systems (United States)"
-    ],
-    "verified": true,
-    "kind": "conference"
-  },
-  {
-    "title": "Unexpected electrochemical behaviors of 2,1,3-benzothiadiazole in various electrolytes: Solvation study to probe the interaction between redoxmer and cations",
-    "topic": "",
-    "authors": "Yuyue Zhao, Zhou Yu, Lily A. Robertson, Lei Cheng, Lu Zhang",
-    "journal": "",
-    "year": 2020,
-    "citations": 0,
-    "doi": "https://doi.org/10.1021/scimeetings.0c01875",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "Re‐Engineering Poly(Acrylic Acid) Binder toward Optimized Electrochemical Performance for Silicon Lithium‐Ion Batteries: Branching Architecture Leads to Balanced Properties of Polymeric Binders",
-    "topic": "Advancements in Battery Materials",
-    "authors": "Sisi Jiang, Bin Hu, Zhangxing Shi, Wei Chen, Zhengcheng Zhang, Lu Zhang",
-    "journal": "Advanced Functional Materials",
-    "year": 2019,
-    "citations": 114,
-    "doi": "https://doi.org/10.1002/adfm.201908558",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "Understanding of pre-lithiation of poly(acrylic acid) binder: Striking the balances between the cycling performance and slurry stability for silicon-graphite composite electrodes in Li-ion batteries",
-    "topic": "Advancements in Battery Materials",
-    "authors": "Bin Hu, Sisi Jiang, Ilya A. Shkrob, Jingjing Zhang, Stephen E. Trask, Bryant J. Polzin, et al.",
-    "journal": "Journal of Power Sources",
-    "year": 2019,
-    "citations": 82,
-    "doi": "https://doi.org/10.1016/j.jpowsour.2019.01.068",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "Lithium–sulfur battery with partially fluorinated ether electrolytes: Interplay between capacity, coulombic efficiency and Li anode protection",
-    "topic": "Advanced Battery Materials and Technologies",
-    "authors": "Quinton J. Meisner, Tomás Rojas, Nancy L. Dietz Rago, Jiayu Cao, Javier Bareño, Tobias Glossmann, et al.",
-    "journal": "Journal of Power Sources",
-    "year": 2019,
-    "citations": 34,
-    "doi": "https://doi.org/10.1016/j.jpowsour.2019.226939",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "On Transferability of Performance Metrics for Redox-Active Molecules",
-    "topic": "Advanced battery technologies research",
-    "authors": "Benjamin Silcox, Jingjing Zhang, Ilya A. Shkrob, Levi T. Thompson, Lu Zhang",
-    "journal": "The Journal of Physical Chemistry C",
-    "year": 2019,
-    "citations": 29,
-    "doi": "https://doi.org/10.1021/acs.jpcc.9b02230",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "An extremely durable redox shuttle additive for overcharge protection of lithium-ion batteries",
-    "topic": "Advancements in Battery Materials",
-    "authors": "Jingjing Zhang, Ilya A. Shkrob, Rajeev S. Assary, Ronald J. Clark, Richard E. Wilson, Sisi Jiang, et al.",
-    "journal": "Materials Today Energy",
-    "year": 2019,
-    "citations": 26,
-    "doi": "https://doi.org/10.1016/j.mtener.2019.06.003",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "Tailoring the Surface of Silicon Nanoparticles for Enhanced Chemical and Electrochemical Stability for Li-Ion Batteries",
-    "topic": "Advancements in Battery Materials",
-    "authors": "Sisi Jiang, Bin Hu, Ritu Sahore, Haihua Liu, Gregory F. Pach, Gerard M. Carroll, et al.",
-    "journal": "ACS Applied Energy Materials",
-    "year": 2019,
-    "citations": 24,
-    "doi": "https://doi.org/10.1021/acsaem.9b01601",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "Observation of Microheterogeneity in Highly Concentrated Nonaqueous Electrolyte Solutions",
-    "topic": "Thermodynamic properties of mixtures",
-    "authors": "Lily A. Robertson, Zhixia Li, Yu Cao, Ilya A. Shkrob, Madhusudan Tyagi, Kyle C. Smith, et al.",
-    "journal": "Journal of the American Chemical Society",
-    "year": 2019,
-    "citations": 14,
-    "doi": "https://doi.org/10.1021/jacs.9b02323",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "Poly(4-vinylbenzoic acid): A Re-Engineered Binder for Improved Performance from Water-Free Slurry Processing for Silicon Graphite Composite Electrodes",
-    "topic": "Advancements in Battery Materials",
-    "authors": "Bin Hu, Sisi Jiang, Ilya A. Shkrob, Shuo Zhang, Jingjing Zhang, Zhengcheng Zhang, et al.",
-    "journal": "ACS Applied Energy Materials",
-    "year": 2019,
-    "citations": 13,
-    "doi": "https://doi.org/10.1021/acsaem.9b00987",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "Facile in Situ Syntheses of Cathode Protective Electrolyte Additives for High Energy Density Li-Ion Cells",
-    "topic": "Advancements in Battery Materials",
-    "authors": "Ilya A. Shkrob, Binghong Han, Ritu Sahore, Adam Tornheim, Lu Zhang, Daniel P. Abraham, et al.",
-    "journal": "Chemistry of Materials",
-    "year": 2019,
-    "citations": 12,
-    "doi": "https://doi.org/10.1021/acs.chemmater.8b05261",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 25
   },
   {
     "title": "An investigation on the impact of halidization on substituted dimethoxybenzenes",
     "topic": "Advanced battery technologies research",
     "authors": "Jeffrey A. Kowalski, Thomas J. Carney, Jinhua Huang, Lu Zhang, Fikile R. Brushett",
     "journal": "Electrochimica Acta",
-    "year": 2019,
-    "citations": 10,
+    "year": 2020,
     "doi": "https://doi.org/10.1016/j.electacta.2019.135580",
+    "sourceUrl": "https://doi.org/10.1016/j.electacta.2019.135580",
+    "details": "335, 135580",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 10
   },
   {
-    "title": "When Dynamics Matters: Structure-Matching Alone is Insufficient in the Development of Realistic Force Fields for Nonaqueous Electrolytes",
-    "topic": "Electrostatics and Colloid Interactions",
-    "authors": "Zhixia Li, Lily A. Robertson, Ilya A. Shkrob, Jöerg C. Neuefeind, Kyle C. Smith, Lu Zhang, et al.",
-    "journal": "APS March Meeting Abstracts",
-    "year": 2019,
-    "citations": 0,
-    "doi": "",
+    "title": "Competitive Pi-Stacking and H-Bond Piling Increase Solubility of Heterocyclic Redoxmers",
+    "topic": "Advanced battery technologies research",
+    "authors": "Yuyue Zhao, Erik S. Sarnello, Lily A. Robertson, Jingjing Zhang, Zhangxing Shi, Zhou Yu, Sambasiva R. Bheemireddy, Y Z, Tao Li, Rajeev S. Assary, Lei Cheng, Zhengcheng Zhang, Lu Zhang, Ilya A. Shkrob",
+    "journal": "The Journal of Physical Chemistry B",
+    "year": 2020,
+    "doi": "https://doi.org/10.1021/acs.jpcb.0c07647",
+    "sourceUrl": "https://doi.org/10.1021/acs.jpcb.0c07647",
+    "details": "124, 10409-10418",
     "role": "co",
-    "affiliations": [],
     "verified": true,
-    "kind": "conference"
+    "kind": "journal",
+    "review": false,
+    "citations": 15
   },
   {
-    "title": "Tuning PAA-Based Binders Towards Optimized Performance for Silicon Anode in Lithium-Ion Batteries",
-    "topic": "Advancements in Battery Materials",
-    "authors": "Zhangxing Shi, Sisi Jiang, Ján Ilavský, Tao Li, Lu Zhang",
-    "journal": "ECS Meeting Abstracts",
-    "year": 2019,
-    "citations": 0,
-    "doi": "https://doi.org/10.1149/ma2019-02/5/222",
+    "title": "Effect of Aluminum Oxide on the Performance of Ionic Liquid-Based Aluminum–Air Battery",
+    "topic": "Advanced Battery Materials and Technologies",
+    "authors": "Christopher Welch, Abdul Kaleem Mohammad, Narayan S. Hosmane, Lu Zhang, Kyu Taek Cho",
+    "journal": "Energies",
+    "year": 2020,
+    "doi": "https://doi.org/10.3390/en13082014",
+    "sourceUrl": "https://doi.org/10.3390/en13082014",
+    "details": "13, 2014",
     "role": "co",
-    "affiliations": [],
     "verified": true,
-    "kind": "conference"
+    "kind": "journal",
+    "review": false,
+    "citations": 15
   },
   {
-    "title": "(Invited) Understanding Benzothiadiazole Based Anolyte Materials for Nonaqueous Redox Flow Cells",
-    "topic": "Water Quality Monitoring and Analysis",
-    "authors": "Lu Zhang, Jingjing Zhang, Xiaoliang Wei, Fikile R. Brushett, Ilya A. Shkrob",
-    "journal": "ECS Meeting Abstracts",
-    "year": 2019,
-    "citations": 0,
-    "doi": "https://doi.org/10.1149/ma2019-01/3/445",
-    "role": "first",
-    "affiliations": [
-      "Energy Storage Systems (United States)"
-    ],
+    "title": "Fluorescence-Enabled Self-Reporting for Redox Flow Batteries",
+    "topic": "Advanced battery technologies research",
+    "authors": "Lily A. Robertson, Ilya A. Shkrob, Garvit Agarwal, Yuyue Zhao, Zhou Yu, Rajeev S. Assary, Lei Cheng, Jeffrey S. Moore, Lu Zhang",
+    "journal": "ACS Energy Letters",
+    "year": 2020,
+    "doi": "https://doi.org/10.1021/acsenergylett.0c01447",
+    "sourceUrl": "https://doi.org/10.1021/acsenergylett.0c01447",
+    "details": "5, 3062-3068",
+    "role": "co",
     "verified": true,
-    "kind": "conference"
+    "kind": "journal",
+    "review": false,
+    "citations": 18
   },
   {
-    "title": "The existence of optimal molecular weight for poly(acrylic acid) binders in silicon/graphite composite anode for lithium-ion batteries",
+    "title": "Re-Engineering Poly(Acrylic Acid) Binder toward Optimized Electrochemical Performance for Silicon Lithium-Ion Batteries: Branching Architecture Leads to Balanced Properties of Polymeric Binders",
     "topic": "Advancements in Battery Materials",
-    "authors": "Bin Hu, Ilya A. Shkrob, Shuo Zhang, Linghong Zhang, Linghong Zhang, Jingjing Zhang, et al.",
-    "journal": "Journal of Power Sources",
-    "year": 2018,
-    "citations": 104,
-    "doi": "https://doi.org/10.1016/j.jpowsour.2017.12.068",
-    "role": "corresponding",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
+    "authors": "Sisi Jiang, Bin Hu, Zhangxing Shi, Wei Chen, Zhengcheng Zhang, Lu Zhang",
+    "journal": "Advanced Functional Materials",
+    "year": 2020,
+    "doi": "https://doi.org/10.1002/adfm.201908558",
+    "sourceUrl": "https://doi.org/10.1002/adfm.201908558",
+    "details": "30, 1908558",
+    "role": "co",
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 114
   },
   {
-    "title": "Surface-Functionalized Silicon Nanoparticles as Anode Material for Lithium-Ion Battery",
+    "title": "Realistic Ion Dynamics through Charge Renormalization in Nonaqueous Electrolytes",
+    "topic": "Spectroscopy and Quantum Chemical Studies",
+    "authors": "Zhixia Li, Lily A. Robertson, Ilya A. Shkrob, Kyle C. Smith, Lei Cheng, Lu Zhang, Jeffrey S. Moore, Y Z",
+    "journal": "The Journal of Physical Chemistry B",
+    "year": 2020,
+    "doi": "https://doi.org/10.1021/acs.jpcb.0c01197",
+    "sourceUrl": "https://doi.org/10.1021/acs.jpcb.0c01197",
+    "details": "124, 3214-3220",
+    "role": "co",
+    "verified": true,
+    "kind": "journal",
+    "review": false,
+    "citations": 21
+  },
+  {
+    "title": "Restorable Neutralization of Poly(acrylic acid) Binders toward Balanced Processing Properties and Cycling Performance for Silicon Anodes in Lithium-Ion Batteries",
     "topic": "Advancements in Battery Materials",
-    "authors": "Sisi Jiang, Bin Hu, Ritu Sahore, Linghong Zhang, Haihua Liu, Lu Zhang, et al.",
+    "authors": "Zhangxing Shi, Sisi Jiang, Lily A. Robertson, Yuyue Zhao, Erik Sarnello, Tao Li, Wei Chen, Zhengcheng Zhang, Lu Zhang",
     "journal": "ACS Applied Materials & Interfaces",
-    "year": 2018,
-    "citations": 102,
-    "doi": "https://doi.org/10.1021/acsami.8b17729",
+    "year": 2020,
+    "doi": "https://doi.org/10.1021/acsami.0c18559",
+    "sourceUrl": "https://doi.org/10.1021/acsami.0c18559",
+    "details": "12, 57932-57940",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 41
   },
   {
-    "title": "Solution Properties and Practical Limits of Concentrated Electrolytes for Nonaqueous Redox Flow Batteries",
+    "title": "Self-Assembled Solute Networks in Crowded Electrolyte Solutions and Nanoconfinement of Charged Redoxmer Molecules",
     "topic": "Advanced battery technologies research",
-    "authors": "Jingjing Zhang, R. E. Corman, Jonathon K. Schuh, Randy H. Ewoldt, Ilya A. Shkrob, Lu Zhang",
+    "authors": "Ilya A. Shkrob, Tao Li, Erik Sarnello, Lily A. Robertson, Yuyue Zhao, Hossam Farag, Zhou Yu, Jingjing Zhang, Sambasiva R. Bheemireddy, Y Z, Rajeev S. Assary, Randy H. Ewoldt, Lei Cheng, Lu Zhang",
+    "journal": "The Journal of Physical Chemistry B",
+    "year": 2020,
+    "doi": "https://doi.org/10.1021/acs.jpcb.0c07760",
+    "sourceUrl": "https://doi.org/10.1021/acs.jpcb.0c07760",
+    "details": "124, 10226-10236",
+    "role": "co",
+    "verified": true,
+    "kind": "journal",
+    "review": false,
+    "citations": 21
+  },
+  {
+    "title": "Unexpected electrochemical behavior of an anolyte redoxmer in flow battery electrolytes: solvating cations help to fight against the thermodynamic–kinetic dilemma",
+    "topic": "Advanced battery technologies research",
+    "authors": "Yuyue Zhao, Zhou Yu, Lily A. Robertson, Jingjing Zhang, Zhangxing Shi, Sambasiva R. Bheemireddy, Ilya A. Shkrob, Y Z, Tao Li, Zhengcheng Zhang, Lei Cheng, Lu Zhang",
+    "journal": "Journal of Materials Chemistry A",
+    "year": 2020,
+    "doi": "https://doi.org/10.1039/d0ta02214d",
+    "sourceUrl": "https://doi.org/10.1039/d0ta02214d",
+    "details": "8, 13470-13479",
+    "role": "co",
+    "verified": true,
+    "kind": "journal",
+    "review": false,
+    "citations": 26
+  },
+  {
+    "title": "An extremely durable redox shuttle additive for overcharge protection of lithium-ion batteries",
+    "topic": "Advancements in Battery Materials",
+    "authors": "Jingjing Zhang, Ilya A. Shkrob, Rajeev S. Assary, Ronald J. Clark, Richard E. Wilson, Sisi Jiang, Quinton J. Meisner, Lei Zhu, Bin Hu, Lu Zhang",
+    "journal": "Materials Today Energy",
+    "year": 2019,
+    "doi": "https://doi.org/10.1016/j.mtener.2019.06.003",
+    "sourceUrl": "https://doi.org/10.1016/j.mtener.2019.06.003",
+    "details": "13, 308-311",
+    "role": "co",
+    "verified": true,
+    "kind": "journal",
+    "review": false,
+    "citations": 26
+  },
+  {
+    "title": "Facile in Situ Syntheses of Cathode Protective Electrolyte Additives for High Energy Density Li-Ion Cells",
+    "topic": "Advancements in Battery Materials",
+    "authors": "Ilya A. Shkrob, Binghong Han, Ritu Sahore, Adam P. Tornheim, Lu Zhang, Daniel P. Abraham, Fulya Dogan, Zhengcheng Zhang, Chen Liao",
+    "journal": "Chemistry of Materials",
+    "year": 2019,
+    "doi": "https://doi.org/10.1021/acs.chemmater.8b05261",
+    "sourceUrl": "https://doi.org/10.1021/acs.chemmater.8b05261",
+    "details": "31, 2459-2468",
+    "role": "co",
+    "verified": true,
+    "kind": "journal",
+    "review": false,
+    "citations": 12
+  },
+  {
+    "title": "Lithium–sulfur battery with partially fluorinated ether electrolytes: Interplay between capacity, coulombic efficiency and Li anode protection",
+    "topic": "Advanced Battery Materials and Technologies",
+    "authors": "Quinton J. Meisner, Tomas Rojas, Nancy L. Dietz Rago, Jiayu Cao, Javier Bareño, Tobias Glossmann, Andreas Hintennach, Paul C. Redfern, Dale Pahls, Lu Zhang, Ira D. Bloom, Anh T. Ngo, Larry A. Curtiss, Zhengcheng Zhang",
+    "journal": "Journal of Power Sources",
+    "year": 2019,
+    "doi": "https://doi.org/10.1016/j.jpowsour.2019.226939",
+    "sourceUrl": "https://doi.org/10.1016/j.jpowsour.2019.226939",
+    "details": "438, 226939",
+    "role": "co",
+    "verified": true,
+    "kind": "journal",
+    "review": false,
+    "citations": 34
+  },
+  {
+    "title": "Observation of Microheterogeneity in Highly Concentrated Nonaqueous Electrolyte Solutions",
+    "topic": "Thermodynamic properties of mixtures",
+    "authors": "Lily A. Robertson, Zhixia Li, Yu Cao, Ilya A. Shkrob, Madhusudan Tyagi, Kyle C. Smith, Lu Zhang, Jeffrey S. Moore, Y Z",
+    "journal": "Journal of the American Chemical Society",
+    "year": 2019,
+    "doi": "https://doi.org/10.1021/jacs.9b02323",
+    "sourceUrl": "https://doi.org/10.1021/jacs.9b02323",
+    "details": "141, 8041-8046",
+    "role": "co",
+    "verified": true,
+    "kind": "journal",
+    "review": false,
+    "citations": 14
+  },
+  {
+    "title": "On Transferability of Performance Metrics for Redox-Active Molecules",
+    "topic": "Advanced battery technologies research",
+    "authors": "Benjamin Silcox, Jingjing Zhang, Ilya A. Shkrob, Levi Thompson, Lu Zhang",
     "journal": "The Journal of Physical Chemistry C",
-    "year": 2018,
-    "citations": 77,
-    "doi": "https://doi.org/10.1021/acs.jpcc.8b02009",
+    "year": 2019,
+    "doi": "https://doi.org/10.1021/acs.jpcc.9b02230",
+    "sourceUrl": "https://doi.org/10.1021/acs.jpcc.9b02230",
+    "details": "123, 16516-16524",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 29
   },
   {
-    "title": "A Two‐Electron Storage Nonaqueous Organic Redox Flow Battery",
+    "title": "Poly(4-vinylbenzoic acid): A Re-Engineered Binder for Improved Performance from Water-Free Slurry Processing for Silicon Graphite Composite Electrodes",
+    "topic": "Advancements in Battery Materials",
+    "authors": "Bin Hu, Sisi Jiang, Ilya A. Shkrob, Shuo Zhang, Jingjing Zhang, Zhengcheng Zhang, Lu Zhang",
+    "journal": "ACS Applied Energy Materials",
+    "year": 2019,
+    "doi": "https://doi.org/10.1021/acsaem.9b00987",
+    "sourceUrl": "https://doi.org/10.1021/acsaem.9b00987",
+    "details": "2, 6348-6354",
+    "role": "co",
+    "verified": true,
+    "kind": "journal",
+    "review": false,
+    "citations": 13
+  },
+  {
+    "title": "Tailoring the Surface of Silicon Nanoparticles for Enhanced Chemical and Electrochemical Stability for Li-Ion Batteries",
+    "topic": "Advancements in Battery Materials",
+    "authors": "Sisi Jiang, Bin Hu, Ritu Sahore, Haihua Liu, Gregory F. Pach, Gerard M. Carroll, Lu Zhang, Bin Zhao, Nathan R. Neale, Zhengcheng Zhang",
+    "journal": "ACS Applied Energy Materials",
+    "year": 2019,
+    "doi": "https://doi.org/10.1021/acsaem.9b01601",
+    "sourceUrl": "https://doi.org/10.1021/acsaem.9b01601",
+    "details": "2, 6176-6183",
+    "role": "co",
+    "verified": true,
+    "kind": "journal",
+    "review": false,
+    "citations": 24
+  },
+  {
+    "title": "Understanding of pre-lithiation of poly(acrylic acid) binder: Striking the balances between the cycling performance and slurry stability for silicon-graphite composite electrodes in Li-ion batteries",
+    "topic": "Advancements in Battery Materials",
+    "authors": "Bin Hu, Sisi Jiang, Ilya A. Shkrob, Jingjing Zhang, Stephen E. Trask, Bryant J. Polzin, Andrew Jansen, Wei Chen, Chen Liao, Zhengcheng Zhang, Lu Zhang",
+    "journal": "Journal of Power Sources",
+    "year": 2019,
+    "doi": "https://doi.org/10.1016/j.jpowsour.2019.01.068",
+    "sourceUrl": "https://doi.org/10.1016/j.jpowsour.2019.01.068",
+    "details": "416, 125-131",
+    "role": "co",
+    "verified": true,
+    "kind": "journal",
+    "review": false,
+    "citations": 82
+  },
+  {
+    "title": "A Two-Electron Storage Nonaqueous Organic Redox Flow Battery",
     "topic": "Advanced battery technologies research",
-    "authors": "Jinhua Huang, Zheng Yang, Vijayakumar Murugesan, Wentao Duan, Aaron Hollas, Baofei Pan, et al.",
+    "authors": "Jinhua Huang, Zheng Yang, Murugesan Vijayakumar, Wentao Duan, Aaron Hollas, Baofei Pan, Wei Wang, Xiaoliang Wei, Lu Zhang",
     "journal": "Advanced Sustainable Systems",
     "year": 2018,
-    "citations": 70,
     "doi": "https://doi.org/10.1002/adsu.201700131",
+    "sourceUrl": "https://doi.org/10.1002/adsu.201700131",
+    "details": "2, 1700131",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory",
-      "Energy Storage Systems (United States)"
-    ],
     "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "Elucidating Factors Controlling Long-Term Stability of Radical Anions for Negative Charge Storage in Nonaqueous Redox Flow Batteries",
-    "topic": "Advanced battery technologies research",
-    "authors": "Jingjing Zhang, Jinhua Huang, Lily A. Robertson, Rajeev S. Assary, Ilya A. Shkrob, Lu Zhang",
-    "journal": "The Journal of Physical Chemistry C",
-    "year": 2018,
-    "citations": 47,
-    "doi": "https://doi.org/10.1021/acs.jpcc.8b01434",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "Substituted thiadiazoles as energy-rich anolytes for nonaqueous redox flow cells",
-    "topic": "Advanced battery technologies research",
-    "authors": "Jinhua Huang, Wentao Duan, Jingjing Zhang, Ilya A. Shkrob, Rajeev S. Assary, Baofei Pan, et al.",
-    "journal": "Journal of Materials Chemistry A",
-    "year": 2018,
-    "citations": 41,
-    "doi": "https://doi.org/10.1039/c8ta01059e",
-    "role": "corresponding",
-    "affiliations": [
-      "Argonne National Laboratory",
-      "Energy Storage Systems (United States)"
-    ],
-    "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 70
   },
   {
     "title": "Comparing calendar and cycle life stability of redox active organic molecules for nonaqueous redox flow batteries",
@@ -936,424 +689,269 @@
     "authors": "Jingjing Zhang, Jinhua Huang, Lily A. Robertson, Ilya A. Shkrob, Lu Zhang",
     "journal": "Journal of Power Sources",
     "year": 2018,
-    "citations": 31,
     "doi": "https://doi.org/10.1016/j.jpowsour.2018.07.001",
+    "sourceUrl": "https://doi.org/10.1016/j.jpowsour.2018.07.001",
+    "details": "397, 214-222",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 31
   },
   {
     "title": "Dual overcharge protection and solid electrolyte interphase-improving action in Li-ion cells containing a bis-annulated dialkoxyarene electrolyte additive",
     "topic": "Advancements in Battery Materials",
-    "authors": "Jingjing Zhang, Ilya A. Shkrob, Rajeev S. Assary, Shuo Zhang, Bin Hu, Chen Liao, et al.",
+    "authors": "Jingjing Zhang, Ilya A. Shkrob, Rajeev S. Assary, Shuo Zhang, Bin Hu, Chen Liao, Zhengcheng Zhang, Lu Zhang",
     "journal": "Journal of Power Sources",
     "year": 2018,
-    "citations": 25,
     "doi": "https://doi.org/10.1016/j.jpowsour.2017.12.059",
+    "sourceUrl": "https://doi.org/10.1016/j.jpowsour.2017.12.059",
+    "details": "378, 264-267",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 25
   },
   {
-    "title": "Lithiation Effect of the Poly(Acrylic Acid) Binders on the Silicon Anode of Lithium-Ion Batteries",
-    "topic": "Advancements in Battery Materials",
-    "authors": "Bin Hu, Sisi Jiang, Jingjing Zhang, Zhengcheng Zhang, Lu Zhang",
-    "journal": "ECS Meeting Abstracts",
-    "year": 2018,
-    "citations": 2,
-    "doi": "https://doi.org/10.1149/ma2018-01/3/461",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "conference"
-  },
-  {
-    "title": "2,1,3-Benzothiadiazole Derivatives As Anolyte Materials for Non-Aqueous Redox Flow Batteries",
+    "title": "Elucidating Factors Controlling Long-Term Stability of Radical Anions for Negative Charge Storage in Nonaqueous Redox Flow Batteries",
     "topic": "Advanced battery technologies research",
-    "authors": "Jingjing Zhang, Jinhua Huang, Wentao Duan, Jeffrey A. Kowalski, Bin Hu, Ilya A. Shkrob, et al.",
-    "journal": "ECS Meeting Abstracts",
+    "authors": "Jingjing Zhang, Jinhua Huang, Lily A. Robertson, Rajeev S. Assary, Ilya A. Shkrob, Lu Zhang",
+    "journal": "The Journal of Physical Chemistry C",
     "year": 2018,
-    "citations": 1,
-    "doi": "https://doi.org/10.1149/ma2018-01/2/230",
+    "doi": "https://doi.org/10.1021/acs.jpcc.8b01434",
+    "sourceUrl": "https://doi.org/10.1021/acs.jpcc.8b01434",
+    "details": "122, 8116-8127",
     "role": "co",
-    "affiliations": [
-      "Energy Storage Systems (United States)"
-    ],
     "verified": true,
-    "kind": "conference"
+    "kind": "journal",
+    "review": false,
+    "citations": 47
   },
   {
-    "title": "Surface Chemical Modification of Si Nanoparticles for Application in Si-Based Anode",
-    "topic": "Advancements in Battery Materials",
-    "authors": "Sisi Jiang, Bin Hu, Adam Tornheim, Lu Zhang, Bin Zhao, Zhengcheng Zhang",
-    "journal": "ECS Meeting Abstracts",
+    "title": "Solution Properties and Practical Limits of Concentrated Electrolytes for Nonaqueous Redox Flow Batteries",
+    "topic": "Advanced battery technologies research",
+    "authors": "Jingjing Zhang, R. E. Corman, Jonathon K. Schuh, Randy H. Ewoldt, Ilya A. Shkrob, Lu Zhang",
+    "journal": "The Journal of Physical Chemistry C",
     "year": 2018,
-    "citations": 0,
-    "doi": "https://doi.org/10.1149/ma2018-01/3/472",
+    "doi": "https://doi.org/10.1021/acs.jpcc.8b02009",
+    "sourceUrl": "https://doi.org/10.1021/acs.jpcc.8b02009",
+    "details": "122, 8159-8172",
     "role": "co",
-    "affiliations": [
-      "Energy Storage Systems (United States)"
-    ],
     "verified": true,
-    "kind": "conference"
-  },
-  {
-    "title": "New Avenues into Fluorinated Organic Electrolytes for Li-S Cells",
-    "topic": "Advanced Battery Materials and Technologies",
-    "authors": "Quinton J. Meisner, Tobias Glossmann, Andreas Hintennach, Lei Zhu, Lu Zhang, Zhengcheng Zhang",
-    "journal": "ECS Meeting Abstracts",
-    "year": 2018,
-    "citations": 0,
-    "doi": "https://doi.org/10.1149/ma2018-01/3/278",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "conference"
-  },
-  {
-    "title": "Thiadiazoles As Anolytes for Nonaqueous Redox Flow Cells",
-    "topic": "Electrochemical Analysis and Applications",
-    "authors": "Jinhua Huang, Wentao Duan, Jingjing Zhang, Ilya A. Shkrob, Rajeev S. Assary, Xiaoliang Wei, et al.",
-    "journal": "ECS Meeting Abstracts",
-    "year": 2018,
-    "citations": 0,
-    "doi": "https://doi.org/10.1149/ma2018-02/5/377",
-    "role": "co",
-    "affiliations": [
-      "Energy Storage Systems (United States)"
-    ],
-    "verified": true,
-    "kind": "conference"
+    "kind": "journal",
+    "review": false,
+    "citations": 77
   },
   {
     "title": "Substituted thiadiazoles as energy-rich anolytes for nonaqueous redox flow cells",
     "topic": "Advanced battery technologies research",
-    "authors": "Jinhua Huang, Wentao Duan, Jingjing Zhang, Ilya A. Shkrob, Rajeev S. Assary, Baofei Pan, et al.",
-    "journal": "Publisher",
+    "authors": "Jinhua Huang, Wentao Duan, Jingjing Zhang, Ilya A. Shkrob, Rajeev S. Assary, Baofei Pan, Chen Liao, Zhengcheng Zhang, Xiaoliang Wei, Lu Zhang",
+    "journal": "Journal of Materials Chemistry A",
     "year": 2018,
-    "citations": 0,
-    "doi": "",
+    "doi": "https://doi.org/10.1039/c8ta01059e",
+    "sourceUrl": "https://doi.org/10.1039/c8ta01059e",
+    "details": "6, 6251-6254",
     "role": "corresponding",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 41
   },
   {
-    "title": "“Wine-Dark Sea” in an Organic Flow Battery: Storing Negative Charge in 2,1,3-Benzothiadiazole Radicals Leads to Improved Cyclability",
-    "topic": "",
-    "authors": "Wentao Duan, Jinhua Huang, J. A. Kowalski, I. Shkrob, M. Vijayakumar, E. Walter, et al.",
-    "journal": "",
-    "year": 2017,
-    "citations": 160,
-    "doi": "https://doi.org/10.1021/acsenergylett.7b00261",
+    "title": "Surface-Functionalized Silicon Nanoparticles as Anode Material for Lithium-Ion Battery",
+    "topic": "Advancements in Battery Materials",
+    "authors": "Sisi Jiang, Bin Hu, Ritu Sahore, Linghong Zhang, Haihua Liu, Lu Zhang, Wenquan Lu, Bin Zhao, Zhengcheng Zhang",
+    "journal": "ACS Applied Materials & Interfaces",
+    "year": 2018,
+    "doi": "https://doi.org/10.1021/acsami.8b17729",
+    "sourceUrl": "https://doi.org/10.1021/acsami.8b17729",
+    "details": "10, 44924-44931",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 102
   },
   {
-    "title": "Functionality Selection Principle for High Voltage Lithium-ion Battery Electrolyte Additives.",
-    "topic": "",
-    "authors": "Chi‐Cheung Su, Meinan He, C. Peebles, Li Zeng, A. Tornheim, Chen Liao, et al.",
-    "journal": "ACS Applied Materials and Interfaces",
-    "year": 2017,
-    "citations": 86,
-    "doi": "https://doi.org/10.1021/acsami.7b08953",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
+    "title": "The existence of optimal molecular weight for poly(acrylic acid) binders in silicon/graphite composite anode for lithium-ion batteries",
+    "topic": "Advancements in Battery Materials",
+    "authors": "Bin Hu, Ilya A. Shkrob, Shuo Zhang, Linghong Zhang, Jingjing Zhang, Yan Li, Chen Liao, Zhengcheng Zhang, Wenquan Lu, Lu Zhang",
+    "journal": "Journal of Power Sources",
+    "year": 2018,
+    "doi": "https://doi.org/10.1016/j.jpowsour.2017.12.068",
+    "sourceUrl": "https://doi.org/10.1016/j.jpowsour.2017.12.068",
+    "details": "378, 671-676",
+    "role": "corresponding",
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 104
   },
   {
-    "title": "Annulated Dialkoxybenzenes as Catholyte Materials for Non‐aqueous Redox Flow Batteries: Achieving High Chemical Stability through Bicyclic Substitution",
+    "title": "Annulated Dialkoxybenzenes as Catholyte Materials for Non-aqueous Redox Flow Batteries: Achieving High Chemical Stability through Bicyclic Substitution",
     "topic": "Advanced battery technologies research",
-    "authors": "Jingjing Zhang, Zheng Yang, Ilya A. Shkrob, Rajeev S. Assary, Siu on Tung, Benjamin Silcox, et al.",
+    "authors": "Jingjing Zhang, Zheng Yang, Ilya A. Shkrob, Rajeev S. Assary, Siu on Tung, Benjamin Silcox, Wentao Duan, Junjie Zhang, Chi Cheung Su, Bin Hu, Baofei Pan, Chen Liao, Zhengcheng Zhang, Wei Wang, Larry A. Curtiss, Levi T. Thompson, Xiaoliang Wei, Lu Zhang",
     "journal": "Advanced Energy Materials",
     "year": 2017,
-    "citations": 65,
     "doi": "https://doi.org/10.1002/aenm.201701272",
+    "sourceUrl": "https://doi.org/10.1002/aenm.201701272",
+    "details": "7, 1701272",
     "role": "corresponding",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 65
   },
   {
-    "title": "Toward Improved Catholyte Materials for Redox Flow Batteries: What Controls Chemical Stability of Persistent Radical Cations?",
-    "topic": "Advanced battery technologies research",
-    "authors": "Jingjing Zhang, Ilya A. Shkrob, Rajeev S. Assary, Siu on Tung, Benjamin Silcox, Larry A. Curtiss, et al.",
-    "journal": "The Journal of Physical Chemistry C",
+    "title": "Functionality Selection Principle for High Voltage Lithium-ion Battery Electrolyte Additives",
+    "topic": "Flow batteries",
+    "authors": "Chi-Cheung Su, Meinan He, Cameron Peebles, Li Zeng, Adam Tornheim, Chen Liao, Lu Zhang, Jie Wang, Yan Wang, Zhengcheng Zhang",
+    "journal": "ACS Applied Materials & Interfaces",
     "year": 2017,
-    "citations": 33,
-    "doi": "https://doi.org/10.1021/acs.jpcc.7b08281",
-    "role": "corresponding",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "Ionic Liquid as an Effective Additive for Rechargeable Magnesium Batteries",
-    "topic": "",
-    "authors": "Baofei Pan, Ka-Cheong Lau, J. Vaughey, Lu Zhang, Zhengcheng Zhang, Chen Liao",
-    "journal": "",
-    "year": 2017,
-    "citations": 23,
-    "doi": "https://doi.org/10.1149/2.1551704jes",
+    "doi": "https://doi.org/10.1021/acsami.7b08953",
+    "sourceUrl": "https://doi.org/10.1021/acsami.7b08953",
+    "details": "9, 30686-30695",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 86
   },
   {
     "title": "Improved performance through tight coupling of redox cycles of sulfur and 2,6-polyanthraquinone in lithium–sulfur batteries",
     "topic": "Advanced Battery Materials and Technologies",
-    "authors": "Ka-Cheong Lau, Ilya A. Shkrob, Nancy L. Dietz Rago, Justin G. Connell, Daniel Phelan, Bin Hu, et al.",
+    "authors": "Ka-Cheong Lau, Ilya A. Shkrob, Nancy L. Dietz Rago, Justin G. Connell, Daniel Phelan, Bin Hu, Lu Zhang, Zhengcheng Zhang, Chen Liao",
     "journal": "Journal of Materials Chemistry A",
     "year": 2017,
-    "citations": 8,
     "doi": "https://doi.org/10.1039/c7ta08129d",
+    "sourceUrl": "https://doi.org/10.1039/c7ta08129d",
+    "details": "5, 24103-24109",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory",
-      "Energy Storage Systems (United States)",
-      "Alex's Lemonade Stand Foundation"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 8
   },
   {
-    "title": "Development and Mechanism Investigation of Novel Fluorinated Ethers As Secondary Solvent in Electrolyte for Lithium-Sulfur Batteries",
-    "topic": "Synthesis and properties of polymers",
-    "authors": "Shuo Zhang, Chang-Wook Lee, Jyotsana Lal, Bin Hu, Jingjing Zhang, Lu Zhang, et al.",
-    "journal": "ECS Meeting Abstracts",
+    "title": "Ionic Liquid as an Effective Additive for Rechargeable Magnesium Batteries",
+    "topic": "Flow batteries",
+    "authors": "Baofei Pan, Ka-Cheong Lau, John T. Vaughey, Lu Zhang, Zhengcheng Zhang, Chen Liao",
+    "journal": "Journal of The Electrochemical Society",
     "year": 2017,
-    "citations": 0,
-    "doi": "https://doi.org/10.1149/ma2017-01/3/249",
+    "doi": "https://doi.org/10.1149/2.1551704jes",
+    "sourceUrl": "https://doi.org/10.1149/2.1551704jes",
+    "details": "164, A902-A906",
     "role": "co",
-    "affiliations": [
-      "Energy Storage Systems (United States)"
-    ],
     "verified": true,
-    "kind": "conference"
+    "kind": "journal",
+    "review": false,
+    "citations": 23
   },
   {
-    "title": "Molecular Weight Effect of Poly(Acrylic Acid) on the Silicon Anode of Lithium-Ion Batteries",
-    "topic": "Biopolymer Synthesis and Applications",
-    "authors": "Bin Hu, Jingjing Zhang, Shuo Zhang, Zhengcheng Zhang, Lu Zhang",
-    "journal": "ECS Meeting Abstracts",
-    "year": 2017,
-    "citations": 0,
-    "doi": "https://doi.org/10.1149/ma2017-01/5/378",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "conference"
-  },
-  {
-    "title": "Stable Organic Redox Flow Batteries in Nonaqueous Electrolytes",
+    "title": "Toward Improved Catholyte Materials for Redox Flow Batteries: What Controls Chemical Stability of Persistent Radical Cations?",
     "topic": "Advanced battery technologies research",
-    "authors": "Xiaoliang Wei, Lu Zhang, Wentao Duan, Dehong Hu, Zheng Yang, Vijayakumar Murugesan, et al.",
-    "journal": "ECS Meeting Abstracts",
+    "authors": "Jingjing Zhang, Ilya A. Shkrob, Rajeev S. Assary, Siu on Tung, Benjamin Silcox, Larry A. Curtiss, Levi Thompson, Lu Zhang",
+    "journal": "The Journal of Physical Chemistry C",
     "year": 2017,
-    "citations": 0,
-    "doi": "https://doi.org/10.1149/ma2017-01/2/197",
-    "role": "co",
-    "affiliations": [
-      "Energy Storage Systems (United States)"
-    ],
-    "verified": true,
-    "kind": "conference"
-  },
-  {
-    "title": "Highly Stable Hydroquinone Ether-Based Catholyte for Non-Aqueous Redox Flow Batteries",
-    "topic": "Advanced battery technologies research",
-    "authors": "Jingjing Zhang, Ilya A. Shkrob, Siu on Tung, Wentao Duan, Bin Hu, Levi T. Thompson, et al.",
-    "journal": "ECS Meeting Abstracts",
-    "year": 2017,
-    "citations": 0,
-    "doi": "https://doi.org/10.1149/ma2017-01/2/163",
-    "role": "co",
-    "affiliations": [
-      "Energy Storage Systems (United States)"
-    ],
-    "verified": true,
-    "kind": "conference"
-  },
-  {
-    "title": "A Tetrasubstituted Hydroquinone Ether Catholyte for Non-Aqueous Redox Flow Batteries: Bicyclic Substitution Enabling High Stability",
-    "topic": "Advanced battery technologies research",
-    "authors": "Jingjing Zhang, Zheng Yang, Ilya A. Shkrob, Rajeev S. Assary, Siu on Tung, Benjamin Silcox, et al.",
-    "journal": "ECS Meeting Abstracts",
-    "year": 2017,
-    "citations": 0,
-    "doi": "https://doi.org/10.1149/ma2017-02/5/558",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory",
-      "Energy Storage Systems (United States)"
-    ],
-    "verified": true,
-    "kind": "conference"
-  },
-  {
-    "title": "Functionalized Polysiloxane Binders Towards the Better Performance of the Silicon Anode of Lithium-Ion Batteries",
-    "topic": "Advancements in Battery Materials",
-    "authors": "Bin Hu, Jingjing Zhang, Shuo Zhang, Zhengcheng Zhang, Lu Zhang",
-    "journal": "ECS Meeting Abstracts",
-    "year": 2017,
-    "citations": 0,
-    "doi": "https://doi.org/10.1149/ma2017-02/4/405",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "conference"
-  },
-  {
-    "title": "Redox Flow Batteries: Annulated Dialkoxybenzenes as Catholyte Materials for Non‐aqueous Redox Flow Batteries: Achieving High Chemical Stability through Bicyclic Substitution (Adv. Energy Mater. 21/2017)",
-    "topic": "Advanced battery technologies research",
-    "authors": "Jingjing Zhang, Zheng Yang, Ilya A. Shkrob, Rajeev S. Assary, Siu on Tung, Benjamin Silcox, et al.",
-    "journal": "Advanced Energy Materials",
-    "year": 2017,
-    "citations": 0,
-    "doi": "https://doi.org/10.1002/aenm.201770121",
+    "doi": "https://doi.org/10.1021/acs.jpcc.7b08281",
+    "sourceUrl": "https://doi.org/10.1021/acs.jpcc.7b08281",
+    "details": "121, 23347-23358",
     "role": "corresponding",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 33
   },
   {
-    "title": "A High-Current, Stable Nonaqueous Organic Redox Flow Battery",
-    "topic": "Advanced battery technologies research",
-    "authors": "Xiaoliang Wei, Wentao Duan, Jinhua Huang, Lu Zhang, Bin Li, David Reed, et al.",
+    "title": "“Wine-Dark Sea” in an Organic Flow Battery: Storing Negative Charge in 2,1,3-Benzothiadiazole Radicals Leads to Improved Cyclability",
+    "topic": "Flow batteries",
+    "authors": "Wentao Duan, Jinhua Huang, Jeffrey A. Kowalski, Ilya A. Shkrob, M. Vijayakumar, Eric Walter, Baofei Pan, Zheng Yang, Jarrod D. Milshtein, Bin Li, Chen Liao, Zhengcheng Zhang, Wei Wang, Jun Liu, Jeffery S. Moore, Fikile R. Brushett, Lu Zhang, Xiaoliang Wei",
     "journal": "ACS Energy Letters",
-    "year": 2016,
-    "citations": 237,
-    "doi": "https://doi.org/10.1021/acsenergylett.6b00255",
+    "year": 2017,
+    "doi": "https://doi.org/10.1021/acsenergylett.7b00261",
+    "sourceUrl": "https://doi.org/10.1021/acsenergylett.7b00261",
+    "details": "2, 1156-1161",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "Polyanthraquinone‐Based Organic Cathode for High‐Performance Rechargeable Magnesium‐Ion Batteries",
-    "topic": "",
-    "authors": "Baofei Pan, Jinhua Huang, Zhenxing Feng, Li Zeng, Meinan He, Lu Zhang, et al.",
-    "journal": "",
-    "year": 2016,
-    "citations": 203,
-    "doi": "https://doi.org/10.1002/aenm.201600140",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "A symmetric organic-based nonaqueous redox flow battery and its state of charge diagnostics by FTIR",
-    "topic": "Advanced battery technologies research",
-    "authors": "Wentao Duan, R.S. Vemuri, Jarrod D. Milshtein, Sydney Laramie, Rylan Doyle Dmello, Jinhua Huang, et al.",
-    "journal": "Journal of Materials Chemistry A",
-    "year": 2016,
-    "citations": 198,
-    "doi": "https://doi.org/10.1039/c6ta01177b",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory",
-      "Energy Storage Systems (United States)",
-      "Alex's Lemonade Stand Foundation"
-    ],
-    "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 160
   },
   {
     "title": "2,5-Dimethoxy-1,4-Benzoquinone (DMBQ) as Organic Cathode for Rechargeable Magnesium-Ion Batteries",
     "topic": "Advanced battery technologies research",
-    "authors": "Baofei Pan, Dehua Zhou, Jinhua Huang, Lu Zhang, Anthony K. Burrell, John T. Vaughey, et al.",
+    "authors": "Baofei Pan, Dehua Zhou, Jinhua Huang, Lu Zhang, Anthony K. Burrell, John T. Vaughey, Zhengcheng Zhang, Chen Liao",
     "journal": "Journal of The Electrochemical Society",
     "year": 2016,
-    "citations": 108,
     "doi": "https://doi.org/10.1149/2.0021605jes",
+    "sourceUrl": "https://doi.org/10.1149/2.0021605jes",
+    "details": "163, A580-A583",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 108
   },
   {
-    "title": "The lightest organic radical cation for charge storage in redox flow batteries",
+    "title": "A High-Current, Stable Nonaqueous Organic Redox Flow Battery",
     "topic": "Advanced battery technologies research",
-    "authors": "Jinhua Huang, Baofei Pan, Wentao Duan, Xiaoliang Wei, Rajeev S. Assary, Liang Su, et al.",
-    "journal": "Scientific Reports",
+    "authors": "Xiaoliang Wei, Wentao Duan, Jinhua Huang, Lu Zhang, Bin Li, David Reed, Wu Xu, Vincent Sprenkle, Wei Wang",
+    "journal": "ACS Energy Letters",
     "year": 2016,
-    "citations": 81,
-    "doi": "https://doi.org/10.1038/srep32102",
-    "role": "corresponding",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
+    "doi": "https://doi.org/10.1021/acsenergylett.6b00255",
+    "sourceUrl": "https://doi.org/10.1021/acsenergylett.6b00255",
+    "details": "1, 705-711",
+    "role": "co",
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 237
+  },
+  {
+    "title": "A symmetric organic-based nonaqueous redox flow battery and its state of charge diagnostics by FTIR",
+    "topic": "Advanced battery technologies research",
+    "authors": "Wentao Duan, Rama S. Vemuri, Jarrod D. Milshtein, Sydney Laramie, Rylan D. Dmello, Jinhua Huang, Lu Zhang, Dehong Hu, M. Vijayakumar, Wei Wang, Jun Liu, Robert M. Darling, Levi Thompson, Kyle Smith, Jeffery S. Moore, Fikile R. Brushett, Xiaoliang Wei",
+    "journal": "Journal of Materials Chemistry A",
+    "year": 2016,
+    "doi": "https://doi.org/10.1039/c6ta01177b",
+    "sourceUrl": "https://doi.org/10.1039/c6ta01177b",
+    "details": "4, 5448-5456",
+    "role": "co",
+    "verified": true,
+    "kind": "journal",
+    "review": false,
+    "citations": 198
+  },
+  {
+    "title": "Alkyl Substitution Effect on Oxidation Stability of Sulfone-Based Electrolytes",
+    "topic": "Advancements in Battery Materials",
+    "authors": "Chi‐Cheung Su, Meinan He, Paul Redfern, Larry A. Curtiss, Chen Liao, Lu Zhang, Anthony K. Burrell, Zhengcheng Zhang",
+    "journal": "ChemElectroChem",
+    "year": 2016,
+    "doi": "https://doi.org/10.1002/celc.201500550",
+    "sourceUrl": "https://doi.org/10.1002/celc.201500550",
+    "details": "3, 790-797",
+    "role": "co",
+    "verified": true,
+    "kind": "journal",
+    "review": false,
+    "citations": 21
   },
   {
     "title": "MgCl2: The Key Ingredient to Improve Chloride Containing Electrolytes for Rechargeable Magnesium-Ion Batteries",
-    "topic": "",
-    "authors": "Baofei Pan, Jinhua Huang, Niya Sa, Scott M. Brombosz, J. Vaughey, Lu Zhang, et al.",
-    "journal": "",
+    "topic": "Flow batteries",
+    "authors": "Baofei Pan, Jinhua Huang, Niya Sa, Scott M. Brombosz, John T. Vaughey, Lu Zhang, Anthony K. Burrell, Zhengcheng Zhang, Chen Liao",
+    "journal": "Journal of The Electrochemical Society",
     "year": 2016,
-    "citations": 49,
     "doi": "https://doi.org/10.1149/2.0821608jes",
+    "sourceUrl": "https://doi.org/10.1149/2.0821608jes",
+    "details": "163, A1672-A1677",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "Redox Shuttles with Axisymmetric Scaffold for Overcharge Protection of Lithium‐Ion Batteries",
-    "topic": "Advanced battery technologies research",
-    "authors": "Wei Weng, Jinhua Huang, Ilya A. Shkrob, Lu Zhang, Zhengcheng Zhang",
-    "journal": "Advanced Energy Materials",
-    "year": 2016,
-    "citations": 47,
-    "doi": "https://doi.org/10.1002/aenm.201600795",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 49
   },
   {
     "title": "Molecular Level Understanding of the Factors Affecting the Stability of Dimethoxy Benzene Catholyte Candidates from First-Principles Investigations",
@@ -1361,435 +959,194 @@
     "authors": "Rajeev S. Assary, Lu Zhang, Jinhua Huang, Larry A. Curtiss",
     "journal": "The Journal of Physical Chemistry C",
     "year": 2016,
-    "citations": 39,
     "doi": "https://doi.org/10.1021/acs.jpcc.6b04263",
+    "sourceUrl": "https://doi.org/10.1021/acs.jpcc.6b04263",
+    "details": "120, 14531-14538",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 39
   },
   {
-    "title": "The Role of MgCl<sub>2</sub> as a Lewis Base in ROMgCl–MgCl<sub>2</sub> Electrolytes for Magnesium‐Ion Batteries",
+    "title": "Polyanthraquinone-Based Organic Cathode for High-Performance Rechargeable Magnesium-Ion Batteries",
+    "topic": "Flow batteries",
+    "authors": "Baofei Pan, Jinhua Huang, Zhenxing Feng, Li Zeng, Meinan He, Lu Zhang, John T. Vaughey, Michael J. Bedzyk, Paul Fenter, Zhengcheng Zhang, Anthony K. Burrell, Chen Liao",
+    "journal": "Advanced Energy Materials",
+    "year": 2016,
+    "doi": "https://doi.org/10.1002/aenm.201600140",
+    "sourceUrl": "https://doi.org/10.1002/aenm.201600140",
+    "details": "6, 1600140",
+    "role": "co",
+    "verified": true,
+    "kind": "journal",
+    "review": false,
+    "citations": 203
+  },
+  {
+    "title": "Redox Shuttles with Axisymmetric Scaffold for Overcharge Protection of Lithium-Ion Batteries",
+    "topic": "Advanced battery technologies research",
+    "authors": "Wei Weng, Jinhua Huang, Ilya A. Shkrob, Lu Zhang, Zhengcheng Zhang",
+    "journal": "Advanced Energy Materials",
+    "year": 2016,
+    "doi": "https://doi.org/10.1002/aenm.201600795",
+    "sourceUrl": "https://doi.org/10.1002/aenm.201600795",
+    "details": "6, 1600795",
+    "role": "co",
+    "verified": true,
+    "kind": "journal",
+    "review": false,
+    "citations": 47
+  },
+  {
+    "title": "The Role of MgCl2 as a Lewis Base in ROMgCl–MgCl2 Electrolytes for Magnesium-Ion Batteries",
     "topic": "Layered Double Hydroxides Synthesis and Applications",
-    "authors": "Baofei Pan, Jinhua Huang, Meinan He, Scott M. Brombosz, John T. Vaughey, Lu Zhang, et al.",
+    "authors": "Baofei Pan, Jinhua Huang, Meinan He, Scott M. Brombosz, John T. Vaughey, Lu Zhang, Anthony K. Burrell, Zhengcheng Zhang, Chen Liao",
     "journal": "ChemSusChem",
     "year": 2016,
-    "citations": 32,
     "doi": "https://doi.org/10.1002/cssc.201501557",
+    "sourceUrl": "https://doi.org/10.1002/cssc.201501557",
+    "details": "9, 595-599",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "Alkyl Substitution Effect on Oxidation Stability of Sulfone‐Based Electrolytes",
-    "topic": "Advancements in Battery Materials",
-    "authors": "Chicheung Su, Meinan He, Paul C. Redfern, Larry A. Curtiss, Chen Liao, Lu Zhang, et al.",
-    "journal": "ChemElectroChem",
-    "year": 2016,
-    "citations": 21,
-    "doi": "https://doi.org/10.1002/celc.201500550",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "A symmetric organic-based nonaqueous redox flow battery and its state of charge diagnostics by FTIR",
-    "topic": "Advanced battery technologies research",
-    "authors": "Wentao Duan, R.S. Vemuri, Jarrod D. Milshtein, Sydney Laramie, Rylan Doyle Dmello, Jinhua Huang, et al.",
-    "journal": "DSpace@MIT (Massachusetts Institute of Technology)",
-    "year": 2016,
-    "citations": 1,
-    "doi": "",
-    "role": "co",
-    "affiliations": [],
-    "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 32
   },
   {
     "title": "The lightest organic radical cation for charge storage in redox flow batteries",
     "topic": "Advanced battery technologies research",
-    "authors": "Jinhua Huang, Baofei Pan, Wentao Duan, Xiaoliang Wei, Rajeev S. Assary, Liang Su, et al.",
-    "journal": "DSpace@MIT (Massachusetts Institute of Technology)",
+    "authors": "Jinhua Huang, Baofei Pan, Wentao Duan, Xiaoliang Wei, Rajeev S. Assary, Liang Su, Fikile R. Brushett, Lei Cheng, Chen Liao, Magali S. Ferrandon, Wei Wang, Zhengcheng Zhang, Anthony K. Burrell, Larry A. Curtiss, Ilya A. Shkrob, Jeffrey S. Moore, Lu Zhang",
+    "journal": "Scientific Reports",
     "year": 2016,
-    "citations": 1,
-    "doi": "",
+    "doi": "https://doi.org/10.1038/srep32102",
+    "sourceUrl": "https://doi.org/10.1038/srep32102",
+    "details": "6, 32102",
     "role": "corresponding",
-    "affiliations": [],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 81
   },
   {
-    "title": "A New Series of Anolyte Molecules for Non-Aqueous Redox Flow Batteries",
-    "topic": "Advanced battery technologies research",
-    "authors": "Wentao Duan, Jinhua Huang, Fikile R. Brushett, Wei Wang, Jeffery S. Moore, Jun Liu, et al.",
-    "journal": "ECS Meeting Abstracts",
-    "year": 2016,
-    "citations": 0,
-    "doi": "https://doi.org/10.1149/ma2016-01/3/374",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "conference"
-  },
-  {
-    "title": "High-Performance Organic Redox Flow Batteries in Aqueous and Nonaqueous Electrolytes",
-    "topic": "Advanced battery technologies research",
-    "authors": "Xiaoliang Wei, Wu Xu, Wentao Duan, Tianbiao Liu, Jinhua Huang, Rama Sesha Vemuri, et al.",
-    "journal": "ECS Meeting Abstracts",
-    "year": 2016,
-    "citations": 0,
-    "doi": "https://doi.org/10.1149/ma2016-01/3/376",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "conference"
-  },
-  {
-    "title": "Building Stable Radical Cations for Non-Aqueous Redox Flow Batteries",
-    "topic": "",
-    "authors": "Lu Zhang, I. Shkrob, Wes Brogden, Wentao Duan, Xiaoliang Wei, R. Assary, et al.",
-    "journal": "",
-    "year": 2016,
-    "citations": 0,
-    "doi": "https://doi.org/10.1149/ma2016-02/5/639",
-    "role": "first",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "Targeted Molecular Engineering of Dimethoxybenzenes for Non-Aqueous Redox Flow Batteries",
-    "topic": "",
-    "authors": "J. A. Kowalski, Jinhua Huang, Liang Su, Lu Zhang, F. Brushett",
-    "journal": "",
-    "year": 2016,
-    "citations": 0,
-    "doi": "https://doi.org/10.1149/ma2016-01/32/1608",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "Radical Compatibility with Nonaqueous Electrolytes and Its Impact on an All‐Organic Redox Flow Battery",
-    "topic": "Advanced battery technologies research",
-    "authors": "Xiaoliang Wei, Wu Xu, Jinhua Huang, Lu Zhang, Éric Walter, Chad W. Lawrence, et al.",
-    "journal": "Angewandte Chemie International Edition",
+    "title": "1,4-Bis(trimethylsilyl)-2,5-dimethoxybenzene: a novel redox shuttle additive for overcharge protection in lithium-ion batteries that doubles as a mechanistic chemical probe",
+    "topic": "Flow batteries",
+    "authors": "Jinhua Huang, Ilya A. Shkrob, Peiqi Wang, Lei Cheng, Baofei Pan, Meinan He, Chen Liao, Zhengcheng Zhang, Larry A. Curtiss, Lu Zhang",
+    "journal": "Journal of Materials Chemistry A",
     "year": 2015,
-    "citations": 322,
-    "doi": "https://doi.org/10.1002/anie.201501443",
+    "doi": "https://doi.org/10.1039/c5ta00899a",
+    "sourceUrl": "https://doi.org/10.1039/c5ta00899a",
+    "details": "3, 7332-7337",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory",
-      "Energy Storage Systems (United States)"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 33
   },
   {
-    "title": "Liquid Catholyte Molecules for Nonaqueous Redox Flow Batteries",
-    "topic": "",
-    "authors": "Jinhua Huang, Lei Cheng, R. Assary, Peiqi Wang, Z. Xue, A. Burrell, et al.",
-    "journal": "",
+    "title": "A Lewis acid-free and phenolate-based magnesium electrolyte for rechargeable magnesium batteries",
+    "topic": "Flow batteries",
+    "authors": "Baofei Pan, Junjie Zhang, Jinhua Huang, John T. Vaughey, Lu Zhang, Sang-Don Han, Anthony K. Burrell, Zhengcheng Zhang, Chen Liao",
+    "journal": "Chemical Communications",
     "year": 2015,
-    "citations": 138,
-    "doi": "https://doi.org/10.1002/aenm.201401782",
+    "doi": "https://doi.org/10.1039/c5cc01225b",
+    "sourceUrl": "https://doi.org/10.1039/c5cc01225b",
+    "details": "51, 6214-6217",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 44
   },
   {
     "title": "A subtractive approach to molecular engineering of dimethoxybenzene-based redox materials for non-aqueous flow batteries",
     "topic": "Advanced battery technologies research",
-    "authors": "Jinhua Huang, Liang Su, Jeffrey A. Kowalski, John L. Barton, Magali Ferrandon, Anthony K. Burrell, et al.",
+    "authors": "Jinhua Huang, Liang Su, Jeffrey A. Kowalski, John L. Barton, Magali Ferrandon, Anthony K. Burrell, Fikile R. Brushett, Lu Zhang",
     "journal": "Journal of Materials Chemistry A",
     "year": 2015,
-    "citations": 104,
     "doi": "https://doi.org/10.1039/c5ta02380g",
+    "sourceUrl": "https://doi.org/10.1039/c5ta02380g",
+    "details": "3, 14971-14976",
     "role": "corresponding",
-    "affiliations": [
-      "Alex's Lemonade Stand Foundation",
-      "Energy Storage Systems (United States)",
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "Radical Compatibility with Nonaqueous Electrolytes and Its Impact on an All‐Organic Redox Flow Battery",
-    "topic": "Advanced battery technologies research",
-    "authors": "Xiaoliang Wei, Wu Xu, Jinhua Huang, Lu Zhang, Éric Walter, Chad W. Lawrence, et al.",
-    "journal": "Angewandte Chemie",
-    "year": 2015,
-    "citations": 50,
-    "doi": "https://doi.org/10.1002/ange.201501443",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory",
-      "University Surgical Associates",
-      "Energy Storage Systems (United States)"
-    ],
-    "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "A Lewis acid-free and phenolate-based magnesium electrolyte for rechargeable magnesium batteries.",
-    "topic": "",
-    "authors": "Baofei Pan, Junjie Zhang, Jinhua Huang, J. Vaughey, Lu Zhang, Sang‐Don Han, et al.",
-    "journal": "Chemical Communications",
-    "year": 2015,
-    "citations": 44,
-    "doi": "https://doi.org/10.1039/c5cc01225b",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "1,4-Bis(trimethylsilyl)-2,5-dimethoxybenzene: a novel redox shuttle additive for overcharge protection in lithium-ion batteries that doubles as a mechanistic chemical probe",
-    "topic": "",
-    "authors": "Jinhua Huang, I. Shkrob, Peiqi Wang, Lei Cheng, Baofei Pan, Meinan He, et al.",
-    "journal": "",
-    "year": 2015,
-    "citations": 33,
-    "doi": "https://doi.org/10.1039/c5ta00899a",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 104
   },
   {
     "title": "An organophosphine oxide redox shuttle additive that delivers long-term overcharge protection for 4 V lithium-ion batteries",
-    "topic": "",
-    "authors": "Jinhua Huang, Nasim Azimi, Lei Cheng, I. Shkrob, Z. Xue, Junjie Zhang, et al.",
-    "journal": "",
+    "topic": "Flow batteries",
+    "authors": "Jinhua Huang, Nasim Azimi, Lei Cheng, Ilya A. Shkrob, Zheng Xue, Junjie Zhang, Nancy L. Dietz Rago, Larry A. Curtiss, Khalil Amine, Zhengcheng Zhang, Lu Zhang",
+    "journal": "Journal of Materials Chemistry A",
     "year": 2015,
-    "citations": 24,
     "doi": "https://doi.org/10.1039/c5ta01326g",
+    "sourceUrl": "https://doi.org/10.1039/c5ta01326g",
+    "details": "3, 10710-10714",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 24
   },
   {
-    "title": "Liquid Catholyte Molecules for Non-Aqueous Redox Flow Batteries",
-    "topic": "Advanced battery technologies research",
-    "authors": "Lu Zhang, Jinhua Huang, Lei Cheng, Rajeev S. Assary, Peiqi Wang, Zheng Xue, et al.",
-    "journal": "ECS Meeting Abstracts",
+    "title": "Liquid Catholyte Molecules for Nonaqueous Redox Flow Batteries",
+    "topic": "Flow batteries",
+    "authors": "Jinhua Huang, Lei Cheng, Rajeev S. Assary, Peiqi Wang, Zheng Xue, Anthony K. Burrell, Larry A. Curtiss, Lu Zhang",
+    "journal": "Advanced Energy Materials",
     "year": 2015,
-    "citations": 5,
-    "doi": "https://doi.org/10.1149/ma2015-01/2/422",
-    "role": "first",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "conference"
-  },
-  {
-    "title": "Development of Anolyte Materials for All-Organic Redox Flow Batteries",
-    "topic": "Advanced battery technologies research",
-    "authors": "Jinhua Huang, Wentao Duan, Jeffrey A. Kowalski, Ilya A. Shkrob, Fikile R. Brushett, Xiaoliang Wei, et al.",
-    "journal": "ECS Meeting Abstracts",
-    "year": 2015,
-    "citations": 0,
-    "doi": "https://doi.org/10.1149/ma2015-02/3/246",
+    "doi": "https://doi.org/10.1002/aenm.201401782",
+    "sourceUrl": "https://doi.org/10.1002/aenm.201401782",
+    "details": "5, 1401782",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "conference"
+    "kind": "journal",
+    "review": false,
+    "citations": 138
   },
   {
-    "title": "Catholyte Development for Non-Aqueous Redox Flow Batteries",
+    "title": "Radical Compatibility with Nonaqueous Electrolytes and Its Impact on an All-Organic Redox Flow Battery",
     "topic": "Advanced battery technologies research",
-    "authors": "Lu Zhang, Jinhua Huang, Ilya A. Shkrob, Fikile R. Brushett, Xiaoliang Wei, Anthony K. Burrell, et al.",
-    "journal": "ECS Meeting Abstracts",
+    "authors": "Xiaoliang Wei, Wu Xu, Jinhua Huang, Lu Zhang, Eric Walter, Chad Lawrence, M. Vijayakumar, Wesley A. Henderson, Tianbiao Liu, Lelia Cosimbescu, Bin Li, Vincent Sprenkle, Wei Wang",
+    "journal": "Angewandte Chemie International Edition",
     "year": 2015,
-    "citations": 0,
-    "doi": "https://doi.org/10.1149/ma2015-02/3/247",
-    "role": "first",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "conference"
-  },
-  {
-    "title": "High-Performance Non-Aqueous All-Organic Redox Flow Batteries",
-    "topic": "Advanced battery technologies research",
-    "authors": "Xiaoliang Wei, Jinhua Huang, Lu Zhang, Wu Xu, Lelia Cosimbescu, Vijayakumar Murugesan, et al.",
-    "journal": "ECS Meeting Abstracts",
-    "year": 2015,
-    "citations": 0,
-    "doi": "https://doi.org/10.1149/ma2015-02/3/242",
+    "doi": "https://doi.org/10.1002/anie.201501443",
+    "sourceUrl": "https://doi.org/10.1002/anie.201501443",
+    "details": "54, 8684-8687",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "conference"
-  },
-  {
-    "title": "Development of High Capacity Catholyte Material for Non-Aqueous Redox Flow Batteries",
-    "topic": "Advanced battery technologies research",
-    "authors": "Jinhua Huang, Liang Su, Magali Ferrandon, Fikile R. Brushett, Anthony K. Burrell, Lu Zhang",
-    "journal": "ECS Meeting Abstracts",
-    "year": 2015,
-    "citations": 0,
-    "doi": "https://doi.org/10.1149/ma2015-01/3/689",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "conference"
+    "kind": "journal",
+    "review": false,
+    "citations": 322
   },
   {
     "title": "Molecular Engineering toward Stabilized Interface: An Electrolyte Additive for High-Performance Li-Ion Battery",
     "topic": "Advancements in Battery Materials",
-    "authors": "Lu Zhang, Jinhua Huang, Kyrrilos Youssef, Paul C. Redfern, Larry A. Curtiss, Khalil Amine, et al.",
+    "authors": "Lu Zhang, Jinhua Huang, Kyrrilos Youssef, Paul C. Redfern, Larry A. Curtiss, Khalil Amine, Zhengcheng Zhang",
     "journal": "Journal of The Electrochemical Society",
     "year": 2014,
-    "citations": 11,
     "doi": "https://doi.org/10.1149/2.0971414jes",
+    "sourceUrl": "https://doi.org/10.1149/2.0971414jes",
+    "details": "161, A2262-A2267",
     "role": "first",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "Organic Redox Active Molecular Engineer for NRF",
-    "topic": "Advanced battery technologies research",
-    "authors": "Lu Zhang, Jinhua Huang, John T. Vaughey, Anthony K. Burrell",
-    "journal": "ECS Meeting Abstracts",
-    "year": 2014,
-    "citations": 0,
-    "doi": "https://doi.org/10.1149/ma2014-01/4/394",
-    "role": "first",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "conference"
-  },
-  {
-    "title": "Redox Active Molecules for Non-Aquoes Flow Battery",
-    "topic": "Advanced battery technologies research",
-    "authors": "Lu Zhang, Jinhua Huang, Anthony K. Burrell",
-    "journal": "ECS Meeting Abstracts",
-    "year": 2014,
-    "citations": 0,
-    "doi": "https://doi.org/10.1149/ma2014-02/2/102",
-    "role": "first",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "conference"
-  },
-  {
-    "title": "Organic Redox Active Molecular Engineer for Non-Aqueous Redox Flow Battery",
-    "topic": "Advanced battery technologies research",
-    "authors": "Lu Zhang, Jinhua Huang, John T. Vaughey, Anthony K. Burrell",
-    "journal": "ECS Meeting Abstracts",
-    "year": 2014,
-    "citations": 0,
-    "doi": "https://doi.org/10.1149/ma2014-03/2/7",
-    "role": "first",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "conference"
+    "kind": "journal",
+    "review": false,
+    "citations": 11
   },
   {
     "title": "Thermal and overcharge abuse analysis of a redox shuttle for overcharge protection of LiFePO 4",
     "topic": "Advanced Battery Technologies Research",
-    "authors": "Joshua Lamb, Christopher J. Orendorff, Khalil Amine, Gregory Krumdick, Zhengcheng Zhang, Lu Zhang, et al.",
+    "authors": "Joshua Lamb, Christopher J. Orendorff, Khalil Amine, Gregory Krumdick, Zhengcheng Zhang, Lu Zhang, Antoni S. Gozdz",
     "journal": "Journal of Power Sources",
-    "year": 2013,
-    "citations": 51,
+    "year": 2014,
     "doi": "https://doi.org/10.1016/j.jpowsour.2013.08.044",
+    "sourceUrl": "https://doi.org/10.1016/j.jpowsour.2013.08.044",
+    "details": "247, 1011-1017",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "Redox Shuttles for Overcharge Protection of Lithium-Ion Battery",
-    "topic": "Advanced battery technologies research",
-    "authors": "Lu Zhang, Zhengcheng Zhang, Khalil Amine",
-    "journal": "ECS Transactions",
-    "year": 2013,
-    "citations": 6,
-    "doi": "https://doi.org/10.1149/04529.0057ecst",
-    "role": "first",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "journal"
-  },
-  {
-    "title": "Thermal and Overcharge Abuse Analysis of a Redox Shuttle for Overcharge Protection of LiFePO<sub>4</sub>",
-    "topic": "Advancements in Battery Materials",
-    "authors": "Joshua Lamb, Christopher J. Orendorff, Khalil Amine, Gregory Krumdick, Zhengcheng Zhang, Lu Zhang, et al.",
-    "journal": "ECS Meeting Abstracts",
-    "year": 2013,
-    "citations": 2,
-    "doi": "https://doi.org/10.1149/ma2013-02/7/542",
-    "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "conference"
-  },
-  {
-    "title": "Redox Active Molecular Engineer for Energy Storage",
-    "topic": "Advanced battery technologies research",
-    "authors": "Lu Zhang, John T. Vaughey, Anthony K. Burrell",
-    "journal": "ECS Meeting Abstracts",
-    "year": 2013,
-    "citations": 0,
-    "doi": "https://doi.org/10.1149/ma2013-02/6/511",
-    "role": "first",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "conference"
+    "kind": "journal",
+    "review": false,
+    "citations": 51
   },
   {
     "title": "Molecular engineering towards safer lithium-ion batteries: a highly stable and compatible redox shuttle for overcharge protection",
@@ -1797,59 +1154,28 @@
     "authors": "Lu Zhang, Zhengcheng Zhang, Paul C. Redfern, Larry A. Curtiss, Khalil Amine",
     "journal": "Energy & Environmental Science",
     "year": 2012,
-    "citations": 126,
     "doi": "https://doi.org/10.1039/c2ee21977h",
+    "sourceUrl": "https://doi.org/10.1039/c2ee21977h",
+    "details": "5, 8204",
     "role": "first",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 126
   },
   {
-    "title": "Redox Shuttle Additives for Lithium-Ion Battery",
-    "topic": "Advancements in Battery Materials",
-    "authors": "Lu Zhang, Zhengcheng Zhang, Khalil Amine",
-    "journal": "InTech eBooks",
-    "year": 2012,
-    "citations": 11,
-    "doi": "https://doi.org/10.5772/26572",
-    "role": "first",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "book-chapter"
-  },
-  {
-    "title": "Redox Shuttles for Overcharge Protection of Lithium-Ion Battery",
-    "topic": "Extraction and Separation Processes",
-    "authors": "Lu Zhang, Zhengcheng Zhang, Nasim Azimi, Khalil Amine",
-    "journal": "ECS Meeting Abstracts",
-    "year": 2012,
-    "citations": 0,
-    "doi": "https://doi.org/10.1149/ma2012-01/6/336",
-    "role": "first",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
-    "verified": true,
-    "kind": "conference"
-  },
-  {
-    "title": "Tailored Redox Shuttle Additives for Overcharge Protection of Lithium-Ion Batteries",
-    "topic": "",
-    "authors": "Zhangcheng Zhang, Lu Zhang, Wei Weng, K. Amine",
-    "journal": "",
-    "year": 2012,
-    "citations": 0,
-    "doi": "https://doi.org/10.1149/ma2012-02/12/1233",
+    "title": "Balance between Fluorescence Enhancement and Association Affinity in Fluorescent Heteroditopic Indicators for Imaging Zinc Ion in Living Cells",
+    "topic": "Photochemistry and molecular probes",
+    "authors": "Gui-Chao Kuang, John R. Allen, Michelle A. Baird, Brian T. Nguyen, Lu Zhang, Thomas J. Morgan, Cathy W. Levenson, Michael W. Davidson, Lei Zhu",
+    "journal": "Inorganic Chemistry",
+    "year": 2011,
+    "doi": "https://doi.org/10.1021/ic201728f",
+    "sourceUrl": "https://doi.org/10.1021/ic201728f",
+    "details": "50, 10493-10504",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false
   },
   {
     "title": "Novel redox shuttle additive for high-voltage cathode materials",
@@ -1857,69 +1183,308 @@
     "authors": "Lu Zhang, Zhengcheng Zhang, Huiming Wu, Khalil Amine",
     "journal": "Energy & Environmental Science",
     "year": 2011,
-    "citations": 77,
     "doi": "https://doi.org/10.1039/c0ee00733a",
+    "sourceUrl": "https://doi.org/10.1039/c0ee00733a",
+    "details": "4, 2858",
     "role": "first",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 77
+  },
+  {
+    "title": "Electronic structural dependence of the photophysical properties of fluorescent heteroditopic ligands – implications in designing molecular fluorescent indicators",
+    "topic": "Photochemistry and molecular probes",
+    "authors": "Ali H. Younes, Lu Zhang, Ronald J. Clark, Michael W. Davidson, Lei Zhu",
+    "journal": "Organic & Biomolecular Chemistry",
+    "year": 2010,
+    "doi": "https://doi.org/10.1039/c0ob00482k",
+    "sourceUrl": "https://doi.org/10.1039/c0ob00482k",
+    "details": "8, 5431",
+    "role": "co",
+    "verified": true,
+    "kind": "journal",
+    "review": false
   },
   {
     "title": "Understanding the redox shuttle stability of 3,5-di-tert-butyl-1,2-dimethoxybenzene for overcharge protection of lithium-ion batteries",
     "topic": "Advanced battery technologies research",
-    "authors": "Zhengcheng Zhang, Lu Zhang, John A. Schlueter, Paul C. Redfern, Larry A. Curtiss, Khalil Amine",
+    "authors": "Zhengcheng Zhang, Lu Zhang, John A. Schlueter, Paul C. Redfern, Larry Curtiss, Khalil Amine",
     "journal": "Journal of Power Sources",
     "year": 2010,
-    "citations": 73,
     "doi": "https://doi.org/10.1016/j.jpowsour.2010.02.075",
+    "sourceUrl": "https://doi.org/10.1016/j.jpowsour.2010.02.075",
+    "details": "195, 4957-4962",
     "role": "co",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false,
+    "citations": 73
   },
   {
-    "title": "A Comparative Study of 3,5-di-tert-butyl-1,2-dimethoxybezene and 2,5-di-tert-butyl-1,4-dimethoxybenzene for Overcharge Protection of Lithium-Ion Batteries",
-    "topic": "Advanced Battery Technologies Research",
-    "authors": "Lu Zhang, Zhengcheng Zhang, Khalil Amine",
-    "journal": "ECS Meeting Abstracts",
-    "year": 2010,
-    "citations": 0,
-    "doi": "https://doi.org/10.1149/ma2010-02/5/330",
+    "title": "A fluorescent heteroditopic ligand responding to free zinc ion over six orders of magnitude concentration range",
+    "topic": "Photochemistry and molecular probes",
+    "authors": "Lu Zhang, Christopher S. Murphy, Gui-Chao Kuang, Kristin L. Hazelwood, Manuel H. Constantino, Michael W. Davidson, Lei Zhu",
+    "journal": "Chemical Communications",
+    "year": 2009,
+    "doi": "https://doi.org/10.1039/b918729d",
+    "sourceUrl": "https://doi.org/10.1039/b918729d",
+    "details": "no. 47, 7408",
     "role": "first",
-    "affiliations": [
-      "Argonne National Laboratory"
-    ],
     "verified": true,
-    "kind": "conference"
+    "kind": "journal",
+    "review": false
   },
   {
-    "title": "Kinetic Control over Disproportionation Stabilizes Wurster's Blue Catholyte for Nonaqueous Redox Flow Batteries",
-    "topic": "Flow battery — Wurster's Blue (TMPD) catholyte",
-    "authors": "Xiaoting Fang, Zhiguang Li, Lifan Zeng, Heonjae Jeong, Diqing Yue, Lily A. Robertson, Yuyue Zhao, Lei Cheng, Ilya A. Shkrob, Xiaoliang Wei, Lu Zhang",
-    "journal": "ACS Energy Letters",
-    "year": 2024,
-    "volume": 9,
-    "issue": 12,
-    "pages": "5737-5743",
-    "doi": "https://doi.org/10.1021/acsenergylett.4c01351",
-    "role": "corresponding",
+    "title": "Catechol boronate formation and its electrochemical oxidation",
+    "topic": "Photochemistry and molecular probes",
+    "authors": "Lu Zhang, Justin A. Kerszulis, Ronald J. Clark, Tao Ye, Lei Zhu",
+    "journal": "Chemical Communications",
+    "year": 2009,
+    "doi": "https://doi.org/10.1039/b900016j",
+    "sourceUrl": "https://doi.org/10.1039/b900016j",
+    "details": "no. 16, 2151",
+    "role": "first",
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false
   },
   {
-    "title": "From machine learning to chemical insight: Darwinian chance and the stability of charge carriers in flow batteries",
-    "topic": "ML for electrolyte stability / DMB redoxmer",
-    "authors": "Jingjing Zhang, Lily A. Robertson, Ilya A. Shkrob, Rajeev S. Assary, Lu Zhang",
-    "journal": "Journal of Materials Chemistry A",
-    "year": 2026,
-    "citations": 0,
-    "doi": "https://doi.org/10.1039/D6TA00771F",
+    "title": "Fluorescence of 5-Arylvinyl-5′-Methyl-2,2′-Bipyridyl Ligands and Their Zinc Complexes",
+    "topic": "Photochemistry and molecular probes",
+    "authors": "Ali H. Younes, Lu Zhang, Ronald J. Clark, Lei Zhu",
+    "journal": "The Journal of Organic Chemistry",
+    "year": 2009,
+    "doi": "https://doi.org/10.1021/jo901889y",
+    "sourceUrl": "https://doi.org/10.1021/jo901889y",
+    "details": "74, 8761-8772",
     "role": "co",
     "verified": true,
-    "kind": "journal"
+    "kind": "journal",
+    "review": false
+  },
+  {
+    "title": "Mini review: Fluorescent heteroditopic ligands of metal ions",
+    "topic": "Photochemistry and molecular probes",
+    "authors": "Lei Zhu, Lu Zhang, Ali H. Younes",
+    "journal": "Supramolecular Chemistry",
+    "year": 2009,
+    "doi": "https://doi.org/10.1080/10610270802538298",
+    "sourceUrl": "https://doi.org/10.1080/10610270802538298",
+    "details": "21, 268-283",
+    "role": "co",
+    "verified": true,
+    "kind": "journal",
+    "review": true
+  },
+  {
+    "title": "A Heteroditopic Fluoroionophoric Platform for Constructing Fluorescent Probes with Large Dynamic Ranges for Zinc Ions",
+    "topic": "Photochemistry and molecular probes",
+    "authors": "Lu Zhang, Ronald J. Clark, Lei Zhu",
+    "journal": "Chemistry – A European Journal",
+    "year": 2008,
+    "doi": "https://doi.org/10.1002/chem.200701419",
+    "sourceUrl": "https://doi.org/10.1002/chem.200701419",
+    "details": "14, 2894-2903",
+    "role": "first",
+    "verified": true,
+    "kind": "journal",
+    "review": false
+  },
+  {
+    "title": "Photochemically Stable Fluorescent Heteroditopic Ligands for Zinc Ion",
+    "topic": "Photochemistry and molecular probes",
+    "authors": "Lu Zhang, Lei Zhu",
+    "journal": "The Journal of Organic Chemistry",
+    "year": 2008,
+    "doi": "https://doi.org/10.1021/jo8015083",
+    "sourceUrl": "https://doi.org/10.1021/jo8015083",
+    "details": "73, 8321-8330",
+    "role": "first",
+    "verified": true,
+    "kind": "journal",
+    "review": false
+  },
+  {
+    "title": "Unimolecular binary half-adders with orthogonal chemical inputs",
+    "topic": "Photochemistry and molecular probes",
+    "authors": "Lu Zhang, Wesley A. Whitfield, Lei Zhu",
+    "journal": "Chemical Communications",
+    "year": 2008,
+    "doi": "https://doi.org/10.1039/b719644j",
+    "sourceUrl": "https://doi.org/10.1039/b719644j",
+    "details": "no. 16, 1880",
+    "role": "first",
+    "verified": true,
+    "kind": "journal",
+    "review": false
+  },
+  {
+    "title": "Fluorescent dyes of the esculetin and alizarin families respond to zinc ions ratiometrically",
+    "topic": "Photochemistry and molecular probes",
+    "authors": "Lu Zhang, Shen Dong, Lei Zhu",
+    "journal": "Chemical Communications",
+    "year": 2007,
+    "doi": "https://doi.org/10.1039/b618413h",
+    "sourceUrl": "https://doi.org/10.1039/b618413h",
+    "details": "no. 19, 1891",
+    "role": "first",
+    "verified": true,
+    "kind": "journal",
+    "review": false
+  },
+  {
+    "title": "Valence isomerization in dendrimers by photo-induced electron transfer and energy transfer from the dendrimer backbone to the core",
+    "topic": "Photochemistry and molecular probes",
+    "authors": "Jinping Chen, Lu Zhang, Shayu Li, Ying-Ying Li, Jie Chen, Guoqiang Yang, Yi Li",
+    "journal": "Journal of Photochemistry and Photobiology A: Chemistry",
+    "year": 2007,
+    "doi": "https://doi.org/10.1016/j.jphotochem.2006.05.013",
+    "sourceUrl": "https://doi.org/10.1016/j.jphotochem.2006.05.013",
+    "details": "185, 67-75",
+    "role": "co",
+    "verified": true,
+    "kind": "journal",
+    "review": false
+  },
+  {
+    "title": "Conversion of Intramolecular Singlet Electron Transfer at Room Temperature into Triplet Energy Transfer at 77 K: Photoisomerization in Norbornadiene- and Carbazole-Labeled Poly(aryl ether) Dendrimers",
+    "topic": "Photochemistry and molecular probes",
+    "authors": "Jie Chen, Jinping Chen, Shayu Li, Lu Zhang, Guoqiang Yang, Yi Li",
+    "journal": "The Journal of Physical Chemistry B",
+    "year": 2006,
+    "doi": "https://doi.org/10.1021/jp057002w",
+    "sourceUrl": "https://doi.org/10.1021/jp057002w",
+    "details": "110, 4663-4670",
+    "role": "co",
+    "verified": true,
+    "kind": "journal",
+    "review": false
+  },
+  {
+    "title": "Dendritic Bis-(8-hydroxyquinoline) Derivatives: Studies on the Fluorescence Quenching and Decay",
+    "topic": "Photochemistry and molecular probes",
+    "authors": "Lu Zhang, Chang-Jiang You, Jin-Ping Chen, Guo-Qiang Yang, Yi Li",
+    "journal": "Acta Physico-Chimica Sinica",
+    "year": 2006,
+    "doi": "https://doi.org/10.1016/s1872-1508(06)60008-9",
+    "sourceUrl": "https://doi.org/10.1016/s1872-1508(06)60008-9",
+    "details": "22, 326-329",
+    "role": "first",
+    "verified": true,
+    "kind": "journal",
+    "review": false
+  },
+  {
+    "title": "Direct Observation of the Intramolecular Triplet−Triplet Energy Transfer in Poly(aryl ether) Dendrimers",
+    "topic": "Photochemistry and molecular probes",
+    "authors": "Jinping Chen, Shayu Li, Lu Zhang, Ying-Ying Li, Jie Chen, Guoqiang Yang, Yi Li",
+    "journal": "The Journal of Physical Chemistry B",
+    "year": 2006,
+    "doi": "https://doi.org/10.1021/jp055845h",
+    "sourceUrl": "https://doi.org/10.1021/jp055845h",
+    "details": "110, 4047-4053",
+    "role": "co",
+    "verified": true,
+    "kind": "journal",
+    "review": false
+  },
+  {
+    "title": "Photophysical and photochemical studies on bis(Dendron) poly(aryl ether) dendrimers: Intramolecular triplet energy transfer in poly(aryl ether) dendrimers via a folded conformation",
+    "topic": "Photochemistry and molecular probes",
+    "authors": "Lu Zhang, Jinping Chen, Shayu Li, Jie Chen, Ying-Ying Li, Guoqiang Yang, Yi Li",
+    "journal": "Journal of Photochemistry and Photobiology A: Chemistry",
+    "year": 2006,
+    "doi": "https://doi.org/10.1016/j.jphotochem.2006.01.002",
+    "sourceUrl": "https://doi.org/10.1016/j.jphotochem.2006.01.002",
+    "details": "181, 429-436",
+    "role": "first",
+    "verified": true,
+    "kind": "journal",
+    "review": false
+  },
+  {
+    "title": "Light-Harvesting and Photoisomerization in Benzophenone and Norbornadiene-Labeled Poly(aryl ether) Dendrimers via Intramolecular Triplet Energy Transfer",
+    "topic": "Photochemistry and molecular probes",
+    "authors": "Jinping Chen, Shayu Li, Lu Zhang, Baining Liu, Yongbin Han, Guoqiang Yang, Yi Li",
+    "journal": "Journal of the American Chemical Society",
+    "year": 2005,
+    "doi": "https://doi.org/10.1021/ja044800b",
+    "sourceUrl": "https://doi.org/10.1021/ja044800b",
+    "details": "127, 2165-2171",
+    "role": "co",
+    "verified": true,
+    "kind": "journal",
+    "review": false
+  },
+  {
+    "title": "Synthesis and Studies on the Photophysical Properties of Dendritic bis-(8-Hydroxyquinoline) Derivatives",
+    "topic": "Photochemistry and molecular probes",
+    "authors": "Bai-Ning Liu, Chang-Jiang You, Yong-Bin Han, Jin-Ping Chen, Lu Zhang, Guo-Qiang Yang, Yi Li",
+    "journal": "Photographic Sciences and Photochemistry",
+    "year": 2005,
+    "doi": "",
+    "sourceUrl": "https://ipc.cas.cn/photochem/kycg/fblw/",
+    "details": "23(2), 129–135",
+    "role": "co",
+    "verified": true,
+    "kind": "journal",
+    "review": false
+  },
+  {
+    "title": "Synthesis of Poly(aryl ether) Dendrimers and Studies on the Intramolecular Photosensitization",
+    "topic": "Photochemistry and molecular probes",
+    "authors": "Jin-Ping Chen, Yong-Bin Han, Lu Zhang, Bai-Ning Liu, Guo-Qiang Yang, Yi Li",
+    "journal": "Chinese Journal of Organic Chemistry",
+    "year": 2005,
+    "doi": "",
+    "sourceUrl": "https://ipc.cas.cn/photochem/kycg/fblw/",
+    "details": "25(9), 1077–1083",
+    "role": "co",
+    "verified": true,
+    "kind": "journal",
+    "review": false
+  },
+  {
+    "title": "Strategic Electrolyte Design to Address Solubility Competition between Redox-Active Molecules andSupporting Salts",
+    "topic": "Flow batteries",
+    "authors": "Juran Noh, Heather Job, Hieu Doan, Kee Sung Han, Lily Robertson, Lu Zhang, Rajeev Surendran Assary, Karl Mueller, Vijayakumar Murugesan, Yangang Liang",
+    "journal": "ChemRxiv",
+    "year": 2024,
+    "doi": "https://doi.org/10.26434/chemrxiv-2024-4bgnd",
+    "sourceUrl": "https://doi.org/10.26434/chemrxiv-2024-4bgnd",
+    "details": "",
+    "role": "co",
+    "verified": true,
+    "kind": "preprint",
+    "review": false
+  },
+  {
+    "title": "Multifaceted Effects of Ring Fusion on the Stability of Charged Dialkoxyarene Redoxmers",
+    "topic": "Porphyrin and Phthalocyanine Chemistry",
+    "authors": "Zhiguang Li, Heonjae Jeong, Xiaoting Fang, Yuyue Zhao, Lily A. Robertson, Jingjing Zhang, Ilya A. Shkrob, Lei Cheng, Xiaoliang Wei, Lu Zhang",
+    "journal": "ChemRxiv",
+    "year": 2023,
+    "doi": "https://doi.org/10.2139/ssrn.4642743",
+    "sourceUrl": "https://doi.org/10.2139/ssrn.4642743",
+    "details": "",
+    "role": "co",
+    "verified": true,
+    "kind": "preprint",
+    "review": false
+  },
+  {
+    "title": "Simulation Guided Molecular Design of Hydrofluoroether Solvent for High Energy Batteries",
+    "topic": "Advanced Battery Materials and Technologies",
+    "authors": "Zhou Yu, Zhangxing shi, Sambasiva R. Bheemireddy, Ethan Kamphause, Xingyi Lyu, Mohammad Afsar Uddin, Zhiguang Li, Zhenzhen Yang, Tao Li, Jeffrey S. Moore, Lu Zhang, Lei Cheng",
+    "journal": "arXiv",
+    "year": 2023,
+    "doi": "https://arxiv.org/abs/2310.02188",
+    "sourceUrl": "https://arxiv.org/abs/2310.02188",
+    "details": "",
+    "role": "co",
+    "verified": true,
+    "kind": "preprint",
+    "review": false
   }
 ]

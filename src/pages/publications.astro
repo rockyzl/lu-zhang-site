@@ -1,4 +1,5 @@
 ---
+import { referenceUrl } from "../lib/researchLinks";
 import Base from "../layouts/Base.astro";
 import { detectLocale, t } from "../lib/i18n";
 import { u } from "../lib/url";
@@ -9,22 +10,11 @@ const locale = detectLocale(Astro.url.pathname);
 // Only show verified journal articles. Conference abstracts, preprints,
 // and book-chapters live elsewhere (/talks/, dedicated section).
 const filtered = publications.filter((p) => p.verified && p.kind === "journal");
-const AUTHORITATIVE_JOURNAL_COUNT = 97;
 const preprints = publications.filter((p) => p.verified && p.kind === "preprint");
-const sorted = [...filtered].sort((a, b) => (b.year || 0) - (a.year || 0) || b.citations - a.citations);
+const sorted = [...filtered].sort((a, b) => (b.year || 0) - (a.year || 0) || a.title.localeCompare(b.title));
 const topics = [...new Set(filtered.map((p) => p.topic))].filter(Boolean);
 const years = [...new Set(filtered.map((p) => p.year))].filter(Boolean).sort((a, b) => b - a);
-const scholarUrl = (title) => `https://scholar.google.com/scholar?q=${encodeURIComponent(title + " Lu Zhang Argonne")}`;
 
-// Reviews: known review articles (currently marked manually by DOI).
-const REVIEW_DOIS = new Set([
-  "https://doi.org/10.1146/annurev-matsci-080222-114725",
-  "https://doi.org/10.1021/acs.chemrev.0c00800",
-]);
-const isReview = (p) => p.doi && REVIEW_DOIS.has(p.doi.toLowerCase());
-
-// Take the highest-cited review-style paper for surfacing
-const reviews = filtered.filter((p) => /liquid redoxmers for nonaqueous redox flow batteries/i.test(p.title));
 ---
 <Base title={(locale === "zh" ? "论文 — " : "Publications — ") + "Lu Zhang"} description={locale === "zh" ? "张鲁的同行评审科研论文目录，涵盖电池电解液、氧化还原分子、液流电池及储能材料。" : "Peer-reviewed publications by Lu Zhang on battery electrolytes, redox chemistry, flow batteries and energy-storage materials."}>
   <div class="container" style="padding-top: 3rem;">
@@ -52,22 +42,23 @@ const reviews = filtered.filter((p) => /liquid redoxmers for nonaqueous redox fl
   </div>
 
   <div class="section-head" style="margin-top: 2.5rem;">
-    <h2 style="margin:0;">{t("page.publications.allpapers", locale)} ({sorted.length} / {AUTHORITATIVE_JOURNAL_COUNT})</h2>
+    <h2 style="margin:0;">{t("page.publications.allpapers", locale)} ({sorted.length})</h2>
     <span class="more">{locale === "zh" ? "按年份倒序" : "newest first"}</span>
   </div>
   <div id="list">
     {sorted.map((p) => {
-      const reviewBadge = reviews.includes(p);
+      const reviewBadge = p.review;
       return (
-        <div class="entry" data-topic={p.topic} data-role={p.role} data-year={p.year} data-text={(p.title + " " + p.authors + " " + p.journal).toLowerCase()}>
+        <div class="entry" data-topic={p.topic} data-role={p.role} data-year={p.year} data-text={(p.title + " " + p.authors + " " + p.journal + " " + p.doi).toLowerCase()}>
           <div class="title">
-            <a href={p.doi || scholarUrl(p.title)} target={p.doi ? "_blank" : "_self"}>{p.title}</a>
+            <a href={referenceUrl(p)} target="_blank" rel="noopener">{p.title}</a>
             {p.role === "first" && <span class="badge first">first</span>}
             {p.role === "corresponding" && <span class="badge corresponding">corresp.</span>}
             {reviewBadge && <span class="badge" style="background: #f2e6d2; color: #7a5a2c;">review</span>}
           </div>
           <div class="meta">{p.authors}</div>
-          <div class="meta">{p.journal} · {p.year} · {p.citations} citations · <em>{p.topic}</em></div>
+          <div class="meta">{p.journal} · {p.year}{p.details && " · " + p.details} · <em>{p.topic}</em></div>
+          {p.doi && <div class="meta">{p.doi.replace("https://doi.org/", "DOI ")}</div>}
         </div>
       );
     })}
@@ -95,6 +86,11 @@ const reviews = filtered.filter((p) => /liquid redoxmers for nonaqueous redox fl
     </div>
   ))}
 
+  <section style="margin-top: 3rem">
+    <h2>Corrections and proceedings</h2>
+    <div class="entry"><a href="https://doi.org/10.1038/s41467-024-47608-7">Publisher correction · Robotic electrolyte discovery</a> · Nature Communications (2024)</div>
+    <div class="entry"><a href="https://doi.org/10.1149/04529.0057ecst">Redox Shuttles for Overcharge Protection of Lithium-Ion Battery</a> · ECS Transactions (2012)</div>
+  </section>
   {preprints.length > 0 && (
     <>
       <div class="section-head" style="margin-top: 4rem;">
@@ -114,7 +110,7 @@ const reviews = filtered.filter((p) => /liquid redoxmers for nonaqueous redox fl
 
   <p style="margin-top: 2rem; font-size: 0.93rem;">
     <a href={u(locale === "zh" ? "/zh/talks/" : "/talks/")}>
-      {locale === "zh" ? "→ 51 项会议报告（38 摘要 + 13 特邀）" : "→ 51 conference presentations (38 abstracts + 13 invited)"}
+      {locale === "zh" ? "→ 精选报告与署名会议摘要" : "→ Selected talks and coauthored abstracts"}
     </a>
     {" · "}
     <a href={u(locale === "zh" ? "/zh/reports/" : "/reports/")}>
