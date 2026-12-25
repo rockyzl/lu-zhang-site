@@ -1,4 +1,5 @@
 ---
+import { referenceUrl } from "../lib/researchLinks";
 import publications from "../data/publications.json";
 import patents from "../data/patents.json";
 import patentsExtra from "../data/patents_extra.json";
@@ -243,7 +244,7 @@ const today = new Date().toISOString().slice(0, 10);
       </p>
       {top10.map((p) => (
         <div class="pubitem">
-          <span class="ptitle"><a href={p.sourceUrl}>{p.title}</a></span>
+          <span class="ptitle"><a href={referenceUrl(p)}>{p.title}</a></span>
           <span class="pmeta"> — {p.journal}, {p.year}.</span>
           {p.role === "first" && <span style="color:#0a5849; font-weight:500;"> [first author]</span>}
           {p.role === "corresponding" && <span style="color:#7a5a2c; font-weight:500;"> [corresponding]</span>}

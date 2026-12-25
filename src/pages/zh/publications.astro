@@ -1,4 +1,5 @@
 ---
+import { referenceUrl } from "../../lib/researchLinks";
 import Base from "../../layouts/Base.astro";
 import { detectLocale, t } from "../../lib/i18n";
 import { u } from "../../lib/url";
@@ -53,7 +54,7 @@ const years = [...new Set(filtered.map((p) => p.year))].filter(Boolean).sort((a,
       return (
         <div class="entry" data-topic={p.topic} data-role={p.role} data-year={p.year} data-text={(p.title + " " + p.authors + " " + p.journal + " " + p.doi).toLowerCase()}>
           <div class="title">
-            <a href={p.sourceUrl} target="_blank" rel="noopener">{p.title}</a>
+            <a href={referenceUrl(p)} target="_blank" rel="noopener">{p.title}</a>
             {p.role === "first" && <span class="badge first">第一作者</span>}
             {p.role === "corresponding" && <span class="badge corresponding">通讯作者</span>}
             {reviewBadge && <span class="badge" style="background: #f2e6d2; color: #7a5a2c;">综述</span>}
