@@ -8,9 +8,9 @@ const locale = detectLocale(Astro.url.pathname);
 const isZh = locale === "zh";
 
 const stats = [
-  { n: "15+", l: isZh ? "年能源科学" : "yrs energy science" },
-  { n: "97", l: isZh ? "篇论文" : "papers" },
-  { n: "28", l: isZh ? "项专利" : "patents" },
+  { n: "14+", l: isZh ? "年阿贡研究经历" : "years at Argonne" },
+  { n: "98", l: isZh ? "篇论文" : "papers" },
+  { n: "28", l: isZh ? "项专利及申请" : "patents & applications" },
   { n: "39", l: "h-index" },
   { n: "4,700+", l: isZh ? "总被引" : "citations" },
 ];
@@ -20,15 +20,15 @@ const career = isZh
       ["数据科学工程师", "AAOS", "2026.02 – 至今"],
       ["高级数据科学家", "Mercury Insurance", "2024.11 – 2026.01"],
       ["数据科学家", "Cincinnati Insurance", "2023.08 – 2024.11"],
-      ["化学家 → 资深化学家", "Argonne National Laboratory", "2009 – 2023"],
-      ["博士后", "Argonne · Florida State University", "2006 – 2009"],
+      ["博士后 → 化学家", "Argonne National Laboratory", "2009 – 2023"],
+      ["博士后", "Florida State University", "2006 – 2009"],
     ]
   : [
       ["Data Science Engineer", "AAOS", "Feb 2026 – present"],
       ["Senior Data Scientist", "Mercury Insurance", "Nov 2024 – Jan 2026"],
       ["Data Scientist", "Cincinnati Insurance", "Aug 2023 – Nov 2024"],
-      ["Chemist → Senior Chemist", "Argonne National Laboratory", "2009 – 2023"],
-      ["Postdoctoral", "Argonne · Florida State University", "2006 – 2009"],
+      ["Postdoctoral Appointee → Chemist", "Argonne National Laboratory", "2009 – 2023"],
+      ["Postdoctoral", "Florida State University", "2006 – 2009"],
     ];
 
 const education = isZh

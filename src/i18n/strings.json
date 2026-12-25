@@ -177,8 +177,8 @@
     "zh": "AI/ML 工程师，曾任阿贡国家实验室科学家；当前构建 AI for Science 原型、科学智能体笔记、RAG 工作流和面向评估的系统。"
   },
   "home.lead": {
-    "en": "14+ years of DOE battery research at Argonne, 100+ publications, 23 granted U.S. patents, 4,700+ citations, and recent applied AI engineering work around RAG, agent workflows, retrieval checks, trace review, evaluation, and deployment-readiness practices.",
-    "zh": "在阿贡拥有 14+ 年 DOE 电池研究经验，100+ 论文、23 项授权美国专利、4,700+ 引用；近期应用 AI 工程工作围绕 RAG、智能体工作流、检索检查、trace review、评估和部署准备实践。"
+    "en": "More than 14 years of energy storage research at Argonne, 98 journal articles listed, 25 issued U.S. patents and experience building data pipelines and AI agents.",
+    "zh": "在阿贡从事储能研究超过 14 年，目录收录 98 篇期刊论文和 25 项美国授权专利，另有数据管道和智能体开发经历。"
   },
   "home.cta.publications": {
     "en": "Publications →",
@@ -313,8 +313,8 @@
     "zh": "论文"
   },
   "page.publications.lead": {
-    "en": "97 peer-reviewed journal articles + 2 book chapters (99 publications total). Filter by topic, search by title or journal.",
-    "zh": "共 97 篇 SCI 期刊论文 + 2 章著作章节（共 99 项）。按主题筛选，按标题或期刊检索。"
+    "en": "Search by title, author, DOI or journal. The directory includes 96 articles with DOIs and two early papers documented by the Chinese Academy of Sciences. Book chapters and preprints appear below.",
+    "zh": "可按标题、作者、DOI 或期刊检索。96 篇有 DOI，另有两篇早期论文可查中科院课题组目录。书章和预印本在下方单列。"
   },
   "page.publications.search": {
     "en": "Search title, authors, journal…",
@@ -373,8 +373,8 @@
     "zh": "美国专利"
   },
   "page.patents.lead": {
-    "en": "25 issued US patents covering flow battery chemistries, redox shuttles, Li-ion electrolytes, and silicon-anode binders; plus 3 pending applications in membrane / Li recovery and HFE solvent directions. 28 total in patent portfolio.",
-    "zh": "已授权 25 项美国专利，覆盖液流电池化学、氧化还原穿梭剂、锂离子电解液、硅负极粘合剂等方向；另有 3 项膜材料 / 锂回收 / 氟醚溶剂方向的待审申请。专利组合合计 28 项。"
+    "en": "The archive separates 25 issued U.S. patents from three published applications. Each entry links to its patent record.",
+    "zh": "25 项美国授权专利和 3 件已公开的申请分开列示。点击编号可查看专利原文。"
   },
   "page.patents.issued": {
     "en": "Issued patents",
@@ -429,12 +429,12 @@
     "zh": "学术报告"
   },
   "page.talks.lead": {
-    "en": "Invited keynotes and conference talks across the major battery-research venues — MRS, ECS, IBS, ICESI — plus 38 conference abstracts (primarily ECS Meeting Abstracts and APS Bulletin).",
-    "zh": "在 MRS、ECS、IBS、ICESI 等主要电池研究会议的特邀与会议报告，另有 38 篇会议摘要（主要来自 ECS Meeting Abstracts 与 APS Bulletin）。"
+    "en": "The first section lists selected talks. The second records authorship of conference abstracts. A talk and its abstract may represent the same meeting.",
+    "zh": "上方是精选报告，下方是署名会议摘要。同一场报告可能有对应摘要，两者分开列示。"
   },
   "page.talks.invited": {
-    "en": "Invited & featured talks",
-    "zh": "特邀报告"
+    "en": "Selected presentations",
+    "zh": "精选学术报告"
   },
   "page.talks.abstracts": {
     "en": "Conference abstracts",
@@ -486,8 +486,8 @@
   },
   "home": {
     "lead": {
-      "en": "R&D 100 Award (2014) for redox-shuttle technology. 99 peer-reviewed publications (97 SCI articles + 2 book chapters), 28 patents & applications (25 issued), 4,700+ citations. Led cross-institution Sprints at JCESR (DOE BES Energy Frontier Research Center) for redoxmer molecular design and silicon-anode binders.",
-      "zh": "2014 年 R&D 100 大奖获得者（氧化还原穿梭剂技术）。已发表 99 项同行评议论著（97 篇 SCI 期刊论文 + 2 章著作章节），28 项美国专利及申请（25 项已授权 + 3 项申请），4,700+ 引用。曾在 JCESR（DOE BES 能源前沿研究中心）领导跨机构 Sprint，主攻 redoxmer 分子设计与硅负极粘合剂。"
+      "en": "2014 R&D 100 Award for redox shuttle technology. The archive includes 98 journal articles, two book chapters and 25 issued U.S. patents.",
+      "zh": "氧化还原穿梭剂技术获 2014 年 R&D 100 奖。目录收录 98 篇期刊论文、2 篇书章和 25 项美国授权专利。"
     }
   },
   "page": {
@@ -497,14 +497,14 @@
         "zh": "已授权 25 项 + 申请 3 项（合计 28 项）"
       },
       "lead": {
-        "en": "25 issued US patents covering flow battery chemistries, redox shuttles, Li-ion electrolytes, and silicon-anode binders; plus 3 pending applications in membrane / Li recovery and HFE solvent directions. 28 total in patent portfolio.",
-        "zh": "已授权 25 项美国专利，覆盖液流电池化学、氧化还原穿梭剂、锂离子电解液、硅负极粘合剂等方向；另有 3 项膜材料 / 锂回收 / 氟醚溶剂方向的待审申请。专利组合合计 28 项。"
+        "en": "The archive separates 25 issued U.S. patents from three published applications. Each entry links to its patent record.",
+        "zh": "25 项美国授权专利和 3 件已公开的申请分开列示。点击编号可查看专利原文。"
       }
     },
     "publications": {
       "eyebrow": {
-        "en": "99 publications (97 SCI + 2 book chapters)",
-        "zh": "99 项发表（97 篇 SCI + 2 章著作）"
+        "en": "98 journal articles and 2 book chapters",
+        "zh": "98 篇期刊论文和 2 篇书章"
       }
     }
   }

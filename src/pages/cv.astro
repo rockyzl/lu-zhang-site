@@ -11,8 +11,6 @@ import menteesData from "../data/mentees.json";
 import LanguageAlternates from "../components/LanguageAlternates.astro";
 import { u } from "../lib/url";
 
-// Total conference presentations = invited talks + conference abstracts
-const totalTalks = invitedData.talks.length + conferences.length;
 // Mentees (graduate students + postdocs at ANL 2013–2023)
 const studentList = menteesData.students;
 const postdocList = menteesData.postdocs;
@@ -22,14 +20,9 @@ import { detectLocale, t } from "../lib/i18n";
 
 // Sort + filter — only journal articles count as "papers"
 const verifiedPubs = publications.filter((p) => p.verified && p.kind === "journal");
-const top10 = [...verifiedPubs].sort((a, b) => b.citations - a.citations).slice(0, 10);
-const firstAuthor = verifiedPubs.filter((p) => p.role === "first").length;
-const corresp = verifiedPubs.filter((p) => p.role === "corresponding").length;
-const SCI_COUNT = 97;
+const top10 = [...verifiedPubs].sort((a, b) => (b.citations || 0) - (a.citations || 0)).slice(0, 10);
+const SCI_COUNT = 98;
 const BOOK_CHAPTER_COUNT = 2;
-const PUBLICATION_TOTAL = SCI_COUNT + BOOK_CHAPTER_COUNT;
-const TALKS_TOTAL = 51;
-const FIRST_OR_CORRESP = 59;
 
 const issued = [
   ...patents,
@@ -150,6 +143,8 @@ const today = new Date().toISOString().slice(0, 10);
         /* Drop container padding in print — the @page margin handles whitespace now. */
         .cv { padding: 0; }
         h2 { break-after: avoid; }
+        h2.fresh { break-before: page; }
+        .pubitem a { color: #0d6559; text-decoration: none; }
         .entry, .pubitem { break-inside: avoid; }
         /* Prevent orphan/widow lines at page edges */
         p, li { orphans: 2; widows: 2; }
@@ -183,13 +178,12 @@ const today = new Date().toISOString().slice(0, 10);
       </p>
 
       <div class="metrics">
-        <span><b>{SCI_COUNT}</b> peer-reviewed papers</span>
-        <span><b>{PUBLICATION_TOTAL}</b> publications incl. book chapters</span>
-        <span><b>28</b> US patents &amp; applications</span>
-        <span><b>{TALKS_TOTAL}</b> conference talks</span>
-        <span><b>4,700+</b> citations</span>
-        <span>h-index <b>39</b></span>
-        <span><b>{FIRST_OR_CORRESP}</b> first / corresp.</span>
+        <span><b>{SCI_COUNT}</b> journal articles listed</span>
+        <span><b>2</b> book chapters</span>
+        <span><b>25</b> issued US patents</span><span><b>3</b> published applications</span>
+        <span><b>37</b> conference abstracts</span>
+        <span><b>4,700+</b> citations (July 2026)</span>
+        <span>h-index <b>39</b> (July 2026)</span>
       </div>
 
       <h2>Education</h2>
@@ -215,11 +209,11 @@ const today = new Date().toISOString().slice(0, 10);
         <div class="body">Loss prediction and analytics platforms.</div>
       </div>
       <div class="entry">
-        <div class="row"><div class="title">Chemist → Senior Chemist — <b>Argonne National Laboratory</b></div><div class="meta">Jan 2009 – Aug 2023</div></div>
+        <div class="row"><div class="title">Postdoctoral Appointee → Chemist — <b>Argonne National Laboratory</b></div><div class="meta">Jan 2009 – Aug 2023</div></div>
         <div class="body">Total tenure 14 years 7 months. JCESR Theme Lead, Sprint team leader, Y3 milestone lead. R&amp;D 100 Award (2014).</div>
       </div>
       <div class="entry">
-        <div class="row"><div class="title">Postdoctoral Researcher — <b>Florida State University</b></div><div class="meta">2006 – 2008</div></div>
+        <div class="row"><div class="title">Postdoctoral Researcher — <b>Florida State University</b></div><div class="meta">Aug 2006 – Jan 2009</div></div>
         <div class="body">Department of Chemistry and Biochemistry. PI: Prof. Lei Zhu.</div>
       </div>
 
@@ -243,14 +237,14 @@ const today = new Date().toISOString().slice(0, 10);
         <li>Featured in <i>Argonne Today</i>, <i>JCESR Research Highlights</i>, <i>EurekAlert</i>, <i>Tech Xplore</i>, <i>PV Magazine</i>, <i>ScienceDaily</i>.</li>
       </ul>
 
-      <h2>Selected Publications (top 10 by citations)</h2>
+      <h2>Selected Publications</h2>
       <p style="font-size: 9.5pt; color: var(--c-muted); margin: 0.2em 0 0.5em;">
-        Full list of {SCI_COUNT} peer-reviewed papers + {BOOK_CHAPTER_COUNT} book chapters at <a href="https://sciencesloop.com/publications/">sciencesloop.com/publications</a>.
+        Directory of {SCI_COUNT} journal articles + {BOOK_CHAPTER_COUNT} book chapters at <a href="https://sciencesloop.com/publications/">sciencesloop.com/publications</a>.
       </p>
       {top10.map((p) => (
         <div class="pubitem">
-          <span class="ptitle">{p.title}</span>
-          <span class="pmeta"> — {p.journal}, {p.year}; {p.citations} citations.</span>
+          <span class="ptitle"><a href={p.sourceUrl}>{p.title}</a></span>
+          <span class="pmeta"> — {p.journal}, {p.year}.</span>
           {p.role === "first" && <span style="color:#0a5849; font-weight:500;"> [first author]</span>}
           {p.role === "corresponding" && <span style="color:#7a5a2c; font-weight:500;"> [corresponding]</span>}
         </div>
@@ -264,7 +258,7 @@ const today = new Date().toISOString().slice(0, 10);
         </div>
       ))}
 
-      <h2>US Patents (selected — {issued.length} issued of 28 total)</h2>
+      <h2 class="fresh">Selected US Patents and Applications</h2>
       {top10Patents.map((p) => (
         <div class="pubitem">
           <span class="ptitle">{p.patent_no}</span>
@@ -272,6 +266,9 @@ const today = new Date().toISOString().slice(0, 10);
         </div>
       ))}
 
+      {patentsExtra.published_applications.map((a) => (
+        <div class="pubitem"><a href={a.link}>{a.app_no}</a> · {a.title_en} · published {a.publication_date}</div>
+      ))}
       <h2>Funded Research Projects (selected)</h2>
       {allProjects.slice(0, 6).map((p) => (
         <div class="entry">
@@ -280,7 +277,7 @@ const today = new Date().toISOString().slice(0, 10);
         </div>
       ))}
 
-      <h2>Invited Talks (top 8)</h2>
+      <h2 class="fresh">Selected Talks</h2>
       {invitedData.talks.slice(0, 8).map((talk) => (
         <div class="pubitem">
           <span class="ptitle">{talk.title}</span>
@@ -292,7 +289,7 @@ const today = new Date().toISOString().slice(0, 10);
       <ul>
         <li><b>Co-author, DOE Flow Batteries Technology Strategy Assessment</b> (2023) — long-duration storage roadmap.</li>
         <li>Storage Innovations 2030 contributor (DOE framework, 2022).</li>
-        <li>JCESR Theme / Sprint team leadership (3 universities + 2 national labs, 2015 – 2017).</li>
+        <li>JCESR research theme and team leadership across universities and national laboratories (2015 – 2017).</li>
         <li>JCESR 2.0 self-reporting redoxmer Y3 milestone leader (2020).</li>
         <li><b>DOE SBIR Reviewer</b> (2013 – 2022, 10 years).</li>
         <li><b>NSF Review Panel for Energy Systems</b> (2019).</li>

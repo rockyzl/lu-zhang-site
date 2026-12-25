@@ -17,7 +17,7 @@ const issued = [
     title_en: p.title_en,
     title_cn: p.title_cn,
     inventors: p.inventors,
-    note: p.note,
+    note: p.note, url: p.url,
   })),
 ];
 
@@ -27,12 +27,12 @@ const byTopic = issued.reduce((acc, p) => {
 }, {});
 
 const ISSUED = issued.length;
-const APPS = extra.published_applications.length + extra.internal_applications.length;
+const APPS = extra.published_applications.length;
 const TOTAL = ISSUED + APPS;
 ---
 <Base title={(locale === "zh" ? "专利 — " : "Patents — ") + "Lu Zhang"} description={locale === "zh" ? "张鲁的电池化学与储能技术专利，包含已授权专利与申请记录。" : "Patents by Lu Zhang in batteries, electrochemical energy storage, redox-active molecules and materials engineering."}>
   <div class="container" style="padding-top: 3rem;">
-    <span class="eyebrow">{TOTAL} total · {ISSUED} issued · {APPS} pending</span>
+    <span class="eyebrow">{TOTAL} total · {ISSUED} issued · {APPS} published applications</span>
     <h1>{t("page.patents.title", locale)}</h1>
     <p class="lead">{t("page.patents.lead", locale)}</p>
 
@@ -43,7 +43,7 @@ const TOTAL = ISSUED + APPS;
         {items.sort((a, b) => b.year - a.year).map((p) => (
           <div class="entry">
             <div class="title">
-              <a href={`https://patents.google.com/patent/${p.patent_no.replace(/\s|,/g, "")}`}>{p.patent_no}</a>
+              <a href={p.url}>{p.patent_no}</a>
               <span style="color: var(--c-muted); font-weight: 400;"> ({p.year})</span>
               {p.note && <span class="badge" style="background: #dcefe8; color: #0a5849;">continuation</span>}
             </div>
@@ -60,26 +60,11 @@ const TOTAL = ISSUED + APPS;
         <div class="title">
           <a href={a.link}>{a.app_no}</a>
           <span style="color: var(--c-muted); font-weight: 400;"> ({a.year})</span>
-          <span class="badge" style={`background: ${a.status === 'Pending' ? '#ddeede' : '#f0eee5'}; color: ${a.status === 'Pending' ? '#215d3a' : '#6a736a'};`}>{a.status.toLowerCase()}</span>
+          <span class="badge">{a.publication_date}</span>
         </div>
         <div class="meta">{a.title_en}</div>
         <div class="meta" style="font-style: italic;">Inventors: {a.inventors}</div>
         <div class="meta">Filing no.: {a.filing_no} · Topic: {a.topic}</div>
-      </div>
-    ))}
-
-    <h2 style="margin-top: 3rem;">{t("page.patents.draft", locale)} ({extra.internal_applications.length})</h2>
-    {extra.internal_applications.map((a) => (
-      <div class="entry">
-        <div class="title">
-          {a.name}
-          <span style="color: var(--c-muted); font-weight: 400;"> ({a.year})</span>
-          <span class="badge" style="background: #f0eee5; color: #6a736a;">non-provisional</span>
-        </div>
-        <div class="meta">{a.title_en}</div>
-        <div class="meta">Provisional: {a.provisional_no}. {a.status}.</div>
-        <div class="meta" style="font-style: italic;">Inventors: {a.inventors}</div>
-        <div class="meta">{a.note}</div>
       </div>
     ))}
 

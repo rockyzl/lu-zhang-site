@@ -3,228 +3,259 @@
     "year": 2024,
     "title": "Repurposing Plastics into Membranes for Redox Flow Batteries",
     "venue": "ECS Meeting Abstracts",
-    "citations": 0
+    "url": "https://doi.org/10.1149/ma2024-0218mtgabs",
+    "authors": "Andrea Diaz, Zhongbo Zhang, Lu Zhang, Shrayesh N. Patel"
   },
   {
     "year": 2023,
     "title": "Multifaceted Effects of Ring Fusion in Charged Dialkoxyarene Redoxmers",
     "venue": "ECS Meeting Abstracts",
-    "citations": 0
+    "url": "https://doi.org/10.1149/ma2023-0172846mtgabs",
+    "authors": "Zhiguang Li, Heonjae Jeong, Xiaoting Fang, Yuyue Zhao, Jingjing Zhang, Ilya A. Shkrob, Xiaoliang Wei, Lei Cheng, Lu Zhang"
   },
   {
     "year": 2021,
     "title": "Natural Product Based Small Molecule Redoxmer for Redox Flow Batteries",
     "venue": "ECS Meeting Abstracts",
-    "citations": 0
+    "url": "https://doi.org/10.1149/ma2021-02185mtgabs",
+    "authors": "Sambasiva R. Bheemireddy, Zhiguang Li, Yuyue Zhao, Zhengcheng Zhang, Lu Zhang"
   },
   {
     "year": 2021,
     "title": "Self-Reporting Redoxmers: State of Health Metrics for Redox Flow Batteries",
     "venue": "ECS Meeting Abstracts",
-    "citations": 0
+    "url": "https://doi.org/10.1149/ma2021-01133mtgabs",
+    "authors": "Lily A. Robertson, Ilya A. Shkrob, Garvit Agarwal, Zhou Yu, Yuyue Zhao, Rajeev S. Assary, Lei Cheng, Jeffrey S. Moore, Lu Zhang"
   },
   {
     "year": 2021,
     "title": "Stable and Highly Soluble Anolyte for Non-Aqueous Redox Flow Batteries",
     "venue": "ECS Meeting Abstracts",
-    "citations": 0
-  },
-  {
-    "year": 2021,
-    "title": "Dynamic diversity of soft medium-range homo-radical self-assembly and rigid metal-organic network in non-aqueous redox flow batteries",
-    "venue": "Bulletin of the American Physical Society",
-    "citations": 0
-  },
-  {
-    "year": 2020,
-    "title": "Enabling Natural Graphite in High-Voltage Aqueous Graphite // Zn Metal Dual-Ion Batteries",
-    "venue": "ECS Meeting Abstracts",
-    "citations": 5
+    "url": "https://doi.org/10.1149/ma2021-013227mtgabs",
+    "authors": "Sambasiva R. Bheemireddy, Yuyue Zhao, Zhiguang Li, Lu Zhang"
   },
   {
     "year": 2020,
     "title": "Modeling and Understanding Variations in Redoxmer Cyclability",
     "venue": "ECS Meeting Abstracts",
-    "citations": 0
+    "url": "https://doi.org/10.1149/ma2020-022221mtgabs",
+    "authors": "Benjamin Silcox, Jingjing Zhang, Lu Zhang, Levi Thompson"
+  },
+  {
+    "year": 2020,
+    "title": "Unexpected electrochemical behaviors of 2,1,3-benzothiadiazole in various electrolytes: Solvation study to probe the interaction between redoxmer and cations",
+    "venue": "ACS SciMeetings",
+    "url": "https://doi.org/10.1021/scimeetings.0c01875",
+    "authors": "Yuyue Zhao, Zhou Yu, Lily A. Robertson, Lei Cheng, Lu Zhang"
+  },
+  {
+    "year": 2019,
+    "title": "(Invited) Understanding Benzothiadiazole Based Anolyte Materials for Nonaqueous Redox Flow Cells",
+    "venue": "ECS Meeting Abstracts",
+    "url": "https://doi.org/10.1149/ma2019-01/3/445",
+    "authors": "Lu Zhang, Jingjing Zhang, Xiaoliang Wei, Fikile R. Brushett, Ilya A Shkrob"
   },
   {
     "year": 2019,
     "title": "Tuning PAA-Based Binders Towards Optimized Performance for Silicon Anode in Lithium-Ion Batteries",
     "venue": "ECS Meeting Abstracts",
-    "citations": 0
-  },
-  {
-    "year": 2019,
-    "title": "(Invited) Understanding Benzothiadiazole Based Anolyte Materials for Nonaqueous Redox Flow Cells",
-    "venue": "ECS Meeting Abstracts",
-    "citations": 0
-  },
-  {
-    "year": 2018,
-    "title": "Thiadiazoles As Anolytes for Nonaqueous Redox Flow Cells",
-    "venue": "ECS Meeting Abstracts",
-    "citations": 0
-  },
-  {
-    "year": 2018,
-    "title": "Lithiation Effect of the Poly(Acrylic Acid) Binders on the Silicon Anode of Lithium-Ion Batteries",
-    "venue": "ECS Meeting Abstracts",
-    "citations": 2
+    "url": "https://doi.org/10.1149/ma2019-02/5/222",
+    "authors": "Zhangxing Shi, Sisi Jiang, Jan Ilavsky, Tao Li, Lu Zhang"
   },
   {
     "year": 2018,
     "title": "2,1,3-Benzothiadiazole Derivatives As Anolyte Materials for Non-Aqueous Redox Flow Batteries",
     "venue": "ECS Meeting Abstracts",
-    "citations": 1
+    "url": "https://doi.org/10.1149/ma2018-01/2/230",
+    "authors": "Jingjing Zhang, Jinhua Huang, Wentao Duan, Jeffrey A Kowalski, Bin Hu, Ilya A Shkrob, Rajeev Assary, Fikile R. Brushett, Xiaoliang Wei, Lu Zhang"
   },
   {
     "year": 2018,
-    "title": "Surface Chemical Modification of Si Nanoparticles for Application in Si-Based Anode",
+    "title": "Lithiation Effect of the Poly(Acrylic Acid) Binders on the Silicon Anode of Lithium-Ion Batteries",
     "venue": "ECS Meeting Abstracts",
-    "citations": 0
+    "url": "https://doi.org/10.1149/ma2018-01/3/461",
+    "authors": "Bin Hu, Sisi Jiang, Jingjing Zhang, Zhengcheng Zhang, Lu Zhang"
   },
   {
     "year": 2018,
     "title": "New Avenues into Fluorinated Organic Electrolytes for Li-S Cells",
     "venue": "ECS Meeting Abstracts",
-    "citations": 0
+    "url": "https://doi.org/10.1149/ma2018-01/3/278",
+    "authors": "Quinton James Meisner, Tobias Glossmann, Andreas Hintennach, Lei Zhu, Lu Zhang, Zhengcheng Zhang"
   },
   {
-    "year": 2017,
-    "title": "The point explosion with radiation transport",
-    "venue": "Bulletin of the American Physical Society",
-    "citations": 0
+    "year": 2018,
+    "title": "Surface Chemical Modification of Si Nanoparticles for Application in Si-Based Anode",
+    "venue": "ECS Meeting Abstracts",
+    "url": "https://doi.org/10.1149/ma2018-01/3/472",
+    "authors": "Sisi Jiang, Bin Hu, Adam Tornheim, Lu Zhang, Bin Zhao, Zhengcheng Zhang"
+  },
+  {
+    "year": 2018,
+    "title": "Thiadiazoles As Anolytes for Nonaqueous Redox Flow Cells",
+    "venue": "ECS Meeting Abstracts",
+    "url": "https://doi.org/10.1149/ma2018-02/5/377",
+    "authors": "Jinhua Huang, Wentao Duan, Jingjing Zhang, Ilya A Shkrob, Rajeev Assary, Xiaoliang Wei, Lu Zhang"
   },
   {
     "year": 2017,
     "title": "A Tetrasubstituted Hydroquinone Ether Catholyte for Non-Aqueous Redox Flow Batteries: Bicyclic Substitution Enabling High Stability",
     "venue": "ECS Meeting Abstracts",
-    "citations": 0
-  },
-  {
-    "year": 2017,
-    "title": "Functionalized Polysiloxane Binders Towards the Better Performance of the Silicon Anode of Lithium-Ion Batteries",
-    "venue": "ECS Meeting Abstracts",
-    "citations": 0
+    "url": "https://doi.org/10.1149/ma2017-02/5/558",
+    "authors": "Jingjing Zhang, Zheng Yang, Ilya A Shkrob, Rajeev Assary, Siu on Tung, Benjamin Silcox, Wentao Duan, Bin Hu, Levi T Thompson, Xiaoliang Wei, Chen Liao, Zhengcheng Zhang, Lu Zhang"
   },
   {
     "year": 2017,
     "title": "Development and Mechanism Investigation of Novel Fluorinated Ethers As Secondary Solvent in Electrolyte for Lithium-Sulfur Batteries",
     "venue": "ECS Meeting Abstracts",
-    "citations": 0
+    "url": "https://doi.org/10.1149/ma2017-01/3/249",
+    "authors": "Shuo Zhang, Chang Wook Lee, Jyotsana Lal, Bin Hu, Jingjing Zhang, Lu Zhang, Ka-Cheong Lau, Chen Liao, Zhengcheng Zhang"
   },
   {
     "year": 2017,
-    "title": "Molecular Weight Effect of Poly(Acrylic Acid) on the Silicon Anode of Lithium-Ion Batteries",
+    "title": "Functionalized Polysiloxane Binders Towards the Better Performance of the Silicon Anode of Lithium-Ion Batteries",
     "venue": "ECS Meeting Abstracts",
-    "citations": 0
-  },
-  {
-    "year": 2017,
-    "title": "Stable Organic Redox Flow Batteries in Nonaqueous Electrolytes",
-    "venue": "ECS Meeting Abstracts",
-    "citations": 0
+    "url": "https://doi.org/10.1149/ma2017-02/4/405",
+    "authors": "Bin Hu, Jingjing Zhang, Shuo Zhang, Zhengcheng Zhang, Lu Zhang"
   },
   {
     "year": 2017,
     "title": "Highly Stable Hydroquinone Ether-Based Catholyte for Non-Aqueous Redox Flow Batteries",
     "venue": "ECS Meeting Abstracts",
-    "citations": 0
+    "url": "https://doi.org/10.1149/ma2017-01/2/163",
+    "authors": "Jingjing Zhang, Ilya A Shkrob, Siu on Tung, Wentao Duan, Bin Hu, Levi T Thompson, Xiaoliang Wei, Zhengcheng Zhang, Lu Zhang"
+  },
+  {
+    "year": 2017,
+    "title": "Molecular Weight Effect of Poly(Acrylic Acid) on the Silicon Anode of Lithium-Ion Batteries",
+    "venue": "ECS Meeting Abstracts",
+    "url": "https://doi.org/10.1149/ma2017-01/5/378",
+    "authors": "Bin Hu, Jingjing Zhang, Shuo Zhang, Zhengcheng Zhang, Lu Zhang"
+  },
+  {
+    "year": 2017,
+    "title": "Stable Organic Redox Flow Batteries in Nonaqueous Electrolytes",
+    "venue": "ECS Meeting Abstracts",
+    "url": "https://doi.org/10.1149/ma2017-01/2/197",
+    "authors": "Xiaoliang Wei, Lu Zhang, Wentao Duan, Dehong Hu, Zheng Yang, Murugesan Vijayakumar, Jun Liu, Wei Wang, Vincent Sprenkle, Karl T Mueller"
   },
   {
     "year": 2016,
     "title": "A New Series of Anolyte Molecules for Non-Aqueous Redox Flow Batteries",
     "venue": "ECS Meeting Abstracts",
-    "citations": 0
+    "url": "https://doi.org/10.1149/ma2016-01/3/374",
+    "authors": "Wentao Duan, Jinhua Huang, Fikile R. Brushett, Wei Wang, Jeffery S. Moore, Jun Liu, Xiaoliang Wei, Lu Zhang"
+  },
+  {
+    "year": 2016,
+    "title": "Building Stable Radical Cations for Non-Aqueous Redox Flow Batteries",
+    "venue": "ECS Meeting Abstracts",
+    "url": "https://doi.org/10.1149/ma2016-02/5/639",
+    "authors": "Lu Zhang, Ilya A Shkrob, Wes Brogden, Wentao Duan, Xiaoliang Wei, Rajeev Assary, Lei Cheng, Larry Curtiss, Fikile R. Brushett, Levi T Thompson"
   },
   {
     "year": 2016,
     "title": "High-Performance Organic Redox Flow Batteries in Aqueous and Nonaqueous Electrolytes",
     "venue": "ECS Meeting Abstracts",
-    "citations": 0
+    "url": "https://doi.org/10.1149/ma2016-01/3/376",
+    "authors": "Xiaoliang Wei, Wu Xu, Wentao Duan, Tianbiao Liu, Jinhua Huang, Rama Sesha Vemuri, Lelia Cosimbescu, Vijayakumar Murugesan, Fikile R. Brushett, Jeffery S. Moore, Jun Liu, Lu Zhang, Wei Wang, Vincent Sprenkle"
   },
   {
-    "year": 2015,
-    "title": "Development of Anolyte Materials for All-Organic Redox Flow Batteries",
+    "year": 2016,
+    "title": "Targeted Molecular Engineering of Dimethoxybenzenes for Non-Aqueous Redox Flow Batteries",
     "venue": "ECS Meeting Abstracts",
-    "citations": 0
+    "url": "https://doi.org/10.1149/ma2016-01/32/1608",
+    "authors": "Jeffrey Kowalski, Jinhua Huang, Liang Su, Lu Zhang, Fikile R. Brushett"
   },
   {
     "year": 2015,
     "title": "Catholyte Development for Non-Aqueous Redox Flow Batteries",
     "venue": "ECS Meeting Abstracts",
-    "citations": 0
+    "url": "https://doi.org/10.1149/ma2015-02/3/247",
+    "authors": "Lu Zhang, Jinhua Huang, Ilya A Shkrob, Fikile R. Brushett, Xiaoliang Wei, Anthony K. Burrell, Lei Cheng, Larry Curtiss, Wentao Duan"
   },
   {
     "year": 2015,
-    "title": "High-Performance Non-Aqueous All-Organic Redox Flow Batteries",
+    "title": "Development of Anolyte Materials for All-Organic Redox Flow Batteries",
     "venue": "ECS Meeting Abstracts",
-    "citations": 0
-  },
-  {
-    "year": 2015,
-    "title": "Liquid Catholyte Molecules for Non-Aqueous Redox Flow Batteries",
-    "venue": "ECS Meeting Abstracts",
-    "citations": 5
+    "url": "https://doi.org/10.1149/ma2015-02/3/246",
+    "authors": "Jinhua Huang, Wentao Duan, Jeffrey Kowalski, Ilya A Shkrob, Fikile R. Brushett, Xiaoliang Wei, Lu Zhang"
   },
   {
     "year": 2015,
     "title": "Development of High Capacity Catholyte Material for Non-Aqueous Redox Flow Batteries",
     "venue": "ECS Meeting Abstracts",
-    "citations": 0
+    "url": "https://doi.org/10.1149/ma2015-01/3/689",
+    "authors": "Jinhua Huang, Liang Su, Magali Ferrandon, Fikile Brushett, Anthony K. Burrell, Lu Zhang"
   },
   {
-    "year": 2014,
-    "title": "Redox Active Molecules for Non-Aquoes Flow Battery",
+    "year": 2015,
+    "title": "High-Performance Non-Aqueous All-Organic Redox Flow Batteries",
     "venue": "ECS Meeting Abstracts",
-    "citations": 0
+    "url": "https://doi.org/10.1149/ma2015-02/3/242",
+    "authors": "Xiaoliang Wei, Jinhua Huang, Lu Zhang, Wu Xu, Lelia Cosimbescu, Murugesan Vijayakumar, Tianbiao Liu, Jun Liu, Wei Wang, Vincent Sprenkle"
+  },
+  {
+    "year": 2015,
+    "title": "Liquid Catholyte Molecules for Non-Aqueous Redox Flow Batteries",
+    "venue": "ECS Meeting Abstracts",
+    "url": "https://doi.org/10.1149/ma2015-01/2/422",
+    "authors": "Lu Zhang, Jinhua Huang, Lei Cheng, Rajeev Assary, Peiqi Wang, Zheng Xue, Anthony K. Burrell, Larry Curtiss"
   },
   {
     "year": 2014,
     "title": "Organic Redox Active Molecular Engineer for NRF",
     "venue": "ECS Meeting Abstracts",
-    "citations": 0
+    "url": "https://doi.org/10.1149/ma2014-01/4/394",
+    "authors": "Lu Zhang, Jinhua Huang, John T Vaughey, Anthony K. Burrell"
   },
   {
     "year": 2014,
     "title": "Organic Redox Active Molecular Engineer for Non-Aqueous Redox Flow Battery",
     "venue": "ECS Meeting Abstracts",
-    "citations": 0
+    "url": "https://doi.org/10.1149/ma2014-03/2/7",
+    "authors": "Lu Zhang, Jinhua Huang, John T Vaughey, Anthony K. Burrell"
   },
   {
-    "year": 2013,
-    "title": "Thermal and Overcharge Abuse Analysis of a Redox Shuttle for Overcharge Protection of LiFePO<sub>4</sub>",
+    "year": 2014,
+    "title": "Redox Active Molecules for Non-Aquoes Flow Battery",
     "venue": "ECS Meeting Abstracts",
-    "citations": 2
+    "url": "https://doi.org/10.1149/ma2014-02/2/102",
+    "authors": "Lu Zhang, Jinhua Huang, Anthony K. Burrell"
   },
   {
     "year": 2013,
     "title": "Redox Active Molecular Engineer for Energy Storage",
     "venue": "ECS Meeting Abstracts",
-    "citations": 0
+    "url": "https://doi.org/10.1149/ma2013-02/6/511",
+    "authors": "Lu Zhang, John T Vaughey, Anthony K. Burrell"
+  },
+  {
+    "year": 2013,
+    "title": "Thermal and Overcharge Abuse Analysis of a Redox Shuttle for Overcharge Protection of LiFePO4",
+    "venue": "ECS Meeting Abstracts",
+    "url": "https://doi.org/10.1149/ma2013-02/7/542",
+    "authors": "Joshua Lamb, Christopher J. Orendorff, Khalil Amine, Gregory Krumdick, Zhengcheng Zhang, Lu Zhang, Antoni S. Gozdz"
   },
   {
     "year": 2012,
     "title": "Redox Shuttles for Overcharge Protection of Lithium-Ion Battery",
     "venue": "ECS Meeting Abstracts",
-    "citations": 0
+    "url": "https://doi.org/10.1149/ma2012-01/6/336",
+    "authors": "Lu Zhang, Zhengcheng Zhang, Nasim Azimi, Khalil Amine"
+  },
+  {
+    "year": 2012,
+    "title": "Tailored Redox Shuttle Additives for Overcharge Protection of Lithium-Ion Batteries",
+    "venue": "ECS Meeting Abstracts",
+    "url": "https://doi.org/10.1149/ma2012-02/12/1233",
+    "authors": "Zhangcheng Zhang, Lu Zhang, Wei Weng, Khalil Amine"
   },
   {
     "year": 2010,
     "title": "A Comparative Study of 3,5-di-tert-butyl-1,2-dimethoxybezene and 2,5-di-tert-butyl-1,4-dimethoxybenzene for Overcharge Protection of Lithium-Ion Batteries",
     "venue": "ECS Meeting Abstracts",
-    "citations": 0
-  },
-  {
-    "year": 2009,
-    "title": "AC Electrowetting of Polymer Aqueous Drops on Parallel Electrodes",
-    "venue": "Bulletin of the American Physical Society",
-    "citations": 0
-  },
-  {
-    "year": 2006,
-    "title": "Stretching DNA molecules via combined electrospraying and evaporation",
-    "venue": "Bulletin of the American Physical Society",
-    "citations": 0
+    "url": "https://doi.org/10.1149/ma2010-02/5/330",
+    "authors": "Lu Zhang, Zhengcheng Zhang, Khalil Amine"
   }
 ]

@@ -1,42 +1,28 @@
 {
-  "_doc": "Invited and featured talks. Curated from a private master ledger.",
   "talks": [
     {
       "year": 2024,
       "venue": "MRS Spring Meeting — ES05",
       "location": "Seattle, WA",
       "type": "Invited speaker",
-      "title": "Invited speaker (title not yet captured)"
-    },
-    {
-      "year": 2022,
-      "venue": "ECS 241st Meeting — Lithium Ion Batteries",
-      "location": "Vancouver, Canada",
-      "type": "Invited speaker",
-      "title": "Invited speaker (title not yet captured)"
+      "title": "Invited speaker · Symposium ES05",
+      "url": "https://www.mrs.org/meetings-events/annual-meetings/archive/meeting/symposium-sessions/call-for-papers/2024-mrs-spring-meeting/Symposium_ES05"
     },
     {
       "year": 2021,
       "venue": "International Battery Seminar — Battery Mgmt Systems",
       "location": "Online",
       "type": "Speaker + panel moderator",
-      "title": "A Data-Driven Approach to Probe the Stability of Dialkoxy Benzene Catholytes for Nonaqueous Redox Flow Batteries"
-    },
-    {
-      "year": 2020,
-      "venue": "MRS Fall Meeting (Virtual)",
-      "location": "Online (Nov 27 – Dec 4, 2020)",
-      "type": "Invited speaker",
-      "title": "Invited speaker (title TBD; recording on YouTube)",
-      "url": "https://www.youtube.com/watch?v=jySAMR6kloQ",
-      "video": "YouTube"
+      "title": "A Data Driven Approach to Probe the Stability of Dialkoxy Benzene Based Catholyte Molecules for Nonaqueous Redox Flow Batteries",
+      "url": "https://www.internationalbatteryseminar.com/21/battery-management-systems"
     },
     {
       "year": 2019,
       "venue": "ECS 235th Meeting — Large-Scale Energy Storage 10",
       "location": "Dallas, TX",
       "type": "Invited speaker",
-      "title": "Invited speaker (title not yet captured)"
+      "title": "Understanding Benzothiadiazole Based Anolyte Materials for Nonaqueous Redox Flow Cells",
+      "url": "https://doi.org/10.1149/ma2019-01/3/445"
     },
     {
       "year": 2018,
@@ -50,7 +36,8 @@
       "venue": "International Battery Seminar & Exhibit",
       "location": "Fort Lauderdale, FL",
       "type": "Featured / Invited",
-      "title": "Stable Annulated Dialkoxybenzenes as Catholyte Materials for Non-Aqueous Redox Flow Batteries"
+      "title": "Stable Annulated Dialkoxybenzenes as Catholyte Materials for Non-Aqueous Redox Flow Batteries",
+      "url": "https://www.internationalbatteryseminar.com/uploadedFiles/Content/Agenda/18/International-Battery-Seminar-Brochure-2018.pdf"
     },
     {
       "year": 2018,
@@ -64,7 +51,8 @@
       "venue": "International Battery Seminar & Exhibit",
       "location": "Fort Lauderdale, FL",
       "type": "Invited",
-      "title": "Redox Shuttle Additives towards Safer Lithium-Ion Batteries"
+      "title": "Redox Shuttle Additives towards Safer Lithium-Ion Batteries",
+      "url": "https://www.internationalbatteryseminar.com/battery-safety/17/"
     },
     {
       "year": 2016,
@@ -78,14 +66,16 @@
       "venue": "PRiME / ECS Meeting",
       "location": "Honolulu, HI",
       "type": "Conference presentation",
-      "title": "Building Stable Radical Cations for Non-Aqueous Redox Flow Batteries"
+      "title": "Building Stable Radical Cations for Non-Aqueous Redox Flow Batteries",
+      "url": "https://doi.org/10.1149/ma2016-02/5/639"
     },
     {
       "year": 2014,
       "venue": "ECEE International Conference",
       "location": "Shanghai, China",
       "type": "Invited",
-      "title": "Organic Redox Active Molecular Engineer for Non-Aqueous Redox Flow Battery"
+      "title": "Organic Redox Active Molecular Engineer for Non-Aqueous Redox Flow Battery",
+      "url": "https://doi.org/10.1149/ma2014-03/2/7"
     },
     {
       "year": 2014,
@@ -95,11 +85,27 @@
       "title": "Organic Molecules in Batteries"
     },
     {
+      "year": 2013,
+      "title": "Redox Active Molecular Engineer for Energy Storage",
+      "type": "Oral presentation",
+      "location": "CA",
+      "venue": "224th ECS Meeting, San Francisco",
+      "url": "https://doi.org/10.1149/ma2013-02/6/511"
+    },
+    {
       "year": 2012,
       "venue": "29th International Battery Seminar",
       "location": "Fort Lauderdale, FL",
       "type": "Invited",
       "title": "Recent Development of Redox Shuttles for Li-Ion Batteries at Argonne"
+    },
+    {
+      "year": 2012,
+      "title": "Redox Shuttles for Overcharge Protection of Lithium-Ion Battery",
+      "type": "Oral presentation",
+      "location": "WA",
+      "venue": "221st ECS Meeting, Seattle",
+      "url": "https://doi.org/10.1149/ma2012-01/6/336"
     }
   ]
 }

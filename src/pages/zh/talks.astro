@@ -8,18 +8,13 @@ const locale = detectLocale(Astro.url.pathname);
 const invited = invitedData.talks.sort((a, b) => b.year - a.year);
 const sortedConf = [...conferences].sort((a, b) => b.year - a.year);
 
-// Search-fallback URLs so every entry is clickable even without a stored URL.
-const talkUrl = (t) =>
-  t.url ?? `https://scholar.google.com/scholar?q=${encodeURIComponent(`${t.title} ${t.venue} Lu Zhang Argonne`)}`;
-const confUrl = (c) =>
-  c.url ?? `https://scholar.google.com/scholar?q=${encodeURIComponent(`${c.title} ${c.venue} Lu Zhang Argonne`)}`;
 ---
 <Base
   title={(locale === "zh" ? "报告 — " : "Talks — ") + "张鲁 Lu Zhang"}
   description="按年份查阅张鲁的受邀报告和会议摘要，了解锂离子电池、液流电池和储能材料研究的报告题目及会议出处。"
 >
   <div class="container" style="padding-top: 3rem;">
-    <span class="eyebrow">{invited.length} 场受邀报告 · {conferences.length} 篇会议摘要</span>
+    <span class="eyebrow">{invited.length} 场精选报告 · {conferences.length} 篇会议摘要</span>
     <h1>{t("page.talks.title", locale)}</h1>
     <p class="lead">{t("page.talks.lead", locale)}</p>
 
@@ -29,7 +24,7 @@ const confUrl = (c) =>
     </div>
     {invited.map((t) => (
       <div class="entry">
-        <div class="title"><a href={talkUrl(t)} target="_blank" rel="noopener">{t.title}</a></div>
+        <div class="title">{t.url ? <a href={t.url} target="_blank" rel="noopener">{t.title}</a> : t.title}</div>
         <div class="meta">
           <strong style="color: var(--c-fg);">{t.venue}</strong>
           {" · "}{t.location}{" · "}{t.year}
@@ -44,8 +39,8 @@ const confUrl = (c) =>
     </div>
     {sortedConf.map((c) => (
       <div class="entry">
-        <div class="title"><a href={confUrl(c)} target="_blank" rel="noopener">{c.title}</a></div>
-        <div class="meta">{c.venue} · {c.year}{c.citations ? ` · ${c.citations} citations` : ""}</div>
+        <div class="title"><a href={c.url} target="_blank" rel="noopener">{c.title}</a></div>
+        <div class="meta">{c.venue} · {c.year} · {c.authors}</div>
       </div>
     ))}
 

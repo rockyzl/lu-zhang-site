@@ -8,31 +8,28 @@ const locale = detectLocale(Astro.url.pathname);
 const isZh = locale === "zh";
 const lp = isZh ? "/zh" : "";
 
-// Authoritative counts (user-verified TSV 2026-04-27) — same constants used on
-// the home stat bar. Do NOT switch to dynamic compute (JSON is incomplete).
-const SCI_COUNT = 97;
+// Curated inventory, December 2026. Abstracts and presentations are separate.
+const SCI_COUNT = 98;
 const BOOK_CHAPTER_COUNT = 2;
 const PATENT_COUNT_TOTAL = 28;
-const TALKS_TOTAL = 51;
+const TALKS_TOTAL = 14;
 const CITATION_COUNT = "4,700+";
 const H_INDEX = 39;
-const FIRST_OR_CORRESP = 59;
 
 const SCHOLAR = "https://scholar.google.com/citations?user=Wx7oSUwAAAAJ&hl=en";
 const stats = [
-  { n: SCI_COUNT, l: isZh ? "SCI 论文" : "papers", href: u(`${lp}/publications/`) },
+  { n: SCI_COUNT, l: isZh ? "期刊论文" : "papers", href: u(`${lp}/publications/`) },
   { n: BOOK_CHAPTER_COUNT, l: isZh ? "著作章节" : "book chapters", href: u(`${lp}/publications/`) },
-  { n: PATENT_COUNT_TOTAL, l: isZh ? "专利" : "patents", href: u(`${lp}/patents/`) },
-  { n: TALKS_TOTAL, l: isZh ? "报告" : "talks", href: u(`${lp}/talks/`) },
-  { n: CITATION_COUNT, l: isZh ? "总被引" : "citations", href: SCHOLAR, external: true },
+  { n: PATENT_COUNT_TOTAL, l: isZh ? "专利及申请" : "patents & applications", href: u(`${lp}/patents/`) },
+  { n: TALKS_TOTAL, l: isZh ? "精选报告" : "selected talks", href: u(`${lp}/talks/`) },
+  { n: CITATION_COUNT, l: isZh ? "被引（2026 年 7 月）" : "citations (Jul 2026)", href: SCHOLAR, external: true },
   { n: H_INDEX, l: "h-index", href: SCHOLAR, external: true },
-  { n: FIRST_OR_CORRESP, l: isZh ? "一作/通讯" : "first / corresp.", href: u(`${lp}/publications/`) },
 ];
 
 const archiveSections = [
-  { href: `${lp}/publications/`, name_en: "Publications", name_zh: "论文", meta_en: "97 SCI + 2 book chapters", meta_zh: "97 篇 SCI + 2 章著作" },
-  { href: `${lp}/patents/`, name_en: "US Patents", name_zh: "美国专利", meta_en: "28 total · 25 issued", meta_zh: "共 28 · 25 已授权" },
-  { href: `${lp}/talks/`, name_en: "Talks & Presentations", name_zh: "学术报告", meta_en: "51 talks · 13 invited", meta_zh: "51 场 · 13 特邀" },
+  { href: `${lp}/publications/`, name_en: "Publications", name_zh: "论文", meta_en: "98 journal articles · 2 book chapters", meta_zh: "98 篇期刊论文 · 2 篇书章" },
+  { href: `${lp}/patents/`, name_en: "US Patents", name_zh: "美国专利", meta_en: "25 issued · 3 published applications", meta_zh: "25 项授权 · 3 件申请公开" },
+  { href: `${lp}/talks/`, name_en: "Talks & Presentations", name_zh: "学术报告", meta_en: "14 selected talks · 37 abstracts", meta_zh: "精选 14 场报告 · 37 篇摘要" },
   { href: `${lp}/reports/`, name_en: "Technical Reports", name_zh: "技术报告", meta_en: "DOE / Argonne LDRD", meta_zh: "DOE / 阿贡 LDRD" },
   { href: `${lp}/awards/`, name_en: "Awards & Recognition", name_zh: "荣誉与认可", meta_en: "R&D 100 · DOE / JCESR", meta_zh: "R&D 100 · DOE / JCESR" },
   { href: `${lp}/mentorship-collaborators/`, name_en: "Mentorship & Collaborators", name_zh: "指导与合作者", meta_en: "13 mentees · 180+ collaborators", meta_zh: "13 学生 · 180+ 合作者" },
@@ -53,8 +50,8 @@ const hasProjectUrl = (p) => typeof p.url === "string" && p.url.length > 0;
       <h1 class="ra-title">{isZh ? "研究档案" : "Research Archive"}</h1>
       <p class="ra-intro">
         {isZh
-          ? <>转向 AI 工程之前，我在电化学储能领域做了 <b>15+ 年</b>研究 —— 液流电池、锂离子电解液、硅负极、膜材料、锂回收和自主式材料发现。这段背景仍塑造着我今天构建 AI 系统的方式：<b>以证据为先、可复现、具备领域意识</b>。这份档案保存公开的论文、专利、资助方向和项目历史。</>
-          : <>Before moving into AI engineering, I spent <b>15+ years</b> in electrochemical energy storage — redox-flow batteries, Li-ion electrolytes, silicon anodes, membranes, lithium recovery, and autonomous materials discovery. That background still shapes how I build AI systems today: <b>evidence-first, reproducible, and domain-aware</b>. This archive keeps the public publications, patents, funded themes, and project history.</>}
+          ? <>我从分子设计和光化学起步，后来在阿贡带队研究储能材料。一个贯穿这些工作的难题是，怎样从实验数据里看出电池为什么会衰减？现在，我把数据工程和 AI 用在实验设计与结果核查上。这里可以按研究方向查论文、专利和技术报告。</>
+          : <>I began in molecular design and photochemistry and went on to lead energy storage research at Argonne. One question connects much of that work. What can a measurement tell us about why a battery loses capacity? Today I build data pipelines and AI tools that help researchers trace results back to experiments and decide what to test next.</>}
       </p>
     </section>
 
