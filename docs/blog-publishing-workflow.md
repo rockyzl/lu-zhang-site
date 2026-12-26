@@ -35,6 +35,32 @@ Generated posts stay `status: "draft"` and `featured: false`; do not treat the
 automation as publication. If a draft already exists for the date, the script
 skips generation to avoid duplicate daily posts.
 
+After the guard and production build pass, the scheduled job pushes only the
+new draft Markdown and matching sidecar to
+`automation/daily-signal/YYYY-MM-DD` and opens a **draft pull request** into
+`main`. It does not push main, change branch protection, merge, approve, or
+publish. The PR is visible on GitHub; a draft remains excluded from the
+production blog and routes. Because this repository is public, do not put
+private information in a draft or sidecar.
+
+Reruns preserve an existing PR (including closed/merged PRs) instead of
+regenerating or reopening it. If the branch was pushed but PR creation failed,
+the next run validates and reuses that branch without force-pushing; unexpected
+changes fail closed. If the generator creates nothing, no branch/PR is opened.
+
+The scheduled job uses the built-in token with `contents: write` and
+`pull-requests: write` only in the main-branch draft job. In Settings → Actions
+→ General → Workflow permissions, GitHub must permit Actions to create pull
+requests. If disabled, the job fails with the branch retained; a repository
+owner must enable it or create the PR manually. Do not disable branch protection
+or use a broad personal token as a workaround. The PR check job uses read-only
+permissions; the scheduled run itself runs the safeguards, content guard and
+build before PR creation (events from the built-in token may not start all
+subsequent workflows).
+
+Local regression test (no GitHub writes):
+`node --test tests/daily_signal_pr.test.mjs`.
+
 The public draft focuses on one selected signal and includes a compact
 SciencesLoop Signal Card scaffold, workflow-stage hypothesis, likely failure
 mode, and a practical-test prompt. Treat these as a starting point for review,

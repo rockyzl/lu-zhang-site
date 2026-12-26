@@ -5,21 +5,35 @@ on:
     # GitHub cron is UTC. This is about 08:30 Chicago time during daylight saving time.
     - cron: "30 13 * * *"
   workflow_dispatch:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/daily-signal.yml'
+      - 'scripts/daily_signal*.mjs'
+      - 'tests/daily_signal_pr.test.mjs'
+      - 'src/blog/**'
+      - 'draft-notes/daily-signal/**'
 
 permissions:
-  contents: write
-
-concurrency:
-  group: daily-signal
-  cancel-in-progress: false
+  contents: read
 
 jobs:
   draft:
+    # Do not generate or push from manually selected feature branches.
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+      pull-requests: write
+    concurrency:
+      group: daily-signal
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
         with:
+          ref: main
+          fetch-depth: 0
           persist-credentials: true
 
       - name: Setup Node
@@ -31,26 +45,26 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Generate daily signal draft
-        run: npm run daily:signal -- --date "$(TZ=America/Chicago date +%F)"
+      - name: Test draft PR safeguards
+        run: node --test tests/daily_signal_pr.test.mjs
+
+      - name: Generate, validate and open draft PR
+        run: node scripts/daily_signal_pr.mjs "$(TZ=America/Chicago date +%F)"
         env:
           GH_TOKEN: ${{ github.token }}
 
-      - name: Guard public article content
-        run: npm run content:guard
 
-      - name: Build site
-        run: npm run build
-
-      - name: Commit draft
-        run: |
-          if [ -z "$(git status --porcelain -- src/blog draft-notes)" ]; then
-            echo "No daily signal changes to commit."
-            exit 0
-          fi
-
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/blog draft-notes
-          git commit -m "Add daily signal draft for $(TZ=America/Chicago date +%F)"
-          git push
+  review-check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: node --test tests/daily_signal_pr.test.mjs
+      - run: npm run check
